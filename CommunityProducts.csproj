@@ -1,0 +1,19 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <NuGetAudit>false</NuGetAudit>
+    <CaptainIndustryManagedPath Condition="'$(CaptainIndustryManagedPath)' == '' and '$(COI_ROOT)' != ''">$(COI_ROOT)\Captain of Industry_Data\Managed</CaptainIndustryManagedPath>
+    <CaptainIndustryManagedPath Condition="'$(CaptainIndustryManagedPath)' == ''">C:\Program Files (x86)\Steam\steamapps\common\Captain of Industry\Captain of Industry_Data\Managed</CaptainIndustryManagedPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="src\**\*.cs" />
+    <Reference Include="Mafi" HintPath="$(CaptainIndustryManagedPath)\Mafi.dll" Private="false" />
+    <Reference Include="Mafi.Base" HintPath="$(CaptainIndustryManagedPath)\Mafi.Base.dll" Private="false" />
+    <Reference Include="Mafi.Core" HintPath="$(CaptainIndustryManagedPath)\Mafi.Core.dll" Private="false" />
+  </ItemGroup>
+  <Target Name="DeployAssembly" AfterTargets="Build">
+    <Copy SourceFiles="$(TargetPath)" DestinationFolder="$(ProjectDir)" />
+  </Target>
+</Project>

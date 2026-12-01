@@ -1,0 +1,9 @@
+/bin/
+/obj/
+/CommunityProducts.dll
+/AssetBundles/
+/Unity/AssetBundleBuild/
+/Unity/Library/
+/Unity/Logs/
+/Unity/Temp/
+/Unity/UserSettings/
