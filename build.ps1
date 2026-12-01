@@ -1,0 +1,64 @@
+[CmdletBinding()]
+param(
+    [ValidateSet('Debug', 'Release')][string]$Configuration = 'Release',
+    [switch]$Package
+)
+
+$ErrorActionPreference = 'Stop'
+$manifest = Get-Content -LiteralPath (Join-Path $PSScriptRoot 'manifest.json') -Raw | ConvertFrom-Json
+$project = Join-Path $PSScriptRoot 'CommunityProducts.csproj'
+dotnet build $project -c $Configuration "-p:Version=$($manifest.version)"
+if ($LASTEXITCODE) { throw "Community Products build failed with exit code $LASTEXITCODE." }
+if (!$Package) { return }
+
+$bundleManifest = 'AssetBundles/mafi_bundles.manifest'
+$bundles = @(Get-Content -LiteralPath (Join-Path $PSScriptRoot $bundleManifest) |
+    Where-Object { $_ -match '\S' })
+if (!$bundles.Count) { throw 'Build the Fish asset bundle in Unity before packaging.' }
+$translations = @(Get-ChildItem -LiteralPath (Join-Path $PSScriptRoot 'Translations') -File -Filter '*.json')
+if (!$translations.Count) { throw 'No runtime translations were found.' }
+
+$keys = @("$($manifest.id).CP_Fish__desc", "$($manifest.id).CP_Fish__name")
+foreach ($file in $translations) {
+    $rows = ConvertFrom-Json -InputObject ([IO.File]::ReadAllText($file.FullName)) -NoEnumerate
+    $actualKeys = @($rows | ForEach-Object {
+        if ($_ -isnot [array] -or $_.Count -ne 2 -or $_[1] -isnot [string] -or [string]::IsNullOrWhiteSpace($_[1])) {
+            throw "Malformed or empty Fish translation in $($file.Name)."
+        }
+        $_[0]
+    } | Sort-Object)
+    if (($actualKeys -join '|') -cne ($keys -join '|')) {
+        throw "$($file.Name) must translate the Fish name and description exactly once."
+    }
+}
+
+$files = @('manifest.json', 'changelog.txt', 'LICENSE.md', 'ASSET_PROVENANCE.md', $bundleManifest)
+$files += @($manifest.primary_dlls)
+$files += @($bundles | ForEach-Object { "AssetBundles/$_" })
+$files += @($translations | ForEach-Object { "Translations/$($_.Name)" })
+foreach ($file in $files) {
+    if (!(Test-Path -LiteralPath (Join-Path $PSScriptRoot $file) -PathType Leaf)) {
+        throw "Missing package file: $file"
+    }
+}
+
+Add-Type -AssemblyName System.IO.Compression.FileSystem
+$artifacts = Join-Path $PSScriptRoot 'artifacts'
+[IO.Directory]::CreateDirectory($artifacts) | Out-Null
+$zip = Join-Path $artifacts "$($manifest.id)-v$($manifest.version).zip"
+if (Test-Path -LiteralPath $zip) { throw "Package already exists: $zip" }
+$temporaryZip = Join-Path $artifacts ([Guid]::NewGuid().ToString() + '.zip')
+try {
+    $archive = [IO.Compression.ZipFile]::Open($temporaryZip, [IO.Compression.ZipArchiveMode]::Create)
+    try {
+        foreach ($file in $files) {
+            [IO.Compression.ZipFileExtensions]::CreateEntryFromFile(
+                $archive, (Join-Path $PSScriptRoot $file), "$($manifest.id)/$file",
+                [IO.Compression.CompressionLevel]::Optimal) | Out-Null
+        }
+    } finally { $archive.Dispose() }
+    Move-Item -LiteralPath $temporaryZip -Destination $zip
+} finally {
+    if (Test-Path -LiteralPath $temporaryZip) { Remove-Item -LiteralPath $temporaryZip }
+}
+Get-Item -LiteralPath $zip
