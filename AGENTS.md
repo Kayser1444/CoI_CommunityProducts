@@ -1,0 +1,26 @@
+# Community Products contributor instructions
+
+## Keep the library data-only
+
+- Use the existing `DataOnlyMod` entry point to register shared product prototypes and their presentation assets. Community Products must load on its own with the base game.
+- Add a product when multiple mods can use the same commodity. Explain the intended producers and consumers in the contribution and check the existing catalog before adding a new ID.
+- Keep production, recipes, buildings, vehicles, food rules, research, and progression in consuming mods. Keep runtime patches, services, and consumer-specific save migrations in those mods as well.
+- Consuming mods should declare `CommunityProducts` as a manifest dependency and look up the product by ID. An optional dependency makes sense when the consumer has a working fallback.
+
+## Names and compatibility
+
+- Name new product IDs `CommunityProducts.CP_<ProductName>` using PascalCase after `CP_`. Use product keys like `CP_Fish` and `CP_DriedFish`. Give new supporting prototype IDs the same namespace and prefix, for example `CommunityProducts.CP_DriedFishMesh`.
+- Preserve published IDs, including `CommunityProducts.CP_Fish` and `CommunityProducts.FishMesh`. Treat a product's type, unit, and meaning as part of the shared contract. Coordinate changes to these with maintainers and consuming mods before making them.
+- Use natural player-facing names without prefixes. Add English name and description strings and update the shipped files in `Translations/` for the new keys. Fish uses `CommunityProducts.CP_Fish__name` and `CommunityProducts.CP_Fish__desc`.
+
+## Product assets
+
+- Put new Unity assets under `Unity/Assets/CommunityProducts/<ProductName>/`. Use descriptive `CP_` names for new project-owned assets, such as `CP_DriedFish.png` and `CP_DriedFishCrate.prefab`. If an existing asset moves, update its references together.
+- Reuse shared meshes and materials where they fit. Aim for about **12 triangles** for an ordinary crate or similarly simple cargo mesh, using the existing Fish crate as the reference. Count triangles on the imported mesh. Put detail into the texture where practical and document the triangle count and reason for any more complex mesh.
+- Commit source assets and their Unity `.meta` files together. Record who made each asset, where it came from, and its applicable terms in `ASSET_PROVENANCE.md`. Keep runtime bundles self-contained and out of Git, along with compiled DLLs, Unity caches, and release ZIPs.
+
+## Verify the contribution
+
+- Build the C# project in Debug. If presentation assets changed, rebuild the bundle in the Unity Editor version recorded in `Unity/ProjectSettings/ProjectVersion.txt` and check `mafi_bundles.manifest` lists the bundle.
+- Load Community Products by itself and check that the new product registers and its icon loads. For new cargo art, check the mesh and stacking in game. When a consuming mod already integrates the product, verify that it resolves the same ID.
+- Update the README when changing how mod authors consume the library. Keep packaging and publication separate from ordinary contributions.

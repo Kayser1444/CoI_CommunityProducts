@@ -3,6 +3,11 @@
   "version": "0.1.1",
   "display_name": "Community Products",
   "description_short": "Shared commodities for Captain of Industry mods, starting with Fish.",
+  "authors": [
+    "Kayser",
+    "Moriarty",
+    "X-Mag-X"
+  ],
   "min_game_version": "0.8.8",
   "primary_dlls": ["CommunityProducts.dll"],
   "can_add_to_saved_game": true,
