@@ -17,7 +17,7 @@
 ## Product assets
 
 - Put new Unity assets under `Unity/Assets/CommunityProducts/<ProductName>/`. Use descriptive `CP_` names for new project-owned assets, such as `CP_DriedFish.png` and `CP_DriedFishCrate.prefab`. If an existing asset moves, update its references together.
-- Reuse shared meshes and materials where they fit. Aim for about **12 triangles** for an ordinary crate or similarly simple cargo mesh, using the existing Fish crate as the reference. Count triangles on the imported mesh. Put detail into the texture where practical and document the triangle count and reason for any more complex mesh.
+- Reuse shared meshes and materials where they fit. Aim for at most **500 triangles at LOD0**, **100 at LOD1**, and **12 at LOD2** per cargo mesh. Simpler cargo can reuse one low-poly mesh across levels, as the Fish crate does. Count triangles on the imported mesh, document the counts, and explain any exception. Put detail into the texture where practical.
 - Commit source assets and their Unity `.meta` files together. Record who made each asset, where it came from, and its applicable terms in `ASSET_PROVENANCE.md`. Keep runtime bundles self-contained and out of Git, along with compiled DLLs, Unity caches, and release ZIPs.
 
 ## Verify the contribution
