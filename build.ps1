@@ -18,17 +18,24 @@ if (!$bundles.Count) { throw 'Build the Fish asset bundle in Unity before packag
 $translations = @(Get-ChildItem -LiteralPath (Join-Path $PSScriptRoot 'Translations') -File -Filter '*.json')
 if (!$translations.Count) { throw 'No runtime translations were found.' }
 
-$keys = @("$($manifest.id).CP_Fish__desc", "$($manifest.id).CP_Fish__name")
+$keys = @(
+    "$($manifest.id).CP_CannedSardines__desc",
+    "$($manifest.id).CP_CannedSardines__name",
+    "$($manifest.id).CP_Fish__desc",
+    "$($manifest.id).CP_Fish__name",
+    "$($manifest.id).CP_SardineFillets__desc",
+    "$($manifest.id).CP_SardineFillets__name"
+) | Sort-Object
 foreach ($file in $translations) {
     $rows = ConvertFrom-Json -InputObject ([IO.File]::ReadAllText($file.FullName)) -NoEnumerate
     $actualKeys = @($rows | ForEach-Object {
         if ($_ -isnot [array] -or $_.Count -ne 2 -or $_[1] -isnot [string] -or [string]::IsNullOrWhiteSpace($_[1])) {
-            throw "Malformed or empty Fish translation in $($file.Name)."
+            throw "Malformed or empty translation in $($file.Name)."
         }
         $_[0]
     } | Sort-Object)
     if (($actualKeys -join '|') -cne ($keys -join '|')) {
-        throw "$($file.Name) must translate the Fish name and description exactly once."
+        throw "$($file.Name) must translate all Community Products names and descriptions exactly once."
     }
 }
 

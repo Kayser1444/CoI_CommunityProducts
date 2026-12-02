@@ -6,5 +6,21 @@
   [
     "CommunityProducts.CP_Fish__desc",
     "Свежевыловленная рыба."
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__name",
+    "Филе сардины"
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__desc",
+    "Свежее филе сардины, готовое к производству продуктов питания."
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__name",
+    "Консервированные сардины"
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__desc",
+    "Консервированные сардины в банках для длительного хранения продуктов."
   ]
 ]

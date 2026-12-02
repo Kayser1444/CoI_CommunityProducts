@@ -6,5 +6,21 @@
   [
     "CommunityProducts.CP_Fish__desc",
     "Värskelt püütud kala."
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__name",
+    "Sardiinifileed"
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__desc",
+    "Värskelt fileeritud sardiinid, valmis toidutootmiseks."
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__name",
+    "Konserveeritud sardiinid"
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__desc",
+    "Plekikarpidesse pakitud konserveeritud sardiinid toidu pikaajaliseks säilitamiseks."
   ]
 ]

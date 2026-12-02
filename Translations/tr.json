@@ -6,5 +6,21 @@
   [
     "CommunityProducts.CP_Fish__desc",
     "Yeni avlanmış balık."
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__name",
+    "Sardalya filetoları"
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__desc",
+    "Gıda üretimine hazır, taze filetolanmış sardalyalar."
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__name",
+    "Konserve sardalya"
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__desc",
+    "Uzun süreli gıda depolaması için konserve kutularında saklanan sardalyalar."
   ]
 ]

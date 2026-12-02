@@ -6,5 +6,21 @@
   [
     "CommunityProducts.CP_Fish__desc",
     "Freshly caught fish."
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__name",
+    "Sardine fillets"
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__desc",
+    "Freshly filleted sardines ready for food production."
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__name",
+    "Canned sardines"
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__desc",
+    "Preserved sardines packed in tins for long-term food storage."
   ]
 ]

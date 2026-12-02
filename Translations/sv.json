@@ -6,5 +6,21 @@
   [
     "CommunityProducts.CP_Fish__desc",
     "Nyfångad fisk."
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__name",
+    "Sardinfiléer"
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__desc",
+    "Nyfiléade sardiner redo för livsmedelsproduktion."
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__name",
+    "Konserverade sardiner"
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__desc",
+    "Konserverade sardiner i burk för långtidsförvaring av mat."
   ]
 ]

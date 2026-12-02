@@ -10,3 +10,15 @@ LICENSE.md preserves KPIE's repository-level COI-Open notice.
 ## Mod thumbnail
 
 The temporary cream double-border thumbnail was generated with OpenAI ImageGen and exported as a 256 × 256 PNG. It uses original lettering and framing and includes no game artwork.
+
+## Sardine fillets and Canned sardines assets
+
+`CP_SardineFillets.png` and `CP_CannedSardines.png` are custom 2D product icons
+created by Mori from Modern Fishing and contributed under the repository's
+`LICENSE.md` terms.
+
+The matching 3D LOD meshes and PBR textures (`CP_SardineFillets-LOD0..2.obj`,
+`CP_CannedSardines-LOD0..2.obj`, and `-albedo`/`-normals`/`-smoothmetal.png`)
+created by Mori from Modern Fishing under `LICENSE.md`:
+- `CP_SardineFillets`: small 5-fillet pile (LOD0 `480` tris, LOD1 `72` tris, LOD2 `12` tris).
+- `CP_CannedSardines`: single rounded tin can (LOD0 `456` tris, LOD1 `32` tris, LOD2 `12` tris).

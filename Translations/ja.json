@@ -6,5 +6,21 @@
   [
     "CommunityProducts.CP_Fish__desc",
     "獲れたばかりの魚。"
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__name",
+    "イワシの切り身"
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__desc",
+    "食品生産用にさばいたばかりの新鮮なイワシの切り身。"
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__name",
+    "イワシの缶詰"
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__desc",
+    "長期保存のために缶詰にされたイワシ。"
   ]
 ]

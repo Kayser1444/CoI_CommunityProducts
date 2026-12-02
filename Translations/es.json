@@ -6,5 +6,21 @@
   [
     "CommunityProducts.CP_Fish__desc",
     "Pescado recién capturado."
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__name",
+    "Filetes de sardina"
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__desc",
+    "Sardinas recién fileteadas listas para la producción de alimentos."
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__name",
+    "Sardinas en lata"
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__desc",
+    "Sardinas conservadas en latas para el almacenamiento de alimentos a largo plazo."
   ]
 ]

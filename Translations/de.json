@@ -6,5 +6,21 @@
   [
     "CommunityProducts.CP_Fish__desc",
     "Frisch gefangener Fisch."
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__name",
+    "Sardinenfilets"
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__desc",
+    "Frisch filetierte Sardinen, bereit für die Lebensmittelproduktion."
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__name",
+    "Sardinen in Dosen"
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__desc",
+    "Konservierte Sardinen in Dosen für die langfristige Lebensmittellagerung."
   ]
 ]

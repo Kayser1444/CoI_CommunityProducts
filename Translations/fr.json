@@ -6,5 +6,21 @@
   [
     "CommunityProducts.CP_Fish__desc",
     "Poisson fraîchement pêché."
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__name",
+    "Filets de sardine"
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__desc",
+    "Sardines fraîchement filetées prêtes pour la production alimentaire."
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__name",
+    "Sardines en conserve"
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__desc",
+    "Sardines conservées en boîtes pour un stockage alimentaire à long terme."
   ]
 ]

@@ -6,5 +6,21 @@
   [
     "CommunityProducts.CP_Fish__desc",
     "Versgevangen vis."
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__name",
+    "Sardinefilets"
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__desc",
+    "Vers gefileerde sardines, klaar voor voedselproductie."
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__name",
+    "Sardines in blik"
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__desc",
+    "Geconserveerde sardines verpakt in blik voor langdurige voedselopslag."
   ]
 ]

@@ -6,5 +6,21 @@
   [
     "CommunityProducts.CP_Fish__desc",
     "Peix acabat de pescar."
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__name",
+    "Filets de sardina"
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__desc",
+    "Sardines acabades de filetejar llestes per a la producció d'aliments."
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__name",
+    "Sardines en conserva"
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__desc",
+    "Sardines conservades en llaunes per a l'emmagatzematge d'aliments a llarg termini."
   ]
 ]

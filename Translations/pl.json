@@ -6,5 +6,21 @@
   [
     "CommunityProducts.CP_Fish__desc",
     "Świeżo złowione ryby."
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__name",
+    "Filety z sardynek"
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__desc",
+    "Świeżo filetowane sardynki gotowe do produkcji żywności."
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__name",
+    "Sardynki w puszce"
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__desc",
+    "Konserwowe sardynki w puszkach do długotrwałego przechowywania żywności."
   ]
 ]

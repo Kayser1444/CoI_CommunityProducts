@@ -1,3 +1,7 @@
+v0.1.2 | 2026-12-02
+* Adds Sardine fillets (CommunityProducts.CP_SardineFillets) and Canned sardines (CommunityProducts.CP_CannedSardines) as shared countable products with custom icons and 3-level LOD cargo models
+* Includes Sardine fillets and Canned sardines names and descriptions for all 22 game languages
+
 v0.1.1 | 2026-12-01
 * Adds Fish as a shared product that compatible Captain of Industry mods can produce and use
 * Includes Fish names and descriptions for all 22 game languages

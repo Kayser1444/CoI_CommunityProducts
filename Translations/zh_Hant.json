@@ -6,5 +6,21 @@
   [
     "CommunityProducts.CP_Fish__desc",
     "剛捕撈上來的魚。"
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__name",
+    "沙丁魚片"
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__desc",
+    "新鮮切片的沙丁魚，可用於食品生產。"
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__name",
+    "沙丁魚罐頭"
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__desc",
+    "裝罐保存的沙丁魚，適合長期儲存食物。"
   ]
 ]

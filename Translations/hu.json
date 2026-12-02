@@ -6,5 +6,21 @@
   [
     "CommunityProducts.CP_Fish__desc",
     "Frissen fogott hal."
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__name",
+    "Szardíniafilé"
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__desc",
+    "Frissen filézett szardínia élelmiszer-előállításhoz."
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__name",
+    "Szardíniakonzerv"
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__desc",
+    "Konzervdobozba csomagolt tartósított szardínia hosszú távú élelmiszertároláshoz."
   ]
 ]

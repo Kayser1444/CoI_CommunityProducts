@@ -6,5 +6,21 @@
   [
     "CommunityProducts.CP_Fish__desc",
     "갓 잡은 생선."
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__name",
+    "정어리 필레"
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__desc",
+    "식품 생산에 바로 사용할 수 있는 신선한 정어리 필레."
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__name",
+    "정어리 통조림"
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__desc",
+    "장기 보관을 위해 캔에 담은 정어리 통조림."
   ]
 ]

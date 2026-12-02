@@ -6,5 +6,21 @@
   [
     "CommunityProducts.CP_Fish__desc",
     "Щойно виловлена риба."
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__name",
+    "Філе сардини"
+  ],
+  [
+    "CommunityProducts.CP_SardineFillets__desc",
+    "Свіже філе сардини, готове до виробництва харчових продуктів."
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__name",
+    "Консервовані сардини"
+  ],
+  [
+    "CommunityProducts.CP_CannedSardines__desc",
+    "Консервовані сардини в банках для тривалого зберігання продуктів."
   ]
 ]

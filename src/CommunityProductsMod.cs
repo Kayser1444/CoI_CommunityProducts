@@ -11,8 +11,14 @@ public sealed class CommunityProductsMod : DataOnlyMod
 {
     private static readonly ProductProto.ID Fish = new("CommunityProducts.CP_Fish");
     private static readonly ProductMeshFamilyProto.ID FishMesh = new("CommunityProducts.FishMesh");
+    private static readonly ProductProto.ID SardineFillets = new("CommunityProducts.CP_SardineFillets");
+    private static readonly ProductMeshFamilyProto.ID SardineFilletsMesh = new("CommunityProducts.CP_SardineFilletsMesh");
+    private static readonly ProductProto.ID CannedSardines = new("CommunityProducts.CP_CannedSardines");
+    private static readonly ProductMeshFamilyProto.ID CannedSardinesMesh = new("CommunityProducts.CP_CannedSardinesMesh");
 
     private const string Assets = "Assets/CommunityProducts/Fish/";
+    private const string SardineFilletsAssets = "Assets/CommunityProducts/SardineFillets/";
+    private const string CannedSardinesAssets = "Assets/CommunityProducts/CannedSardines/";
     private const CountableProductStackingMode Stacking = CountableProductStackingMode.StackedAlternating180;
 
     public CommunityProductsMod(ModManifest manifest) : base(manifest)
@@ -41,6 +47,54 @@ public sealed class CommunityProductsMod : DataOnlyMod
                     Assets + "Berries-normals.png",
                     Assets + "Berries-smoothmetal.png"),
                 packingModeOverride: Stacking),
+            sourceProduct: Ids.Products.Biomass,
+            sourceProductQuantity: PartialQuantity.One));
+
+        db.Add(new ProductMeshFamilyProto(
+            SardineFilletsMesh,
+            Proto.Str.Empty,
+            ImmutableArray.Create(
+                new ProductLodMesh(0, SardineFilletsAssets + "CP_SardineFillets-LOD0.obj", authoredAtFinalSize: true),
+                new ProductLodMesh(1, SardineFilletsAssets + "CP_SardineFillets-LOD1.obj", authoredAtFinalSize: true),
+                new ProductLodMesh(2, SardineFilletsAssets + "CP_SardineFillets-LOD2.obj", authoredAtFinalSize: true)),
+            CountableProductStackingMode.Auto,
+            allowPackingNoise: true,
+            castShadows: true));
+
+        db.Add(new CountableProductProto(
+            SardineFillets,
+            Proto.CreateStr(SardineFillets, "Sardine fillets", "Freshly filleted sardines ready for food production.", "Filleted sardine commodity"),
+            new CountableProductProto.Gfx(
+                SardineFilletsAssets + "CP_SardineFillets.png",
+                SardineFilletsMesh,
+                new ProductTextures(
+                    SardineFilletsAssets + "CP_SardineFillets-albedo.png",
+                    SardineFilletsAssets + "CP_SardineFillets-normals.png",
+                    SardineFilletsAssets + "CP_SardineFillets-smoothmetal.png")),
+            sourceProduct: Ids.Products.Biomass,
+            sourceProductQuantity: PartialQuantity.One));
+
+        db.Add(new ProductMeshFamilyProto(
+            CannedSardinesMesh,
+            Proto.Str.Empty,
+            ImmutableArray.Create(
+                new ProductLodMesh(0, CannedSardinesAssets + "CP_CannedSardines-LOD0.obj", authoredAtFinalSize: true),
+                new ProductLodMesh(1, CannedSardinesAssets + "CP_CannedSardines-LOD1.obj", authoredAtFinalSize: true),
+                new ProductLodMesh(2, CannedSardinesAssets + "CP_CannedSardines-LOD2.obj", authoredAtFinalSize: true)),
+            CountableProductStackingMode.Auto,
+            allowPackingNoise: true,
+            castShadows: true));
+
+        db.Add(new CountableProductProto(
+            CannedSardines,
+            Proto.CreateStr(CannedSardines, "Canned sardines", "Preserved sardines packed in tins for long-term food storage.", "Canned sardine commodity"),
+            new CountableProductProto.Gfx(
+                CannedSardinesAssets + "CP_CannedSardines.png",
+                CannedSardinesMesh,
+                new ProductTextures(
+                    CannedSardinesAssets + "CP_CannedSardines-albedo.png",
+                    CannedSardinesAssets + "CP_CannedSardines-normals.png",
+                    CannedSardinesAssets + "CP_CannedSardines-smoothmetal.png")),
             sourceProduct: Ids.Products.Biomass,
             sourceProductQuantity: PartialQuantity.One));
     }

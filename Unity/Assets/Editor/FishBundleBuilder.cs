@@ -7,6 +7,8 @@ internal static class FishBundleBuilder
 {
     private const string BundleName = "community_products_fish";
     private const string Assets = "Assets/CommunityProducts/Fish/";
+    private const string SardineFilletsAssets = "Assets/CommunityProducts/SardineFillets/";
+    private const string CannedSardinesAssets = "Assets/CommunityProducts/CannedSardines/";
 
     [MenuItem("Community Products/Build Fish Asset Bundle")]
     private static void Build()
@@ -24,6 +26,20 @@ internal static class FishBundleBuilder
                 Assets + "FishCargo-albedo-v1.png",
                 Assets + "Berries-normals.png",
                 Assets + "Berries-smoothmetal.png",
+                SardineFilletsAssets + "CP_SardineFillets.png",
+                SardineFilletsAssets + "CP_SardineFillets-LOD0.obj",
+                SardineFilletsAssets + "CP_SardineFillets-LOD1.obj",
+                SardineFilletsAssets + "CP_SardineFillets-LOD2.obj",
+                SardineFilletsAssets + "CP_SardineFillets-albedo.png",
+                SardineFilletsAssets + "CP_SardineFillets-normals.png",
+                SardineFilletsAssets + "CP_SardineFillets-smoothmetal.png",
+                CannedSardinesAssets + "CP_CannedSardines.png",
+                CannedSardinesAssets + "CP_CannedSardines-LOD0.obj",
+                CannedSardinesAssets + "CP_CannedSardines-LOD1.obj",
+                CannedSardinesAssets + "CP_CannedSardines-LOD2.obj",
+                CannedSardinesAssets + "CP_CannedSardines-albedo.png",
+                CannedSardinesAssets + "CP_CannedSardines-normals.png",
+                CannedSardinesAssets + "CP_CannedSardines-smoothmetal.png",
             },
         };
 
