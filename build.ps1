@@ -32,7 +32,7 @@ foreach ($file in $translations) {
     }
 }
 
-$files = @('manifest.json', 'changelog.txt', 'LICENSE.md', 'ASSET_PROVENANCE.md', $bundleManifest)
+$files = @('manifest.json', 'changelog.txt', 'LICENSE.md', 'ASSET_PROVENANCE.md', 'thumbnail.png', $bundleManifest)
 $files += @($manifest.primary_dlls)
 $files += @($bundles | ForEach-Object { "AssetBundles/$_" })
 $files += @($translations | ForEach-Object { "Translations/$($_.Name)" })

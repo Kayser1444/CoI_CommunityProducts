@@ -10,7 +10,8 @@
 ## Names and compatibility
 
 - Name new product IDs `CommunityProducts.CP_<ProductName>` using PascalCase after `CP_`. Use product keys like `CP_Fish` and `CP_DriedFish`. Give new supporting prototype IDs the same namespace and prefix, for example `CommunityProducts.CP_DriedFishMesh`.
-- Preserve published IDs, including `CommunityProducts.CP_Fish` and `CommunityProducts.FishMesh`. Treat a product's type, unit, and meaning as part of the shared contract. Coordinate changes to these with maintainers and consuming mods before making them.
+- Once a prototype ships on Captain of Industry Hub, its ID and availability are permanent compatibility commitments. Never rename or remove that prototype, including supporting prototypes such as mesh families. Other mods may look up those IDs during initialization, and existing saves may store references to them. Missing IDs can prevent dependent mods from initializing and cause saves to fail to load.
+- If a product needs a replacement, add it under a new ID and retain the original prototype under its published ID. Treat a product's type, unit, and meaning as part of the shared contract. Coordinate changes to these with maintainers and consuming mods.
 - Use natural player-facing names without prefixes. Add English name and description strings and update the shipped files in `Translations/` for the new keys. Fish uses `CommunityProducts.CP_Fish__name` and `CommunityProducts.CP_Fish__desc`.
 
 ## Product assets
