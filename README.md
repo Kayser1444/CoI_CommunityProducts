@@ -12,6 +12,13 @@ Current shared countable products:
 - `CommunityProducts.CP_SardineFillets` — Sardine fillets (filleted sardines; intended producers: fishing docks/processing mods such as Modern Fishing; consumers: canneries and food production mods).
 - `CommunityProducts.CP_CannedSardines` — Canned sardines (preserved tinned sardines; intended producers: fish factories/canneries such as Modern Fishing; consumers: settlement food mods and trade contracts).
 
+## Texture guidelines
+
+- Cap cargo textures at **512×512** and product icons at **256×256** in Unity. Use smaller maps when the detail holds up in game. Keep higher-resolution source art when it helps future edits and set the limits in the Unity importer.
+- Use Unity's **Normal Quality** texture compression for the Windows build. Use **BC1 (DXT1)** for opaque color maps and **BC3 (DXT5)** or **BC7** when a color map needs alpha. Import normal maps as **Normal Map** and packed masks as linear textures with sRGB off.
+- Keep mipmaps on for world-space cargo textures to improve sampling at a distance. Turn them off for icons used only in the UI. Reuse shared maps and materials where they fit, and include only maps used by the shipped assets.
+- Verify the size and compression of the imported textures for **Standalone Windows**, then rebuild the bundle and compare its size with the previous build. Check the icon in the UI and the cargo at near and far zoom. During release packaging, compare the ZIP size too. Document any higher-resolution or uncompressed texture with its in-game benefit and the measured size increase.
+
 ## Build the draft
 
 1. Run dotnet build -c Debug from this folder. The DLL is copied beside manifest.json.

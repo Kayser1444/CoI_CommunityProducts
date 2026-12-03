@@ -20,6 +20,12 @@
 - Reuse shared meshes and materials where they fit. Aim for at most **500 triangles at LOD0**, **100 at LOD1**, and **12 at LOD2** per cargo mesh. Simpler cargo can reuse one low-poly mesh across levels, as the Fish crate does. Count triangles on the imported mesh, document the counts, and explain any exception. Put detail into the texture where practical.
 - Commit source assets and their Unity `.meta` files together. Record who made each asset, where it came from, and its applicable terms in `ASSET_PROVENANCE.md`. Keep runtime bundles self-contained and out of Git, along with compiled DLLs, Unity caches, and release ZIPs.
 
+## Textures
+
+- Follow the [texture guidelines in the README](README.md#texture-guidelines). Default to compressed cargo maps at **512×512 or smaller** and UI icons at **256×256 or smaller**. Set the limits in Unity so the bundle uses the intended dimensions even when the source art is larger.
+- Use Normal Quality compression for Standalone Windows. Keep cargo mipmaps enabled and disable them for UI-only icons. Reuse common maps and include only the maps the shipped assets use.
+- Verify the imported dimensions and compression, compare bundle sizes after a rebuild, and check the art at its in-game display scale. Compare ZIP sizes during release packaging. Document any exception with its visual benefit and measured size increase.
+
 ## Verify the contribution
 
 - Build the C# project in Debug. If presentation assets changed, rebuild the bundle in the Unity Editor version recorded in `Unity/ProjectSettings/ProjectVersion.txt` and check `mafi_bundles.manifest` lists the bundle.
