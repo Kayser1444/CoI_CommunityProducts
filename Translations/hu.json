@@ -1,5 +1,13 @@
 [
   [
+    "CommunityProducts.CP_Berries__name",
+    "Bogyók"
+  ],
+  [
+    "CommunityProducts.CP_Berries__desc",
+    "Vad bogyók."
+  ],
+  [
     "CommunityProducts.CP_Fish__name",
     "Hal"
   ],

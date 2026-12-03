@@ -1,5 +1,13 @@
 [
   [
+    "CommunityProducts.CP_Berries__name",
+    "Bär"
+  ],
+  [
+    "CommunityProducts.CP_Berries__desc",
+    "Vilda bär."
+  ],
+  [
     "CommunityProducts.CP_Fish__name",
     "Fisk"
   ],

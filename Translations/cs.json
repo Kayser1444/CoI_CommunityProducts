@@ -1,5 +1,13 @@
 [
   [
+    "CommunityProducts.CP_Berries__name",
+    "Bobule"
+  ],
+  [
+    "CommunityProducts.CP_Berries__desc",
+    "Plané bobule."
+  ],
+  [
     "CommunityProducts.CP_Fish__name",
     "Ryby"
   ],

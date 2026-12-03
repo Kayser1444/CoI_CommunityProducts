@@ -19,6 +19,8 @@ $translations = @(Get-ChildItem -LiteralPath (Join-Path $PSScriptRoot 'Translati
 if (!$translations.Count) { throw 'No runtime translations were found.' }
 
 $keys = @(
+    "$($manifest.id).CP_Berries__desc",
+    "$($manifest.id).CP_Berries__name",
     "$($manifest.id).CP_CannedSardines__desc",
     "$($manifest.id).CP_CannedSardines__name",
     "$($manifest.id).CP_Fish__desc",

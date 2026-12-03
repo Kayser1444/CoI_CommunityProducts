@@ -6,6 +6,7 @@ using UnityEngine;
 internal static class FishBundleBuilder
 {
     private const string BundleName = "community_products_fish";
+    private const string BerriesAssets = "Assets/CommunityProducts/Berries/";
     private const string Assets = "Assets/CommunityProducts/Fish/";
     private const string SardineFilletsAssets = "Assets/CommunityProducts/SardineFillets/";
     private const string CannedSardinesAssets = "Assets/CommunityProducts/CannedSardines/";
@@ -21,6 +22,10 @@ internal static class FishBundleBuilder
             assetBundleName = BundleName,
             assetNames = new[]
             {
+                BerriesAssets + "CP_Berries.png",
+                BerriesAssets + "CP_Berries-albedo.png",
+                BerriesAssets + "CP_BerriesCrate.prefab",
+                BerriesAssets + "CP_BerriesCrateLod.prefab",
                 Assets + "Fish.png",
                 Assets + "FishCrateProof.prefab",
                 Assets + "FishCargo-albedo-v1.png",

@@ -22,3 +22,12 @@ The matching 3D LOD meshes and PBR textures (`CP_SardineFillets-LOD0..2.obj`,
 created by Mori from Modern Fishing under `LICENSE.md`:
 - `CP_SardineFillets`: small 5-fillet pile (LOD0 `480` tris, LOD1 `72` tris, LOD2 `12` tris).
 - `CP_CannedSardines`: single rounded tin can (LOD0 `456` tris, LOD1 `32` tris, LOD2 `12` tris).
+
+## Berries assets
+
+The Berries icon, crate prefabs, distant mesh, material, and albedo are copied
+from Kayser's Pre-Industrial Era with their Unity metadata. The crates reuse the
+existing Fish bundle's crate mesh and normal/smoothness textures where shared.
+Both Berries meshes use 12 triangles. KPIE's Berries product provenance records
+the original procedural berry art, the project-owned plank texture, the
+ImageGen-generated icon, and COI-Keep terms.

@@ -1,5 +1,13 @@
 [
   [
+    "CommunityProducts.CP_Berries__name",
+    "Frutas silvestres"
+  ],
+  [
+    "CommunityProducts.CP_Berries__desc",
+    "Pequenas frutas colhidas na natureza."
+  ],
+  [
     "CommunityProducts.CP_Fish__name",
     "Peixe"
   ],

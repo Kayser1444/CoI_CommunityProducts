@@ -1,5 +1,13 @@
 [
   [
+    "CommunityProducts.CP_Berries__name",
+    "Bacche"
+  ],
+  [
+    "CommunityProducts.CP_Berries__desc",
+    "Bacche selvatiche."
+  ],
+  [
     "CommunityProducts.CP_Fish__name",
     "Pesce"
   ],

@@ -1,5 +1,13 @@
 [
   [
+    "CommunityProducts.CP_Berries__name",
+    "Bayas"
+  ],
+  [
+    "CommunityProducts.CP_Berries__desc",
+    "Bayas silvestres."
+  ],
+  [
     "CommunityProducts.CP_Fish__name",
     "Pescado"
   ],

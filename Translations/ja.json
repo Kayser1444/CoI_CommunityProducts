@@ -1,5 +1,13 @@
 [
   [
+    "CommunityProducts.CP_Berries__name",
+    "ベリー"
+  ],
+  [
+    "CommunityProducts.CP_Berries__desc",
+    "野生のベリー。"
+  ],
+  [
     "CommunityProducts.CP_Fish__name",
     "魚"
   ],

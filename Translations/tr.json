@@ -1,5 +1,13 @@
 [
   [
+    "CommunityProducts.CP_Berries__name",
+    "Orman meyveleri"
+  ],
+  [
+    "CommunityProducts.CP_Berries__desc",
+    "Yabani orman meyveleri."
+  ],
+  [
     "CommunityProducts.CP_Fish__name",
     "Balık"
   ],
