@@ -1,3 +1,7 @@
+v0.1.3 | 2026-12-03
+* Adds Berries as a shared product that compatible Captain of Industry mods can produce and use
+* Includes the Berries name and description in all 22 game languages
+
 v0.1.2 | 2026-12-02
 * Adds Sardine fillets (CommunityProducts.CP_SardineFillets) and Canned sardines (CommunityProducts.CP_CannedSardines) as shared countable products with custom icons and 3-level LOD cargo models
 * Includes Sardine fillets and Canned sardines names and descriptions for all 22 game languages
