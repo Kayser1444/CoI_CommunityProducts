@@ -57,6 +57,18 @@ fills, how high it sits, and how much clearance it leaves.
   field of view, and resolution. A family that reuses vanilla meshes should
   use the vanilla LOD ladder unless there is a specific reason to change it.
 
+## Hub catalog images
+
+Prepare both images for every new product before publishing its Hub table row.
+Use the approved product icon in a **128×128 PNG** and render the final in-game
+cargo mesh and material in a **64×64 PNG**. Keep the background transparent in
+both images and center the subject with a small margin.
+
+Follow the Hub maintenance workflow to checkpoint the current Markdown and
+upload the two PNGs. Add the Hub image URLs to the product's Icon and Cargo
+preview cells. Reload the public table and verify that both images are in the
+correct row and load at the intended dimensions.
+
 ## Review a cargo asset
 
 1. Record the vanilla reference, imported triangle counts, and full-stack

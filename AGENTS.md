@@ -26,6 +26,10 @@
 - Use Normal Quality compression for Standalone Windows. Keep cargo mipmaps enabled and disable them for UI-only icons. Reuse common maps and include only the maps the shipped assets use.
 - Verify the imported dimensions and compression, compare bundle sizes after a rebuild, and check the art at its in-game display scale. Compare ZIP sizes during release packaging. Document any exception with its visual benefit and measured size increase.
 
+## Hub catalog
+
+- Include both images in every new product row when publishing the Hub description. Use a transparent **128×128 PNG** for the product icon and a transparent **64×64 PNG** for the cargo preview. Follow the [Hub catalog image guidelines](docs/dev/cargo-graphics-guidelines.md#hub-catalog-images).
+
 ## Verify the contribution
 
 - Build the C# project in Debug. If presentation assets changed, rebuild the bundle in the Unity Editor version recorded in `Unity/ProjectSettings/ProjectVersion.txt` and check `mafi_bundles.manifest` lists the bundle.
