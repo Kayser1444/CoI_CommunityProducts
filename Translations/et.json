@@ -30,5 +30,21 @@
   [
     "CommunityProducts.CP_CannedSardines__desc",
     "Plekikarpidesse pakitud konserveeritud sardiinid toidu pikaajaliseks säilitamiseks."
+  ],
+  [
+    "CommunityProducts.CP_PaddyRice__name",
+    "Koorimata riis"
+  ],
+  [
+    "CommunityProducts.CP_PaddyRice__desc",
+    "Koristatud riisiterad koos kestaga, valmis jahvatamiseks."
+  ],
+  [
+    "CommunityProducts.CP_WhiteRice__name",
+    "Valge riis"
+  ],
+  [
+    "CommunityProducts.CP_WhiteRice__desc",
+    "Jahvatatud riis, millelt on eemaldatud kest ja kliid ning mis on pakitud kottidesse."
   ]
 ]

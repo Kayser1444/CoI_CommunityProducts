@@ -30,5 +30,21 @@
   [
     "CommunityProducts.CP_CannedSardines__desc",
     "Sardinas conservadas en latas para el almacenamiento de alimentos a largo plazo."
+  ],
+  [
+    "CommunityProducts.CP_PaddyRice__name",
+    "Arroz con cáscara"
+  ],
+  [
+    "CommunityProducts.CP_PaddyRice__desc",
+    "Grano de arroz cosechado con su cáscara, listo para moler."
+  ],
+  [
+    "CommunityProducts.CP_WhiteRice__name",
+    "Arroz blanco"
+  ],
+  [
+    "CommunityProducts.CP_WhiteRice__desc",
+    "Arroz molido sin cáscara ni salvado, envasado en sacos."
   ]
 ]

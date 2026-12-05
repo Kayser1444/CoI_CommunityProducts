@@ -30,5 +30,21 @@
   [
     "CommunityProducts.CP_CannedSardines__desc",
     "長期保存のために缶詰にされたイワシ。"
+  ],
+  [
+    "CommunityProducts.CP_PaddyRice__name",
+    "籾米"
+  ],
+  [
+    "CommunityProducts.CP_PaddyRice__desc",
+    "収穫した籾殻付きの米。精米用。"
+  ],
+  [
+    "CommunityProducts.CP_WhiteRice__name",
+    "白米"
+  ],
+  [
+    "CommunityProducts.CP_WhiteRice__desc",
+    "籾殻とぬかを取り除き、袋に詰めた精米。"
   ]
 ]

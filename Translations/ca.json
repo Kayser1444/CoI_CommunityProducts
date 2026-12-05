@@ -30,5 +30,21 @@
   [
     "CommunityProducts.CP_CannedSardines__desc",
     "Sardines conservades en llaunes per a l'emmagatzematge d'aliments a llarg termini."
+  ],
+  [
+    "CommunityProducts.CP_PaddyRice__name",
+    "Arròs amb closca"
+  ],
+  [
+    "CommunityProducts.CP_PaddyRice__desc",
+    "Gra d’arròs collit amb la closca intacta, a punt per moldre."
+  ],
+  [
+    "CommunityProducts.CP_WhiteRice__name",
+    "Arròs blanc"
+  ],
+  [
+    "CommunityProducts.CP_WhiteRice__desc",
+    "Arròs molt sense closca ni segó, envasat en sacs."
   ]
 ]

@@ -30,5 +30,21 @@
   [
     "CommunityProducts.CP_CannedSardines__desc",
     "Sardine conservate in scatola per la conservazione alimentare a lungo termine."
+  ],
+  [
+    "CommunityProducts.CP_PaddyRice__name",
+    "Risone"
+  ],
+  [
+    "CommunityProducts.CP_PaddyRice__desc",
+    "Chicchi di riso raccolti con la lolla intatta, pronti per la lavorazione."
+  ],
+  [
+    "CommunityProducts.CP_WhiteRice__name",
+    "Riso bianco"
+  ],
+  [
+    "CommunityProducts.CP_WhiteRice__desc",
+    "Riso lavorato, privato di lolla e crusca e confezionato in sacchi."
   ]
 ]

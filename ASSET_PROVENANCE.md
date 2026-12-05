@@ -31,3 +31,26 @@ existing Fish bundle's crate mesh and normal/smoothness textures where shared.
 Both Berries meshes use 12 triangles. KPIE's Berries product provenance records
 the original procedural berry art, the project-owned plank texture, the
 ImageGen-generated icon, and COI-Keep terms.
+
+## Rice assets
+
+The Paddy Rice and White Rice icons were generated with OpenAI ImageGen from
+the approved rice cargo concept. The White Rice meshes, cargo textures, and
+Paddy Rice material are original Community Products assets created for this
+mod under the repository license.
+
+- Paddy Rice references the same vanilla smooth-pile meshes and LODs as
+  potatoes and retains its own fine-grained material.
+- One White Rice unit is rendered as ten sewn cloth sacks in two interlocking
+  layers of five. The sacks have broad, square shoulders and the lower layer
+  is compressed for a 0.31 m total unit height. The two nearest meshes use 160 and 100
+  triangles per unit. A three-unit stack uses at most 480 triangles.
+  The far mesh uses a 12-triangle
+  silhouette with the group baked into its texture. A broad teal band sits
+  between the red 白米 marking and the lower seam in portrait alignment.
+  Vanilla stacking noise gives the stacked units a slight yaw and offset.
+
+The cargo color and normal maps are 512×512 and use mipmaps. Paddy Rice
+uses the vanilla loose-storage formats for all three maps, including a BC7
+normal map and a 256×256 DXT5 smoothness and metalness map. The icons
+import at 256 pixels with an alpha channel and no mipmaps.

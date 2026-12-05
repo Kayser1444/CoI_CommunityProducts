@@ -30,5 +30,21 @@
   [
     "CommunityProducts.CP_CannedSardines__desc",
     "Konservierte Sardinen in Dosen für die langfristige Lebensmittellagerung."
+  ],
+  [
+    "CommunityProducts.CP_PaddyRice__name",
+    "Rohreis"
+  ],
+  [
+    "CommunityProducts.CP_PaddyRice__desc",
+    "Geernteter Reis mit Spelzen, bereit zum Mahlen."
+  ],
+  [
+    "CommunityProducts.CP_WhiteRice__name",
+    "Weißreis"
+  ],
+  [
+    "CommunityProducts.CP_WhiteRice__desc",
+    "Geschälter und polierter Reis ohne Kleie, in Säcken abgepackt."
   ]
 ]

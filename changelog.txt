@@ -1,3 +1,7 @@
+v0.1.4 | 2026-12-05
+* Adds Paddy Rice as loose cargo and White Rice as bagged unit cargo for compatible mods
+* Includes custom icons, cargo graphics, and names and descriptions in all 22 game languages
+
 v0.1.3 | 2026-12-03
 * Adds Berries as a shared product that compatible Captain of Industry mods can produce and use
 * Includes the Berries name and description in all 22 game languages

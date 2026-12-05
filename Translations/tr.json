@@ -30,5 +30,21 @@
   [
     "CommunityProducts.CP_CannedSardines__desc",
     "Uzun süreli gıda depolaması için konserve kutularında saklanan sardalyalar."
+  ],
+  [
+    "CommunityProducts.CP_PaddyRice__name",
+    "Çeltik"
+  ],
+  [
+    "CommunityProducts.CP_PaddyRice__desc",
+    "Kabuğuyla hasat edilmiş, işlenmeye hazır pirinç taneleri."
+  ],
+  [
+    "CommunityProducts.CP_WhiteRice__name",
+    "Beyaz pirinç"
+  ],
+  [
+    "CommunityProducts.CP_WhiteRice__desc",
+    "Kabuğu ve kepeği ayrılmış, çuvallara doldurulmuş pirinç."
   ]
 ]

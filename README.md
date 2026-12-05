@@ -1,16 +1,22 @@
 # Community Products
 
-Community Products is a dependency for Captain of Industry mods. The catalog defines shared, countable commodities for compatible mods. Producers and recipes can use the same product ID across mods. Fish is available by default. Consuming mods define how players produce, process, and use it.
+Community Products is a dependency for Captain of Industry mods. The catalog defines shared commodities for compatible mods. Producers and recipes can use the same product ID across mods. Fish is available by default. Consuming mods define how players produce, process, and use it.
 
 ## Use products in a mod
 
 Declare "CommunityProducts >= 0.1.2" for the two sardine products or "CommunityProducts >= 0.1.0" for Fish alone under mod_dependencies in the consuming mod's manifest. Construct a ProductProto.ID from the shared product ID and use it in recipes or look up the product in the prototype database. The manifest dependency supplies the load order and a separate assembly reference is unnecessary.
 
-Current shared countable products:
+Current shared products:
+- `CommunityProducts.CP_PaddyRice` — Paddy Rice (loose cargo, harvested rice grain for milling).
+- `CommunityProducts.CP_WhiteRice` — White Rice (unit cargo, milled rice packed in sacks).
 - `CommunityProducts.CP_Berries` (v0.1.3) — wild Berries for gathering, food, and processing mods.
 - `CommunityProducts.CP_Fish` — Fish (raw caught fish; intended producers: fishing mods such as KPIE and Modern Fishing; consumers: processing/food mods).
 - `CommunityProducts.CP_SardineFillets` — Sardine fillets (filleted sardines; intended producers: fishing docks/processing mods such as Modern Fishing; consumers: canneries and food production mods).
 - `CommunityProducts.CP_CannedSardines` — Canned sardines (preserved tinned sardines; intended producers: fish factories/canneries such as Modern Fishing; consumers: settlement food mods and trade contracts).
+
+## Cargo graphics guidelines
+
+Use the [cargo graphics guidelines](docs/dev/cargo-graphics-guidelines.md) to match vanilla cargo on belts, design stacks and loose piles, and verify triangle counts and LODs in game.
 
 ## Texture guidelines
 

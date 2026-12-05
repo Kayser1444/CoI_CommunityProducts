@@ -30,5 +30,21 @@
   [
     "CommunityProducts.CP_CannedSardines__desc",
     "装罐保存的沙丁鱼，适合长期储存食物。"
+  ],
+  [
+    "CommunityProducts.CP_PaddyRice__name",
+    "稻谷"
+  ],
+  [
+    "CommunityProducts.CP_PaddyRice__desc",
+    "收获后仍带壳、可供碾磨的稻谷。"
+  ],
+  [
+    "CommunityProducts.CP_WhiteRice__name",
+    "白米"
+  ],
+  [
+    "CommunityProducts.CP_WhiteRice__desc",
+    "脱壳并去除米糠后装袋的精米。"
   ]
 ]

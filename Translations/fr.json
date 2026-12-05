@@ -30,5 +30,21 @@
   [
     "CommunityProducts.CP_CannedSardines__desc",
     "Sardines conservées en boîtes pour un stockage alimentaire à long terme."
+  ],
+  [
+    "CommunityProducts.CP_PaddyRice__name",
+    "Riz paddy"
+  ],
+  [
+    "CommunityProducts.CP_PaddyRice__desc",
+    "Grains de riz récoltés avec leur enveloppe, prêts à être usinés."
+  ],
+  [
+    "CommunityProducts.CP_WhiteRice__name",
+    "Riz blanc"
+  ],
+  [
+    "CommunityProducts.CP_WhiteRice__desc",
+    "Riz usiné, débarrassé de son enveloppe et de son son, conditionné en sacs."
   ]
 ]

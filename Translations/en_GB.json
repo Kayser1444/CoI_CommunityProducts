@@ -30,5 +30,21 @@
   [
     "CommunityProducts.CP_CannedSardines__desc",
     "Preserved sardines packed in tins for long-term food storage."
+  ],
+  [
+    "CommunityProducts.CP_PaddyRice__name",
+    "Paddy Rice"
+  ],
+  [
+    "CommunityProducts.CP_PaddyRice__desc",
+    "Harvested rice grain with the husk still on, ready for milling."
+  ],
+  [
+    "CommunityProducts.CP_WhiteRice__name",
+    "White Rice"
+  ],
+  [
+    "CommunityProducts.CP_WhiteRice__desc",
+    "Milled rice with the husk and bran removed, packed in sacks."
   ]
 ]

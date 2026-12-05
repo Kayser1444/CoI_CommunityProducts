@@ -30,5 +30,21 @@
   [
     "CommunityProducts.CP_CannedSardines__desc",
     "Konzervdobozba csomagolt tartósított szardínia hosszú távú élelmiszertároláshoz."
+  ],
+  [
+    "CommunityProducts.CP_PaddyRice__name",
+    "Hántolatlan rizs"
+  ],
+  [
+    "CommunityProducts.CP_PaddyRice__desc",
+    "Betakarított, héjas rizsszemek, feldolgozásra készen."
+  ],
+  [
+    "CommunityProducts.CP_WhiteRice__name",
+    "Fehér rizs"
+  ],
+  [
+    "CommunityProducts.CP_WhiteRice__desc",
+    "Héjától és korpájától megtisztított, zsákokba csomagolt rizs."
   ]
 ]

@@ -19,6 +19,13 @@ public sealed class CommunityProductsMod : DataOnlyMod
     private static readonly ProductProto.ID Berries = new("CommunityProducts.CP_Berries");
     private static readonly ProductMeshFamilyProto.ID BerriesMesh = new("CommunityProducts.CP_BerriesMesh");
 
+    private static readonly ProductProto.ID PaddyRice = new("CommunityProducts.CP_PaddyRice");
+    private static readonly ProductMeshFamilyProto.ID PaddyRiceMesh = new("CommunityProducts.CP_PaddyRiceMesh");
+    private static readonly ProductProto.ID WhiteRice = new("CommunityProducts.CP_WhiteRice");
+    private static readonly ProductMeshFamilyProto.ID WhiteRiceMesh = new("CommunityProducts.CP_WhiteRiceMesh");
+
+    private const string PaddyRiceAssets = "Assets/CommunityProducts/PaddyRice/";
+    private const string WhiteRiceAssets = "Assets/CommunityProducts/WhiteRice/";
     private const string BerriesAssets = "Assets/CommunityProducts/Berries/";
     private const string Assets = "Assets/CommunityProducts/Fish/";
     private const string SardineFilletsAssets = "Assets/CommunityProducts/SardineFillets/";
@@ -122,6 +129,60 @@ public sealed class CommunityProductsMod : DataOnlyMod
                     CannedSardinesAssets + "CP_CannedSardines-albedo.png",
                     CannedSardinesAssets + "CP_CannedSardines-normals.png",
                     CannedSardinesAssets + "CP_CannedSardines-smoothmetal.png")),
+            sourceProduct: Ids.Products.Biomass,
+            sourceProductQuantity: PartialQuantity.One));
+
+        RegisterRice(db);
+    }
+
+    private static void RegisterRice(ProtosDb db)
+    {
+        // Potatoes use the smooth loose pile. Share its LODs and keep the existing Community Products family ID.
+        var potatoPile = db.GetOrThrow<ProductMeshFamilyProto>(Ids.Products.MeshFamilies.PileSmooth);
+        db.Add(new ProductMeshFamilyProto(
+            PaddyRiceMesh,
+            Proto.Str.Empty,
+            potatoPile.LodMeshes,
+            CountableProductStackingMode.Auto,
+            allowPackingNoise: false,
+            castShadows: false));
+
+        db.Add(new LooseProductProto(
+            PaddyRice,
+            Proto.CreateStr(PaddyRice, "Paddy Rice", "Harvested rice grain with the husk still on, ready for milling.", "Unhulled rice grain"),
+            isDumpedOnTerrainByDefault: false,
+            isStorable: true,
+            graphics: new LooseProductProto.Gfx(
+                PaddyRiceAssets + "CP_PaddyRicePile.mat",
+                ColorRgba.Empty,
+                PaddyRiceMesh,
+                particleColor: new ColorRgba(177, 130, 59),
+                customIconPath: PaddyRiceAssets + "CP_PaddyRice.png"),
+            sourceProduct: Ids.Products.Biomass,
+            sourceProductQuantity: PartialQuantity.One));
+
+        db.Add(new ProductMeshFamilyProto(
+            WhiteRiceMesh,
+            Proto.Str.Empty,
+            ImmutableArray.Create(
+                new ProductLodMesh(0, WhiteRiceAssets + "CP_WhiteRiceSack-LOD0.obj", authoredAtFinalSize: true),
+                new ProductLodMesh(1, WhiteRiceAssets + "CP_WhiteRiceSack-LOD1.obj", authoredAtFinalSize: true),
+                new ProductLodMesh(2, WhiteRiceAssets + "CP_WhiteRiceSack-LOD2.obj", authoredAtFinalSize: true)),
+            CountableProductStackingMode.Stacked,
+            allowPackingNoise: true,
+            castShadows: true));
+
+        db.Add(new CountableProductProto(
+            WhiteRice,
+            Proto.CreateStr(WhiteRice, "White Rice", "Milled rice with the husk and bran removed, packed in sacks.", "Bagged milled rice"),
+            new CountableProductProto.Gfx(
+                WhiteRiceAssets + "CP_WhiteRice.png",
+                WhiteRiceMesh,
+                new ProductTextures(
+                    WhiteRiceAssets + "CP_WhiteRice-albedo.png",
+                    WhiteRiceAssets + "CP_WhiteRice-normals.png",
+                    WhiteRiceAssets + "CP_WhiteRice-smoothmetal.png"),
+                packingModeOverride: CountableProductStackingMode.Stacked),
             sourceProduct: Ids.Products.Biomass,
             sourceProductQuantity: PartialQuantity.One));
     }

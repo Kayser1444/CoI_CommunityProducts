@@ -2,13 +2,15 @@
   "id": "CommunityProducts",
   "version": "0.1.4",
   "display_name": "Community Products",
-  "description_short": "Shared commodities for Captain of Industry mods, starting with Fish.",
+  "description_short": "Shared Fish, Berries, sardines, and rice for Captain of Industry mods.",
+  "description_long": "Community Products provides shared commodities and cargo graphics for compatible Captain of Industry mods. The library includes Fish, Berries, Sardine fillets, Canned sardines, Paddy Rice, and White Rice. Participating mods define how players produce and use them.",
   "authors": [
     "Kayser",
     "Moriarty",
     "X-Mag-X"
   ],
   "min_game_version": "0.8.8",
+  "max_verified_game_version": "0.8.8d",
   "primary_dlls": ["CommunityProducts.dll"],
   "can_add_to_saved_game": true,
   "can_remove_from_saved_game": false
