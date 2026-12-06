@@ -46,5 +46,21 @@
   [
     "CommunityProducts.CP_WhiteRice__desc",
     "Arròs molt sense closca ni segó, envasat en sacs."
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__name",
+    "Mineral de liti"
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__desc",
+    "Roca rica en liti extreta en brut dels jaciments, llesta per processar."
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__name",
+    "Liti refinat"
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__desc",
+    "Grànuls de liti metàl·lic processat i refinat a partir de mineral de liti o salmorra."
   ]
 ]

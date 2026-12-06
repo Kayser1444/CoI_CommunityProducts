@@ -46,5 +46,21 @@
   [
     "CommunityProducts.CP_WhiteRice__desc",
     "Milled rice with the husk and bran removed, packed in sacks."
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__name",
+    "Lithium ore"
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__desc",
+    "Raw lithium-bearing rock mined from ore deposits, ready for processing."
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__name",
+    "Refined lithium"
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__desc",
+    "Processed lithium metal granules refined from lithium ore or brine."
   ]
 ]

@@ -54,3 +54,21 @@ The cargo color and normal maps are 512×512 and use mipmaps. Paddy Rice
 uses the vanilla loose-storage formats for all three maps, including a BC7
 normal map and a 256×256 DXT5 smoothness and metalness map. The icons
 import at 256 pixels with an alpha channel and no mipmaps.
+
+## Lithium ore and Refined lithium assets
+
+`CP_LithiumOre.png` and `CP_RefinedLithium.png` are custom 2D product icons
+and `CP_LithiumOre-*` / `CP_RefinedLithium-*` are original procedural loose
+pile PBR maps (`512×512` RGB albedo, `512×512` linear BC7 seamless normal map,
+`256×256` linear DXT5 smoothness/metalness map) contributed by Mori from
+Recipes++ under the repository's `LICENSE.md` terms.
+
+- Lithium ore (`CP_LithiumOreMesh`) reuses the vanilla `PileRough` loose-pile
+  mesh family and LOD ladder with its own dark slate and spodumene ore material
+  sharing the loose-pile shader.
+- Refined lithium (`CP_RefinedLithiumMesh`) reuses the vanilla `PileSmooth`
+  loose-pile mesh family and LOD ladder with its own silvery-cyan granular
+  material sharing the loose-pile shader.
+- Icons import at `256×256` DXT5 with alpha and no mipmaps; cargo textures match the
+  vanilla loose-storage formats (`512×512` BC1 color, `512×512` linear BC7
+  normal, `256×256` linear DXT5 smoothness/metalness, mipmaps enabled).

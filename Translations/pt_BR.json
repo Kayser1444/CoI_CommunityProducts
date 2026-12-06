@@ -46,5 +46,21 @@
   [
     "CommunityProducts.CP_WhiteRice__desc",
     "Arroz beneficiado, sem casca nem farelo, embalado em sacos."
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__name",
+    "Minério de lítio"
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__desc",
+    "Rocha bruta rica em lítio extraída de jazidas, pronta para processamento."
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__name",
+    "Lítio refinado"
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__desc",
+    "Grânulos de lítio metálico processado e refinado a partir de minério de lítio ou salmoura."
   ]
 ]

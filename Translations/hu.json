@@ -46,5 +46,21 @@
   [
     "CommunityProducts.CP_WhiteRice__desc",
     "Héjától és korpájától megtisztított, zsákokba csomagolt rizs."
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__name",
+    "Lítiumérc"
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__desc",
+    "Érctelepekből bányászott nyers, lítiumtartalmú kőzet, feldolgozásra készen."
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__name",
+    "Finomított lítium"
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__desc",
+    "Lítiumércből vagy sóléből finomított, feldolgozott fémlítium-granulátum."
   ]
 ]

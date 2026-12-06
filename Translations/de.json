@@ -46,5 +46,21 @@
   [
     "CommunityProducts.CP_WhiteRice__desc",
     "Geschälter und polierter Reis ohne Kleie, in Säcken abgepackt."
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__name",
+    "Lithiumerz"
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__desc",
+    "Rohes lithiumhaltiges Gestein aus Erzvorkommen, bereit zur Weiterverarbeitung."
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__name",
+    "Raffiniertes Lithium"
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__desc",
+    "Verarbeitetes Lithiummetall-Granulat, raffiniert aus Lithiumerz oder Sole."
   ]
 ]

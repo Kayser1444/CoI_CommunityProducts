@@ -46,5 +46,21 @@
   [
     "CommunityProducts.CP_WhiteRice__desc",
     "脫殼並去除米糠後裝袋的精米。"
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__name",
+    "鋰礦石"
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__desc",
+    "從礦床開採的含鋰原礦，可供進一步精煉加工。"
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__name",
+    "精煉鋰"
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__desc",
+    "由鋰礦石或鹽湖滷水提純加工而成的金屬鋰顆粒。"
   ]
 ]

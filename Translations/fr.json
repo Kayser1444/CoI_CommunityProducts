@@ -46,5 +46,21 @@
   [
     "CommunityProducts.CP_WhiteRice__desc",
     "Riz usiné, débarrassé de son enveloppe et de son son, conditionné en sacs."
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__name",
+    "Minerai de lithium"
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__desc",
+    "Roche brute riche en lithium extraite des gisements, prête à être traitée."
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__name",
+    "Lithium raffiné"
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__desc",
+    "Granulés de lithium métallique raffiné à partir de minerai de lithium ou de saumure."
   ]
 ]

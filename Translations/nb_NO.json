@@ -46,5 +46,21 @@
   [
     "CommunityProducts.CP_WhiteRice__desc",
     "Malt ris uten skall og kli, pakket i sekker."
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__name",
+    "Litiummalm"
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__desc",
+    "Rå litiumholdig bergart utvunnet fra malmforekomster, klar for bearbeiding."
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__name",
+    "Raffinert litium"
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__desc",
+    "Bearbeidet metallisk litiumgranulat raffinert fra litiummalm eller saltlake."
   ]
 ]

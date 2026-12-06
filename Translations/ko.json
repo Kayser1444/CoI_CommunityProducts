@@ -46,5 +46,21 @@
   [
     "CommunityProducts.CP_WhiteRice__desc",
     "왕겨와 쌀겨를 제거하고 포대에 담은 도정 쌀."
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__name",
+    "리튬 광석"
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__desc",
+    "광상에서 채굴한 가공 전 리튬 함유 원석."
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__name",
+    "정제 리튬"
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__desc",
+    "리튬 광석이나 염수에서 정제한 금속 리튬 과립."
   ]
 ]

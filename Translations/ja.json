@@ -46,5 +46,21 @@
   [
     "CommunityProducts.CP_WhiteRice__desc",
     "籾殻とぬかを取り除き、袋に詰めた精米。"
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__name",
+    "リチウム鉱石"
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__desc",
+    "鉱床から採掘された加工前のリチウム含有鉱石。"
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__name",
+    "精製リチウム"
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__desc",
+    "リチウム鉱石やかん水から精製された金属リチウム粒。"
   ]
 ]

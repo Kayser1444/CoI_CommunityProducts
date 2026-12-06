@@ -46,5 +46,21 @@
   [
     "CommunityProducts.CP_WhiteRice__desc",
     "Kabuğu ve kepeği ayrılmış, çuvallara doldurulmuş pirinç."
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__name",
+    "Lityum cevheri"
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__desc",
+    "Maden yataklarından çıkarılan, işlenmeye hazır ham lityum içerikli kayaç."
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__name",
+    "Rafine lityum"
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__desc",
+    "Lityum cevherinden veya tuzlu sudan rafine edilmiş işlenmiş metalik lityum granülleri."
   ]
 ]

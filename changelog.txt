@@ -1,3 +1,7 @@
+v0.1.5 | 2026-12-06
+* Adds Lithium ore and Refined lithium as shared loose cargo with custom icons and cargo graphics
+* Includes Lithium ore and Refined lithium names and descriptions in all 22 game languages
+
 v0.1.4 | 2026-12-05
 * Adds Paddy Rice as loose cargo and White Rice as bagged unit cargo for compatible mods
 * Includes custom icons, cargo graphics, and names and descriptions in all 22 game languages

@@ -46,5 +46,21 @@
   [
     "CommunityProducts.CP_WhiteRice__desc",
     "Mletá rýže zbavená slupek a otrub, balená v pytlích."
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__name",
+    "Lithiová ruda"
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__desc",
+    "Surová hornina obsahující lithium vytěžená z ložisek, připravená ke zpracování."
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__name",
+    "Rafinované lithium"
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__desc",
+    "Zpracované granule kovového lithia rafinovaného z lithiové rudy nebo solanky."
   ]
 ]

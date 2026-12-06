@@ -46,5 +46,21 @@
   [
     "CommunityProducts.CP_WhiteRice__desc",
     "Jahvatatud riis, millelt on eemaldatud kest ja kliid ning mis on pakitud kottidesse."
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__name",
+    "Liitiumimaak"
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__desc",
+    "Maardlatest kaevandatud toores liitiumisisaldusega kivim, valmis töötlemiseks."
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__name",
+    "Rafineeritud liitium"
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__desc",
+    "Liitiumimaagist või soolveest rafineeritud töödeldud metallilise liitiumi graanulid."
   ]
 ]

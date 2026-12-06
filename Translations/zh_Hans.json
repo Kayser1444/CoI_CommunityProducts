@@ -46,5 +46,21 @@
   [
     "CommunityProducts.CP_WhiteRice__desc",
     "脱壳并去除米糠后装袋的精米。"
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__name",
+    "锂矿石"
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__desc",
+    "从矿床开采的含锂原矿，可供进一步精炼加工。"
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__name",
+    "精炼锂"
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__desc",
+    "由锂矿石或盐湖卤水提纯加工而成的金属锂颗粒。"
   ]
 ]

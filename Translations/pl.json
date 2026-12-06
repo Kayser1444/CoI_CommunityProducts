@@ -46,5 +46,21 @@
   [
     "CommunityProducts.CP_WhiteRice__desc",
     "Ryż po przemiale, bez łuski i otrębów, pakowany w worki."
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__name",
+    "Ruda litu"
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__desc",
+    "Surowa skała zawierająca lit wydobyta ze złóż, gotowa do przetworzenia."
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__name",
+    "Rafinowany lit"
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__desc",
+    "Przetworzone granulki metalicznego litu rafinowanego z rudy litu lub solanki."
   ]
 ]

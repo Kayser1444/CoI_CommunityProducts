@@ -46,5 +46,21 @@
   [
     "CommunityProducts.CP_WhiteRice__desc",
     "Riso lavorato, privato di lolla e crusca e confezionato in sacchi."
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__name",
+    "Minerale di litio"
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__desc",
+    "Roccia grezza ricca di litio estratta dai giacimenti, pronta per la lavorazione."
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__name",
+    "Litio raffinato"
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__desc",
+    "Granuli di litio metallico raffinato da minerale di litio o salamoia."
   ]
 ]

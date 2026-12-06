@@ -24,8 +24,15 @@ public sealed class CommunityProductsMod : DataOnlyMod
     private static readonly ProductProto.ID WhiteRice = new("CommunityProducts.CP_WhiteRice");
     private static readonly ProductMeshFamilyProto.ID WhiteRiceMesh = new("CommunityProducts.CP_WhiteRiceMesh");
 
+    private static readonly ProductProto.ID LithiumOre = new("CommunityProducts.CP_LithiumOre");
+    private static readonly ProductMeshFamilyProto.ID LithiumOreMesh = new("CommunityProducts.CP_LithiumOreMesh");
+    private static readonly ProductProto.ID RefinedLithium = new("CommunityProducts.CP_RefinedLithium");
+    private static readonly ProductMeshFamilyProto.ID RefinedLithiumMesh = new("CommunityProducts.CP_RefinedLithiumMesh");
+
     private const string PaddyRiceAssets = "Assets/CommunityProducts/PaddyRice/";
     private const string WhiteRiceAssets = "Assets/CommunityProducts/WhiteRice/";
+    private const string LithiumOreAssets = "Assets/CommunityProducts/LithiumOre/";
+    private const string RefinedLithiumAssets = "Assets/CommunityProducts/RefinedLithium/";
     private const string BerriesAssets = "Assets/CommunityProducts/Berries/";
     private const string Assets = "Assets/CommunityProducts/Fish/";
     private const string SardineFilletsAssets = "Assets/CommunityProducts/SardineFillets/";
@@ -133,6 +140,7 @@ public sealed class CommunityProductsMod : DataOnlyMod
             sourceProductQuantity: PartialQuantity.One));
 
         RegisterRice(db);
+        RegisterLithium(db);
     }
 
     private static void RegisterRice(ProtosDb db)
@@ -185,5 +193,50 @@ public sealed class CommunityProductsMod : DataOnlyMod
                 packingModeOverride: CountableProductStackingMode.Stacked),
             sourceProduct: Ids.Products.Biomass,
             sourceProductQuantity: PartialQuantity.One));
+    }
+
+    private static void RegisterLithium(ProtosDb db)
+    {
+        var roughPile = db.GetOrThrow<ProductMeshFamilyProto>(Ids.Products.MeshFamilies.PileRough);
+        db.Add(new ProductMeshFamilyProto(
+            LithiumOreMesh,
+            Proto.Str.Empty,
+            roughPile.LodMeshes,
+            CountableProductStackingMode.Auto,
+            allowPackingNoise: false,
+            castShadows: false));
+
+        db.Add(new LooseProductProto(
+            LithiumOre,
+            Proto.CreateStr(LithiumOre, "Lithium ore", "Raw lithium-bearing rock mined from ore deposits, ready for processing.", "Raw lithium ore"),
+            isDumpedOnTerrainByDefault: false,
+            isStorable: true,
+            graphics: new LooseProductProto.Gfx(
+                LithiumOreAssets + "CP_LithiumOrePile.mat",
+                ColorRgba.Empty,
+                LithiumOreMesh,
+                particleColor: new ColorRgba(124, 148, 162),
+                customIconPath: LithiumOreAssets + "CP_LithiumOre.png")));
+
+        var smoothPile = db.GetOrThrow<ProductMeshFamilyProto>(Ids.Products.MeshFamilies.PileSmooth);
+        db.Add(new ProductMeshFamilyProto(
+            RefinedLithiumMesh,
+            Proto.Str.Empty,
+            smoothPile.LodMeshes,
+            CountableProductStackingMode.Auto,
+            allowPackingNoise: false,
+            castShadows: false));
+
+        db.Add(new LooseProductProto(
+            RefinedLithium,
+            Proto.CreateStr(RefinedLithium, "Refined lithium", "Processed lithium metal granules refined from lithium ore or brine.", "Refined lithium commodity"),
+            isDumpedOnTerrainByDefault: false,
+            isStorable: true,
+            graphics: new LooseProductProto.Gfx(
+                RefinedLithiumAssets + "CP_RefinedLithiumPile.mat",
+                ColorRgba.Empty,
+                RefinedLithiumMesh,
+                particleColor: new ColorRgba(192, 208, 220),
+                customIconPath: RefinedLithiumAssets + "CP_RefinedLithium.png")));
     }
 }

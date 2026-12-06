@@ -46,5 +46,21 @@
   [
     "CommunityProducts.CP_WhiteRice__desc",
     "Gemalen rijst zonder kaf en zemelen, verpakt in zakken."
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__name",
+    "Lithiumerts"
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__desc",
+    "Ruw lithiumhoudend gesteente uit ertsafzettingen, klaar voor verwerking."
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__name",
+    "Geraffineerd lithium"
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__desc",
+    "Verwerkte metallische lithiumkorrels, geraffineerd uit lithiumerts of pekel."
   ]
 ]

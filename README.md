@@ -13,6 +13,8 @@ Current shared products:
 - `CommunityProducts.CP_Fish` — Fish (raw caught fish; intended producers: fishing mods such as KPIE and Modern Fishing; consumers: processing/food mods).
 - `CommunityProducts.CP_SardineFillets` — Sardine fillets (filleted sardines; intended producers: fishing docks/processing mods such as Modern Fishing; consumers: canneries and food production mods).
 - `CommunityProducts.CP_CannedSardines` — Canned sardines (preserved tinned sardines; intended producers: fish factories/canneries such as Modern Fishing; consumers: settlement food mods and trade contracts).
+- `CommunityProducts.CP_LithiumOre` (v0.1.5) — Lithium ore (loose cargo, raw lithium-bearing rock mined from ore deposits; intended producers: mining/world-map deposit mods such as Recipes++; consumers: lithium refining and chemical processing mods).
+- `CommunityProducts.CP_RefinedLithium` (v0.1.5) — Refined lithium (loose cargo, processed lithium metal granules refined from ore or brine; intended producers: lithium refining/evaporation mods such as Recipes++; consumers: battery, electronics, and advanced manufacturing mods).
 
 ## Cargo graphics guidelines
 

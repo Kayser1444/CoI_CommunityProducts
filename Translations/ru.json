@@ -46,5 +46,21 @@
   [
     "CommunityProducts.CP_WhiteRice__desc",
     "Рис, очищенный от шелухи и отрубей и расфасованный в мешки."
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__name",
+    "Литиевая руда"
+  ],
+  [
+    "CommunityProducts.CP_LithiumOre__desc",
+    "Сырая литийсодержащая порода из рудных залежей, готовая к переработке."
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__name",
+    "Рафинированный литий"
+  ],
+  [
+    "CommunityProducts.CP_RefinedLithium__desc",
+    "Гранулы металлического лития, очищенного из литиевой руды или рассола."
   ]
 ]
