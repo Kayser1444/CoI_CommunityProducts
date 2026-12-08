@@ -89,3 +89,6 @@ here relies on the Captain of Industry Modding Policy.
   icon.
 - The icon imports with alpha and no mipmaps under the shared `256` icon cap,
   so it stays at its native `64×64`.
+- `docs/other/coi-hub/natural-gas-icon-128.png` is the Hub catalog icon: the
+  same art upscaled to `116×116` with premultiplied-alpha Lanczos resampling and
+  centered on a transparent `128×128` canvas. It is not part of the game bundle.
