@@ -1,9 +1,9 @@
 {
   "id": "CommunityProducts",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "display_name": "Community Products",
-  "description_short": "Shared Fish, Berries, sardines, rice, and lithium for Captain of Industry mods.",
-  "description_long": "Community Products provides shared commodities and cargo graphics for compatible Captain of Industry mods. The library includes Fish, Berries, Sardine fillets, Canned sardines, Paddy Rice, White Rice, Lithium ore, and Refined lithium. Participating mods define how players produce and use them.",
+  "description_short": "Shared Fish, Berries, sardines, rice, lithium, and natural gas for Captain of Industry mods.",
+  "description_long": "Community Products provides shared commodities and cargo graphics for compatible Captain of Industry mods. The library includes Fish, Berries, Sardine fillets, Canned sardines, Paddy Rice, White Rice, Lithium ore, Refined lithium, and Natural gas. Participating mods define how players produce and use them.",
   "authors": [
     "Kayser",
     "Moriarty",

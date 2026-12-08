@@ -10,6 +10,7 @@ internal static class FishBundleBuilder
     private const string WhiteRiceAssets = "Assets/CommunityProducts/WhiteRice/";
     private const string LithiumOreAssets = "Assets/CommunityProducts/LithiumOre/";
     private const string RefinedLithiumAssets = "Assets/CommunityProducts/RefinedLithium/";
+    private const string NaturalGasAssets = "Assets/CommunityProducts/NaturalGas/";
     private const string BerriesAssets = "Assets/CommunityProducts/Berries/";
     private const string Assets = "Assets/CommunityProducts/Fish/";
     private const string SardineFilletsAssets = "Assets/CommunityProducts/SardineFillets/";
@@ -32,6 +33,7 @@ internal static class FishBundleBuilder
                 LithiumOreAssets + "CP_LithiumOrePile.mat",
                 RefinedLithiumAssets + "CP_RefinedLithium.png",
                 RefinedLithiumAssets + "CP_RefinedLithiumPile.mat",
+                NaturalGasAssets + "CP_NaturalGas.png",
                 WhiteRiceAssets + "CP_WhiteRice.png",
                 WhiteRiceAssets + "CP_WhiteRice-albedo.png",
                 WhiteRiceAssets + "CP_WhiteRice-normals.png",

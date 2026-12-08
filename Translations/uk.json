@@ -62,5 +62,13 @@
   [
     "CommunityProducts.CP_RefinedLithium__desc",
     "Гранули металевого літію, очищеного з літієвої руди або розсолу."
+  ],
+  [
+    "CommunityProducts.CP_NaturalGas__name",
+    "Природний газ"
+  ],
+  [
+    "CommunityProducts.CP_NaturalGas__desc",
+    "Неочищений природний газ, видобутий із підземних родовищ."
   ]
 ]
