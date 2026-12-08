@@ -72,3 +72,20 @@ Recipes++ under the repository's `LICENSE.md` terms.
 - Icons import at `256×256` DXT5 with alpha and no mipmaps; cargo textures match the
   vanilla loose-storage formats (`512×512` BC1 color, `512×512` linear BC7
   normal, `256×256` linear DXT5 smoothness/metalness, mipmaps enabled).
+
+
+## Natural gas assets
+
+`CP_NaturalGas.png` is the 64×64 Natural Gas product icon from Ulisse Wolf's
+Geology & Reservoir Engineering (`Assets/Geothermal/NaturalGas.png`),
+contributed by its author under the repository's `LICENSE.md` terms. It is a
+recolored, hue-shifted variant of the vanilla Fuel Gas icon (same canister and
+flame silhouette, shifted to blue). The vanilla artwork it derives from remains
+MaFi Games' property; `LICENSE.md` grants no rights in game assets, and its use
+here relies on the Captain of Industry Modding Policy.
+
+- Natural gas is a fluid product and has no cargo mesh, cargo textures, or
+  triangle budget. Pipes and tanks use the colors set in code, sampled from the
+  icon.
+- The icon imports with alpha and no mipmaps under the shared `256` icon cap,
+  so it stays at its native `64×64`.

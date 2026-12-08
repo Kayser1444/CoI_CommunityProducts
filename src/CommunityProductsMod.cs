@@ -29,10 +29,13 @@ public sealed class CommunityProductsMod : DataOnlyMod
     private static readonly ProductProto.ID RefinedLithium = new("CommunityProducts.CP_RefinedLithium");
     private static readonly ProductMeshFamilyProto.ID RefinedLithiumMesh = new("CommunityProducts.CP_RefinedLithiumMesh");
 
+    private static readonly ProductProto.ID NaturalGas = new("CommunityProducts.CP_NaturalGas");
+
     private const string PaddyRiceAssets = "Assets/CommunityProducts/PaddyRice/";
     private const string WhiteRiceAssets = "Assets/CommunityProducts/WhiteRice/";
     private const string LithiumOreAssets = "Assets/CommunityProducts/LithiumOre/";
     private const string RefinedLithiumAssets = "Assets/CommunityProducts/RefinedLithium/";
+    private const string NaturalGasAssets = "Assets/CommunityProducts/NaturalGas/";
     private const string BerriesAssets = "Assets/CommunityProducts/Berries/";
     private const string Assets = "Assets/CommunityProducts/Fish/";
     private const string SardineFilletsAssets = "Assets/CommunityProducts/SardineFillets/";
@@ -141,6 +144,7 @@ public sealed class CommunityProductsMod : DataOnlyMod
 
         RegisterRice(db);
         RegisterLithium(db);
+        RegisterNaturalGas(db);
     }
 
     private static void RegisterRice(ProtosDb db)
@@ -238,5 +242,22 @@ public sealed class CommunityProductsMod : DataOnlyMod
                 RefinedLithiumMesh,
                 particleColor: new ColorRgba(192, 208, 220),
                 customIconPath: RefinedLithiumAssets + "CP_RefinedLithium.png")));
+    }
+
+    private static void RegisterNaturalGas(ProtosDb db)
+    {
+        // Raw gas as extracted. Vanilla Fuel Gas remains the treated product, so consuming mods can convert one into the other.
+        db.Add(new FluidProductProto(
+            NaturalGas,
+            Proto.CreateStr(NaturalGas, "Natural gas", "Raw, untreated natural gas as extracted from underground deposits.", "Raw natural gas"),
+            isStorable: true,
+            canBeDiscarded: true,
+            isWaste: false,
+            graphics: new FluidProductProto.Gfx(
+                prefabPath: Option<string>.None,
+                customIconPath: NaturalGasAssets + "CP_NaturalGas.png",
+                color: new ColorRgba(64, 187, 229, 255),
+                transportColor: new ColorRgba(50, 200, 235, 255),
+                transportAccentColor: new ColorRgba(170, 230, 250, 255))));
     }
 }

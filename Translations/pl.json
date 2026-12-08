@@ -62,5 +62,13 @@
   [
     "CommunityProducts.CP_RefinedLithium__desc",
     "Przetworzone granulki metalicznego litu rafinowanego z rudy litu lub solanki."
+  ],
+  [
+    "CommunityProducts.CP_NaturalGas__name",
+    "Gaz ziemny"
+  ],
+  [
+    "CommunityProducts.CP_NaturalGas__desc",
+    "Surowy, nieoczyszczony gaz ziemny wydobyty z podziemnych złóż."
   ]
 ]
