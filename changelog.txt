@@ -1,3 +1,7 @@
+v0.1.6 | 2026-12-08
+* Adds Natural gas (CommunityProducts.CP_NaturalGas) as a shared fluid product with a custom icon, distinct from vanilla Fuel Gas
+* Includes the Natural gas name and description in all 22 game languages
+
 v0.1.5 | 2026-12-06
 * Adds Lithium ore and Refined lithium as shared loose cargo with custom icons and cargo graphics
 * Includes Lithium ore and Refined lithium names and descriptions in all 22 game languages

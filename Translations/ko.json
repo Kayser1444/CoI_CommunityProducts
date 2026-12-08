@@ -62,5 +62,13 @@
   [
     "CommunityProducts.CP_RefinedLithium__desc",
     "리튬 광석이나 염수에서 정제한 금속 리튬 과립."
+  ],
+  [
+    "CommunityProducts.CP_NaturalGas__name",
+    "천연가스"
+  ],
+  [
+    "CommunityProducts.CP_NaturalGas__desc",
+    "지하 매장지에서 추출한 처리되지 않은 원료 천연가스입니다."
   ]
 ]
