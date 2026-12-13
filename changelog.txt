@@ -1,3 +1,8 @@
+v0.2.0 | 2026-12-13
+* Fixed: Unused Community Products appeared in storage and other product selectors even when no active mod used them
+* Products already in stock when a game loads remain visible
+* Use cp_show_all to show unused unlocked products for the session, cp_hide_unused to restore filtering and cp_status to check product visibility
+
 v0.1.6 | 2026-12-08
 * Adds Natural gas (CommunityProducts.CP_NaturalGas) as a shared fluid product with a custom icon, distinct from vanilla Fuel Gas
 
