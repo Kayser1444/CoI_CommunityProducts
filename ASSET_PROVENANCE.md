@@ -34,14 +34,14 @@ ImageGen-generated icon, and COI-Keep terms.
 
 ## Rice assets
 
-The Paddy Rice and White Rice icons were generated with OpenAI ImageGen from
-the approved rice cargo concept. The White Rice meshes, cargo textures, and
-Paddy Rice material are original Community Products assets created for this
+The Paddy rice and White rice icons were generated with OpenAI ImageGen from
+the approved rice cargo concept. The White rice meshes, cargo textures, and
+Paddy rice material are original Community Products assets created for this
 mod under the repository license.
 
-- Paddy Rice references the same vanilla smooth-pile meshes and LODs as
+- Paddy rice references the same vanilla smooth-pile meshes and LODs as
   potatoes and retains its own fine-grained material.
-- One White Rice unit is rendered as ten sewn cloth sacks in two interlocking
+- One White rice unit is rendered as ten sewn cloth sacks in two interlocking
   layers of five. The sacks have broad, square shoulders and the lower layer
   is compressed for a 0.31 m total unit height. The two nearest meshes use 160 and 100
   triangles per unit. A three-unit stack uses at most 480 triangles.
@@ -50,7 +50,7 @@ mod under the repository license.
   between the red 白米 marking and the lower seam in portrait alignment.
   Vanilla stacking noise gives the stacked units a slight yaw and offset.
 
-The cargo color and normal maps are 512×512 and use mipmaps. Paddy Rice
+The cargo color and normal maps are 512×512 and use mipmaps. Paddy rice
 uses the vanilla loose-storage formats for all three maps, including a BC7
 normal map and a 256×256 DXT5 smoothness and metalness map. The icons
 import at 256 pixels with an alpha channel and no mipmaps.
@@ -72,3 +72,22 @@ Recipes++ under the repository's `LICENSE.md` terms.
 - Icons import at `256×256` DXT5 with alpha and no mipmaps; cargo textures match the
   vanilla loose-storage formats (`512×512` BC1 color, `512×512` linear BC7
   normal, `256×256` linear DXT5 smoothness/metalness, mipmaps enabled).
+
+## Natural gas assets
+
+`CP_NaturalGas.png` is the 64×64 Natural Gas product icon from Ulisse Wolf's
+Geology & Reservoir Engineering (`Assets/Geothermal/NaturalGas.png`),
+contributed by its author under the repository's `LICENSE.md` terms. It is a
+recolored, hue-shifted variant of the vanilla Fuel Gas icon (same canister and
+flame silhouette, shifted to blue). The vanilla artwork it derives from remains
+MaFi Games' property; `LICENSE.md` grants no rights in game assets, and its use
+here relies on the Captain of Industry Modding Policy.
+
+- Natural gas is a fluid product and has no cargo mesh, cargo textures, or
+  triangle budget. Pipes and tanks use the colors set in code, sampled from the
+  icon.
+- The icon imports with alpha and no mipmaps under the shared `256` icon cap,
+  so it stays at its native `64×64`.
+- `docs/other/coi-hub/natural-gas-icon-128.png` is the Hub catalog icon: the
+  same art upscaled to `116×116` with premultiplied-alpha Lanczos resampling and
+  centered on a transparent `128×128` canvas. It is not part of the game bundle.

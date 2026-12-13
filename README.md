@@ -1,15 +1,38 @@
 # Community Products
 
-Community Products is a dependency for Captain of Industry mods. The catalog defines shared commodities for compatible mods. Producers and recipes can use the same product ID across mods. Fish is available by default. Consuming mods define how players produce, process, and use it.
+Community Products is a dependency for Captain of Industry mods. The catalog defines shared commodities for compatible mods. Producers and recipes can use the same product ID across mods. All product IDs remain registered even when hidden from pickers. Consuming mods define how players produce, process, and use it.
 
 ## Use products in a mod
 
-Declare "CommunityProducts >= 0.1.2" for the two sardine products or "CommunityProducts >= 0.1.0" for Fish alone under mod_dependencies in the consuming mod's manifest. Construct a ProductProto.ID from the shared product ID and use it in recipes or look up the product in the prototype database. The manifest dependency supplies the load order and a separate assembly reference is unnecessary.
+Declare "CommunityProducts >= 0.2.0" for automatic filtering, "CommunityProducts >= 0.1.6" for Natural gas, "CommunityProducts >= 0.1.2" for the two sardine products or "CommunityProducts >= 0.1.0" for Fish alone under mod_dependencies in the consuming mod's manifest. Construct a ProductProto.ID from the shared product ID and use it in recipes or look up the product in the prototype database. The manifest dependency supplies the load order and a separate assembly reference is unnecessary.
+
+### Product visibility
+
+Storage and other pickers that use the game’s UI unlock list hide unused CP products. CP checks recipes, food, crops, terrain materials, world mines, contracts, quick trades, research unlocks and existing stock at session start. A dependency or ID lookup alone does not signal use.
+
+For products handled only by custom code, mark each product during prototype registration. This also covers products first created after the game starts.
+
+```csharp
+var fish = registrator.PrototypesDb.GetOrThrow<ProductProto>(
+    new ProductProto.ID("CommunityProducts.CP_Fish"));
+((INotInitializedProto)fish).AddTags(Tag.Create<ProductProto>("CommunityProducts.InUse"));
+```
+
+Use `Mafi.Core.Products` and `Mafi.Core.Prototypes`. The tag does not bypass research.
+
+- `cp_status` lists visibility and the first detected use of each product.
+- `cp_show_all` restores unused products hidden by CP for the current session.
+- `cp_hide_unused` resumes automatic filtering.
+
+Reopen the picker after switching modes. These commands leave research, recipes and simulation unlocks unchanged. The filter uses the private UI unlock cache. If the game changes that field, CP skips filtering and logs a warning.
+
+### Catalog
 
 Current shared products:
-- `CommunityProducts.CP_PaddyRice` — Paddy Rice (loose cargo, harvested rice grain for milling).
-- `CommunityProducts.CP_WhiteRice` — White Rice (unit cargo, milled rice packed in sacks).
-- `CommunityProducts.CP_Berries` (v0.1.3) — wild Berries for gathering, food, and processing mods.
+- `CommunityProducts.CP_NaturalGas` (v0.1.6) — Natural gas (fluid extracted from underground deposits for processing into Fuel Gas by compatible mods).
+- `CommunityProducts.CP_PaddyRice` — Paddy rice (loose cargo, harvested rice grain for milling).
+- `CommunityProducts.CP_WhiteRice` — White rice (unit cargo, milled rice packed in sacks).
+- `CommunityProducts.CP_Berries` (v0.1.3) — Berries (wild berries for gathering, food, and processing mods).
 - `CommunityProducts.CP_Fish` — Fish (raw caught fish; intended producers: fishing mods such as KPIE and Modern Fishing; consumers: processing/food mods).
 - `CommunityProducts.CP_SardineFillets` — Sardine fillets (filleted sardines; intended producers: fishing docks/processing mods such as Modern Fishing; consumers: canneries and food production mods).
 - `CommunityProducts.CP_CannedSardines` — Canned sardines (preserved tinned sardines; intended producers: fish factories/canneries such as Modern Fishing; consumers: settlement food mods and trade contracts).
@@ -23,7 +46,7 @@ Use the [cargo graphics guidelines](docs/dev/cargo-graphics-guidelines.md) to ma
 ## Texture guidelines
 
 - Cap cargo textures at **512×512** and product icons at **256×256** in Unity. Use smaller maps when the detail holds up in game. Keep higher-resolution source art when it helps future edits and set the limits in the Unity importer.
-- Use Unity's **Normal Quality** texture compression for the Windows build. Use **BC1 (DXT1)** for opaque color maps and **BC3 (DXT5)** or **BC7** when a color map needs alpha. Import normal maps as **Normal Map** and packed masks as linear textures with sRGB off.
+- Use Unity's **Normal Quality** texture compression for the Windows build. Use **BC1 (DXT1)** for opaque color maps and **BC3 (DXT5)** or **BC7** when a color map needs alpha. Import standard normal maps as **Normal Map**. For standard loose cargo using the shared pile shader, import authored normal textures as **Default**, with sRGB off and **BC7** compression. Import packed masks as linear textures with sRGB off.
 - Keep mipmaps on for world-space cargo textures to improve sampling at a distance. Turn them off for icons used only in the UI. Reuse shared maps and materials where they fit, and include only maps used by the shipped assets.
 - Verify the size and compression of the imported textures for **Standalone Windows**, then rebuild the bundle and compare its size with the previous build. Check the icon in the UI and the cargo at near and far zoom. During release packaging, compare the ZIP size too. Document any higher-resolution or uncompressed texture with its in-game benefit and the measured size increase.
 

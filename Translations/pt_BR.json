@@ -62,5 +62,13 @@
   [
     "CommunityProducts.CP_RefinedLithium__desc",
     "Grânulos de lítio metálico processado e refinado a partir de minério de lítio ou salmoura."
+  ],
+  [
+    "CommunityProducts.CP_NaturalGas__name",
+    "Gás natural"
+  ],
+  [
+    "CommunityProducts.CP_NaturalGas__desc",
+    "Gás natural bruto e não tratado, tal como extraído de jazidas subterrâneas."
   ]
 ]

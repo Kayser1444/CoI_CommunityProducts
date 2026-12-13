@@ -10,6 +10,7 @@
   <ItemGroup>
     <Compile Include="src\**\*.cs" />
     <Reference Include="Mafi" HintPath="$(CaptainIndustryManagedPath)\Mafi.dll" Private="false" />
+    <Reference Include="Mafi.Unity" HintPath="$(CaptainIndustryManagedPath)\Mafi.Unity.dll" Private="false" />
     <Reference Include="Mafi.Base" HintPath="$(CaptainIndustryManagedPath)\Mafi.Base.dll" Private="false" />
     <Reference Include="Mafi.Core" HintPath="$(CaptainIndustryManagedPath)\Mafi.Core.dll" Private="false" />
   </ItemGroup>

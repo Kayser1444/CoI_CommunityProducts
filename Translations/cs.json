@@ -62,5 +62,13 @@
   [
     "CommunityProducts.CP_RefinedLithium__desc",
     "Zpracované granule kovového lithia rafinovaného z lithiové rudy nebo solanky."
+  ],
+  [
+    "CommunityProducts.CP_NaturalGas__name",
+    "Zemní plyn"
+  ],
+  [
+    "CommunityProducts.CP_NaturalGas__desc",
+    "Surový, neupravený zemní plyn vytěžený z podzemních ložisek."
   ]
 ]

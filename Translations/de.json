@@ -62,5 +62,13 @@
   [
     "CommunityProducts.CP_RefinedLithium__desc",
     "Verarbeitetes Lithiummetall-Granulat, raffiniert aus Lithiumerz oder Sole."
+  ],
+  [
+    "CommunityProducts.CP_NaturalGas__name",
+    "Erdgas"
+  ],
+  [
+    "CommunityProducts.CP_NaturalGas__desc",
+    "Rohes, unbehandeltes Erdgas, wie es aus unterirdischen Lagerstätten gefördert wird."
   ]
 ]

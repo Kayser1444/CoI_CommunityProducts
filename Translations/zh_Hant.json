@@ -62,5 +62,13 @@
   [
     "CommunityProducts.CP_RefinedLithium__desc",
     "由鋰礦石或鹽湖滷水提純加工而成的金屬鋰顆粒。"
+  ],
+  [
+    "CommunityProducts.CP_NaturalGas__name",
+    "天然氣"
+  ],
+  [
+    "CommunityProducts.CP_NaturalGas__desc",
+    "從地下礦藏中開採出的未經處理的原始天然氣。"
   ]
 ]
