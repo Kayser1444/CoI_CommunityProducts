@@ -34,7 +34,9 @@ $keys = @(
     "$($manifest.id).CP_LithiumOre__desc",
     "$($manifest.id).CP_LithiumOre__name",
     "$($manifest.id).CP_RefinedLithium__desc",
-    "$($manifest.id).CP_RefinedLithium__name"
+    "$($manifest.id).CP_RefinedLithium__name",
+    "$($manifest.id).CP_NaturalGas__desc",
+    "$($manifest.id).CP_NaturalGas__name"
 ) | Sort-Object
 foreach ($file in $translations) {
     $rows = ConvertFrom-Json -InputObject ([IO.File]::ReadAllText($file.FullName)) -NoEnumerate

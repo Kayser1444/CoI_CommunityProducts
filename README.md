@@ -29,7 +29,6 @@ Reopen the picker after switching modes. These commands leave research, recipes 
 ### Catalog
 
 Current shared products:
-- `CommunityProducts.CP_NaturalGas` (v0.1.6) — Natural gas (fluid extracted from underground deposits for processing into Fuel Gas by compatible mods).
 - `CommunityProducts.CP_PaddyRice` — Paddy rice (loose cargo, harvested rice grain for milling).
 - `CommunityProducts.CP_WhiteRice` — White rice (unit cargo, milled rice packed in sacks).
 - `CommunityProducts.CP_Berries` (v0.1.3) — Berries (wild berries for gathering, food, and processing mods).
@@ -38,6 +37,7 @@ Current shared products:
 - `CommunityProducts.CP_CannedSardines` — Canned sardines (preserved tinned sardines; intended producers: fish factories/canneries such as Modern Fishing; consumers: settlement food mods and trade contracts).
 - `CommunityProducts.CP_LithiumOre` (v0.1.5) — Lithium ore (loose cargo, raw lithium-bearing rock mined from ore deposits; intended producers: mining/world-map deposit mods such as Recipes++; consumers: lithium refining and chemical processing mods).
 - `CommunityProducts.CP_RefinedLithium` (v0.1.5) — Refined lithium (loose cargo, processed lithium metal granules refined from ore or brine; intended producers: lithium refining/evaporation mods such as Recipes++; consumers: battery, electronics, and advanced manufacturing mods).
+- `CommunityProducts.CP_NaturalGas` (v0.1.6) — Natural gas (fluid, raw untreated gas as extracted from underground deposits; distinct from vanilla Fuel Gas, which is the refined product; intended producers: gas wells and World Map rigs in geology/extraction mods such as Geology & Reservoir Engineering; consumers: gas treatment into Fuel Gas, boilers, generators, flares, and ship fuel in energy and chemistry mods).
 
 ## Cargo graphics guidelines
 
