@@ -1,3 +1,6 @@
+Unreleased
+* Polish: Natural gas is now "Surowy gaz ziemny". The game already uses "Gaz ziemny" for Fuel gas, so both products had the same name in Polish
+
 v0.2.0 | 2026-12-13
 * Fixed: Unused Community Products appeared in storage and other product selectors even when no active mod used them
 * Products already in stock when a game loads remain visible
