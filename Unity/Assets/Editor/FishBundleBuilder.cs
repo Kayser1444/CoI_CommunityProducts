@@ -66,9 +66,6 @@ internal static class FishBundleBuilder
                 CannedSardinesAssets + "CP_CannedSardines-albedo.png",
                 CannedSardinesAssets + "CP_CannedSardines-normals.png",
                 CannedSardinesAssets + "CP_CannedSardines-smoothmetal.png",
-                NuclearCargoAssets + "CP_Barrel-LOD0.obj",
-                NuclearCargoAssets + "CP_Puck-LOD0.obj",
-                NuclearCargoAssets + "CP_Box-LOD0.obj",
                 NuclearCargoAssets + "CP_Flat-normals.png",
                 NuclearCargoAssets + "CP_Matte-smoothmetal.png",
                 CommunityProductsAssets + "HeavyWater/CP_HeavyWater.png",
@@ -97,7 +94,6 @@ internal static class FishBundleBuilder
                 CommunityProductsAssets + "PlasmaModule/CP_PlasmaModule-albedo.png",
                 CommunityProductsAssets + "MedicalSupplies4/CP_MedicalSupplies4.png",
                 CommunityProductsAssets + "MedicalSupplies4/CP_MedicalSupplies4-albedo.png",
-                CommunityProductsAssets + "PlasmaModule/CP_PlasmaModule-LOD0.obj",
             },
         };
 

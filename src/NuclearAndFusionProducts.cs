@@ -1,4 +1,5 @@
 using Mafi;
+using Mafi.Base;
 using Mafi.Collections.ImmutableCollections;
 using Mafi.Core.Products;
 using Mafi.Core.Prototypes;
@@ -16,9 +17,11 @@ namespace CommunityProducts;
 /// Horizon keeps its recipes, buildings and research, the Medical supplies IV healthcare values
 /// and the decay of Depleted fission products, and loads its old saves through its own migration.
 ///
-/// The unit products use the cargo meshes and albedo maps of Fusion Horizon's prefabs, now drawn
-/// through mesh families like the other Community Products cargo. Fusion Horizon's materials had
-/// no normal or smoothness map, so all seven share a flat normal map and a matte smoothness map.
+/// The unit products use the same cargo meshes as Fusion Horizon's prefabs, which are the game's
+/// own: the vanilla Barrel, Puck and Box mesh families, and the custom meshes of vanilla Asteroid
+/// booster parts for the Plasma module. They are referenced from the game, not copied. The albedo
+/// maps are Fusion Horizon's; its materials had no normal or smoothness map, so all seven share a
+/// flat normal map and a matte smoothness map.
 /// </summary>
 internal static class NuclearAndFusionProducts
 {
@@ -42,19 +45,9 @@ internal static class NuclearAndFusionProducts
     internal static readonly ProductProto.ID PlasmaModule = new("CommunityProducts.CP_PlasmaModule");
     internal static readonly ProductProto.ID MedicalSupplies4 = new("CommunityProducts.CP_MedicalSupplies4");
 
-    private static readonly ProductMeshFamilyProto.ID CanduRodMesh = new("CommunityProducts.CP_CanduRodMesh");
-    private static readonly ProductMeshFamilyProto.ID DupicRodMesh = new("CommunityProducts.CP_DupicRodMesh");
-    private static readonly ProductMeshFamilyProto.ID DupicSpentFuelMesh = new("CommunityProducts.CP_DupicSpentFuelMesh");
-    private static readonly ProductMeshFamilyProto.ID IndustrialIsotopesMesh = new("CommunityProducts.CP_IndustrialIsotopesMesh");
-    private static readonly ProductMeshFamilyProto.ID DepletedFissionProductsMesh = new("CommunityProducts.CP_DepletedFissionProductsMesh");
-    private static readonly ProductMeshFamilyProto.ID PlasmaModuleMesh = new("CommunityProducts.CP_PlasmaModuleMesh");
-    private static readonly ProductMeshFamilyProto.ID MedicalSupplies4Mesh = new("CommunityProducts.CP_MedicalSupplies4Mesh");
 
     private const string Assets = "Assets/CommunityProducts/";
     private const string SharedCargo = Assets + "NuclearCargo/";
-    private const string BarrelMesh = SharedCargo + "CP_Barrel-LOD0.obj";
-    private const string PuckMesh = SharedCargo + "CP_Puck-LOD0.obj";
-    private const string BoxMesh = SharedCargo + "CP_Box-LOD0.obj";
     private const string FlatNormals = SharedCargo + "CP_Flat-normals.png";
     private const string MatteSmoothMetal = SharedCargo + "CP_Matte-smoothmetal.png";
 
@@ -157,18 +150,18 @@ internal static class NuclearAndFusionProducts
             isStorable: true, canBeDiscarded: true,
             color: new ColorRgba(226, 88, 255), pipeColor: new ColorRgba(163, 0, 163), pipeAccentColor: new ColorRgba(255, 133, 169));
 
-        AddUnit(db, CanduRod, CanduRodMesh, BarrelMesh, "CANDU Rod",
+        AddUnit(db, CanduRod, Ids.Products.MeshFamilies.Barrel, "CANDU Rod",
             "A CANDU fuel rod consisting of compacted uranium-bearing material enclosed in a sturdy " +
             "steel cladding, ready for use in heavy-water reactors.");
 
-        AddUnit(db, DupicRod, DupicRodMesh, BarrelMesh, "DUPIC Rod",
+        AddUnit(db, DupicRod, Ids.Products.MeshFamilies.Barrel, "DUPIC Rod",
             "A fuel rod fabricated directly from spent light-water-reactor fuel via the OREOX process — " +
             "repeated oxidation/reduction cycles that mechanically pulverize and re-sinter the spent " +
             "fuel into new pellets, without ever chemically separating out plutonium. Still fissile " +
             "enough for a heavy-water-moderated CANDU reactor, though less refined than dedicated CANDU " +
             "or MOX rods. Usable only in CANDU II and CANDU III reactors.");
 
-        AddUnit(db, DupicSpentFuel, DupicSpentFuelMesh, BarrelMesh, "DUPIC Spent Fuel",
+        AddUnit(db, DupicSpentFuel, Ids.Products.MeshFamilies.Barrel, "DUPIC Spent Fuel",
             "Spent fuel discharged from a DUPIC Rod burned in a CANDU II or III reactor. Having already " +
             "been irradiated once in a light-water reactor before being refabricated into a DUPIC Rod, " +
             "its isotopic composition is too degraded for the simple mechanical OREOX process to " +
@@ -176,25 +169,26 @@ internal static class NuclearAndFusionProducts
             "still be reprocessed into Blanket Fuel for a Fast Breeder Reactor's breeding blanket, same " +
             "as regular Spent Fuel or Spent MOX.", radioactivity: SpentFuelRadioactivity);
 
-        AddUnit(db, IndustrialIsotopes, IndustrialIsotopesMesh, PuckMesh, "Industrial Isotopes",
+        AddUnit(db, IndustrialIsotopes, Ids.Products.MeshFamilies.Puck, "Industrial Isotopes",
             "A refined mix of fission platinum-group metals (ruthenium, rhodium, palladium) and sealed " +
             "radioactive sources (caesium-137, strontium-90), separated out from Fission Products. " +
             "Stable and safe to store and transport as-is, unlike short-lived medical isotopes such as " +
             "technetium-99m. Used in advanced medical supply manufacturing.", radioactivity: SpentFuelRadioactivity);
 
-        AddUnit(db, DepletedFissionProducts, DepletedFissionProductsMesh, BarrelMesh, "Depleted Fission Products",
+        AddUnit(db, DepletedFissionProducts, Ids.Products.MeshFamilies.Barrel, "Depleted Fission Products",
             "The residual mix left over after Industrial Isotopes have been separated out of Fission " +
             "Products. Having lost its caesium-137/strontium-90 fraction — the isotopes that dominate " +
             "activity on a human timescale — it becomes safe to dispose of somewhat sooner than " +
             "untreated Fission Products, but must still be kept in radioactive waste storage until it " +
             "decays.", radioactivity: FissionProductRadioactivity);
 
-        AddUnit(db, PlasmaModule, PlasmaModuleMesh, Assets + "PlasmaModule/CP_PlasmaModule-LOD0.obj", "Plasma Module",
+        AddUnit(db, PlasmaModule, Ids.Products.MeshFamilies.Barrel, "Plasma Module",
             "A sealed glass-encased cartridge containing refined plasma, built to power advanced " +
             "medical equipment such as plasma scalpels and sterilization systems — plasma medicine " +
-            "devices use sealed modules like this rather than raw plasma directly.");
+            "devices use sealed modules like this rather than raw plasma directly.",
+            customLodMeshes: BoosterPartsMeshes(db));
 
-        AddUnit(db, MedicalSupplies4, MedicalSupplies4Mesh, BoxMesh, "Medical Supplies IV",
+        AddUnit(db, MedicalSupplies4, Ids.Products.MeshFamilies.Box, "Medical Supplies IV",
             "The most advanced tier of medical supplies, combining Industrial Isotopes for nuclear " +
             "medicine (diagnostics, radiotherapy) with Plasma Modules for advanced plasma-based medical " +
             "equipment such as plasma scalpels and sterilization systems.");
@@ -221,29 +215,35 @@ internal static class NuclearAndFusionProducts
     }
 
     private static void AddUnit(
-        ProtosDb db, ProductProto.ID id, ProductMeshFamilyProto.ID meshFamily, string meshPath,
-        string name, string description, int radioactivity = 0)
+        ProtosDb db, ProductProto.ID id, ProductMeshFamilyProto.ID meshFamily,
+        string name, string description, int radioactivity = 0,
+        ImmutableArray<ProductLodMesh> customLodMeshes = default)
     {
         string key = id.Value.Substring("CommunityProducts.".Length);
         string folder = Assets + key.Substring("CP_".Length) + "/";
-        db.Add(new ProductMeshFamilyProto(
-            meshFamily,
-            Proto.Str.Empty,
-            ImmutableArray.Create(new ProductLodMesh(0, meshPath, authoredAtFinalSize: true)),
-            CountableProductStackingMode.Auto,
-            allowPackingNoise: false,
-            castShadows: true));
-
         db.Add(new CountableProductProto(
             id,
             Proto.CreateStr(id, name, description, "Nuclear or fusion unit product"),
             new CountableProductProto.Gfx(
                 folder + key + ".png",
                 meshFamily,
-                new ProductTextures(folder + key + "-albedo.png", FlatNormals, MatteSmoothMetal)),
+                new ProductTextures(folder + key + "-albedo.png", FlatNormals, MatteSmoothMetal),
+                customLodMeshes: customLodMeshes),
             maxQuantityPerTransportedProduct: MaxQuantityOnBelt,
             isStorable: true,
             radioactivity: radioactivity,
             isWaste: false));
+    }
+
+    /// <summary>
+    /// The meshes of vanilla Asteroid booster parts, which the Plasma module has always used. Read
+    /// from the vanilla product, registered before any mod, so the path stays the game's own.
+    /// Without it the Plasma module falls back to the plain barrel of its mesh family.
+    /// </summary>
+    private static ImmutableArray<ProductLodMesh> BoosterPartsMeshes(ProtosDb db)
+    {
+        return db.TryGetProto(Ids.Products.AsteroidBoosterParts, out CountableProductProto boosterParts)
+            ? boosterParts.Graphics.CustomLodMeshes
+            : default;
     }
 }
