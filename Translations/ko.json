@@ -70,5 +70,157 @@
   [
     "CommunityProducts.CP_NaturalGas__desc",
     "지하 매장지에서 추출한 처리되지 않은 원료 천연가스입니다."
+  ],
+  [
+    "CommunityProducts.CP_HeavyWater__name",
+    "중수"
+  ],
+  [
+    "CommunityProducts.CP_HeavyWater__desc",
+    "중수소를 농축한 물로, 첨단 원자로에서 중성자 감속재로 쓰이며 안정적이고 효율적인 핵분열을 가능하게 합니다."
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterHigh__name",
+    "중수 (고압)"
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterHigh__desc",
+    "CANDU 원자로의 1차 계통에서 고압으로 유지되는 중수로, 감속재이자 냉각재입니다. 노심의 열을 흡수한 뒤 밀도가 높고 뜨거우며 에너지가 가득한 유체로 원자로에서 나옵니다."
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterHighTritium__name",
+    "중수 (고압, 삼중수소 함유)"
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterHighTritium__desc",
+    "CANDU III 원자로의 냉각 회로에서 나온 고압 중수입니다. 오랜 중성자 노출로 용존 삼중수소가 많아졌으므로, 삼중수소와 중수(초고압)를 재사용하려면 삼중수소 분리기로 처리해야 합니다."
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterSuperPressurized__name",
+    "중수 (초고압)"
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterSuperPressurized__desc",
+    "밀도가 더욱 높은 초고압 중수로, 삼중수소 분리기가 CANDU III 원자로의 삼중수소가 풍부한 냉각재를 분리할 때 순수한 삼중수소와 함께 회수합니다. 압력이 더 높아 열교환기가 일반 물을 초고압 증기로 바꿀 수 있습니다."
+  ],
+  [
+    "CommunityProducts.CP_Deuterium__name",
+    "중수소"
+  ],
+  [
+    "CommunityProducts.CP_Deuterium__desc",
+    "중수소는 수소의 무거운 동위원소로, 기체 상태에서는 D₂ 분자로 존재합니다. 가볍고 안정적이며 방사성이 없는 기체로, 독특한 동위원소 특성 덕분에 원자력과 과학 분야에 쓰입니다."
+  ],
+  [
+    "CommunityProducts.CP_Helium__name",
+    "헬륨"
+  ],
+  [
+    "CommunityProducts.CP_Helium__desc",
+    "헬륨은 매우 가볍고 불활성이며 반응하지 않는 비활성 기체입니다. 안정적이고 불에 타지 않으며, 밀도가 낮고 화학 반응성이 전혀 없어 극저온, 과학, 산업 분야에 쓰입니다."
+  ],
+  [
+    "CommunityProducts.CP_HeliumHigh__name",
+    "헬륨 (고압)"
+  ],
+  [
+    "CommunityProducts.CP_HeliumHigh__desc",
+    "고압으로 압축하고 고온으로 가열한 헬륨으로, 화학적 불활성을 완전히 유지합니다. 이 상태에서는 매우 안정적인 열매체가 되어 첨단 냉각 시스템, 열전달, 그리고 극한 온도를 견디는 가볍고 깨끗한 기체가 필요한 산업 공정에 이상적입니다."
+  ],
+  [
+    "CommunityProducts.CP_Tritium__name",
+    "삼중수소"
+  ],
+  [
+    "CommunityProducts.CP_Tritium__desc",
+    "삼중수소는 양성자 하나와 중성자 둘로 이루어진 수소의 방사성 동위원소입니다. 약한 베타선을 내는 가볍고 불안정한 기체로, 원자력과 과학 분야 및 자체 발광 광원 제작에 쓰입니다."
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__name",
+    "핵융합 연료"
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__desc",
+    "핵융합 연료는 중수소와 삼중수소를 최적의 비율로 섞은 핵융합로용 첨단 연료입니다. 에너지 밀도가 높고 매우 효율적인 핵융합 반응을 가능하게 하며 차세대 에너지 시스템의 기반이 됩니다."
+  ],
+  [
+    "CommunityProducts.CP_PlasmaDirty__name",
+    "오염된 플라스마"
+  ],
+  [
+    "CommunityProducts.CP_PlasmaDirty__desc",
+    "핵융합로에서 추출한 이온화 유체로 중수소, 헬륨, 삼중수소 같은 기체 불순물을 포함합니다. 완전히 융합되지 않은 가벼운 원자핵 때문에 거동이 불안정하고 발광이 불규칙합니다. 공정의 부산물로, 또는 동위원소 재결합 연구에 쓰입니다."
+  ],
+  [
+    "CommunityProducts.CP_RefinedPlasma__name",
+    "정제 플라스마"
+  ],
+  [
+    "CommunityProducts.CP_RefinedPlasma__desc",
+    "원료 플라스마를 정화해 얻은 고압 플라스마입니다. 아직 잔류 불순물과 헬륨이 남아 있어 더 안정적이지만 충분히 순수하지는 않습니다. 비원자력 산업 공정에 쓰려면 한 번 더 정제해야 합니다."
+  ],
+  [
+    "CommunityProducts.CP_Plasma__name",
+    "플라스마"
+  ],
+  [
+    "CommunityProducts.CP_Plasma__desc",
+    "정제의 마지막 단계에서 얻는 완전히 정화된 플라스마입니다. 불순물이 없고 조성이 안정적이어서 첨단 산업 공정에 적합합니다."
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__name",
+    "CANDU 연료봉"
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__desc",
+    "압축한 우라늄 물질을 튼튼한 강철 피복관에 넣은 CANDU 연료봉으로, 중수로에서 바로 사용할 수 있습니다."
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__name",
+    "DUPIC 연료봉"
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__desc",
+    "경수로의 사용후 핵연료로 OREOX 공정을 통해 직접 만드는 연료봉입니다. 산화와 환원을 반복해 사용후 핵연료를 기계적으로 분쇄하고, 플루토늄을 화학적으로 분리하지 않은 채 새 펠릿으로 다시 소결합니다. 전용 CANDU 연료봉이나 MOX 연료봉보다 덜 정제되었지만 중수 감속 CANDU 원자로에는 충분한 핵분열성이 있습니다. CANDU II와 CANDU III 원자로에서만 쓸 수 있습니다."
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__name",
+    "사용후 DUPIC 연료"
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__desc",
+    "CANDU II 또는 III 원자로에서 연소된 DUPIC 연료봉의 사용후 핵연료입니다. DUPIC 연료봉으로 가공되기 전에 이미 경수로에서 조사되었기 때문에 동위원소 조성이 너무 열화되어 단순한 기계적 OREOX 공정으로는 두 번째 재활용을 할 수 없습니다. 즉, 더는 DUPIC 연료봉으로 만들 수 없습니다. 하지만 일반 사용후 핵연료나 사용후 MOX처럼 고속증식로의 증식 블랭킷에 쓰는 블랭킷 연료로 재처리할 수 있습니다."
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__name",
+    "산업용 동위원소"
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__desc",
+    "핵분열 생성물에서 분리한 백금족 금속(루테늄, 로듐, 팔라듐)과 밀봉 방사선원(세슘-137, 스트론튬-90)의 정제 혼합물입니다. 테크네튬-99m 같은 단수명 의료용 동위원소와 달리 안정적이어서 그대로 안전하게 저장하고 운송할 수 있습니다. 첨단 의료용품 제조에 쓰입니다."
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__name",
+    "감손 핵분열 생성물"
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__desc",
+    "핵분열 생성물에서 산업용 동위원소를 분리하고 남은 혼합물입니다. 인간의 시간 척도에서 방사능 대부분을 차지하는 세슘-137과 스트론튬-90이 빠져 있어 처리하지 않은 핵분열 생성물보다 조금 일찍 안전하게 처분할 수 있지만, 붕괴할 때까지 방사성 폐기물 저장소에 보관해야 합니다."
+  ],
+  [
+    "CommunityProducts.CP_PlasmaModule__name",
+    "플라스마 모듈"
+  ],
+  [
+    "CommunityProducts.CP_PlasmaModule__desc",
+    "정제 플라스마를 담은 밀봉 유리 카트리지로, 플라스마 메스와 멸균 시스템 같은 첨단 의료 장비에 쓰입니다. 이런 장비는 원료 플라스마를 직접 쓰지 않고 이와 같은 밀봉 모듈을 사용합니다."
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__name",
+    "의료용품 IV"
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__desc",
+    "가장 발전된 등급의 의료용품으로, 핵의학(진단, 방사선 치료)용 산업용 동위원소와 플라스마 메스, 멸균 시스템 같은 첨단 의료 장비용 플라스마 모듈을 결합합니다."
   ]
 ]

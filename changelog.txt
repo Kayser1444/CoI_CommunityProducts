@@ -1,4 +1,6 @@
 Unreleased
+* Adds 19 nuclear and fusion products first made for Fusion Horizon: 12 fluids (Heavy Water and its High, Tritium-rich and Super-Pressurized forms, Deuterium, Helium, Helium (High), Tritium, Fusion Core Fuel, Plasma Dirty, Refined Plasma, Plasma) and 7 unit products (CANDU Rod, DUPIC Rod, DUPIC Spent Fuel, Industrial Isotopes, Depleted Fission Products, Plasma Module, Medical Supplies IV)
+* Includes their icons and cargo albedo maps from Fusion Horizon, and their names and descriptions in all 22 game languages. The unit products use the game's own Barrel, Puck and Box meshes and the Asteroid booster parts meshes, referenced from the game
 * Polish: Natural gas is now "Surowy gaz ziemny". The game already uses "Gaz ziemny" for Fuel gas, so both products had the same name in Polish
 
 v0.2.0 | 2026-12-13

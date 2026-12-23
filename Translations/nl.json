@@ -70,5 +70,157 @@
   [
     "CommunityProducts.CP_NaturalGas__desc",
     "Ruw, onbehandeld aardgas zoals het uit ondergrondse voorkomens wordt gewonnen."
+  ],
+  [
+    "CommunityProducts.CP_HeavyWater__name",
+    "Zwaar water"
+  ],
+  [
+    "CommunityProducts.CP_HeavyWater__desc",
+    "Zwaar water is met deuterium verrijkt water dat als neutronenmoderator wordt gebruikt in geavanceerde kernreactoren en stabiele, efficiënte kernsplijting mogelijk maakt."
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterHigh__name",
+    "Zwaar water (hoge druk)"
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterHigh__desc",
+    "Zwaar water dat onder hoge druk wordt gehouden in de primaire kringloop van een CANDU-reactor, waar het zowel moderator als koelmiddel is. Nadat het de warmte van de kern heeft opgenomen, verlaat het de reactor als een dichte, hete en energierijke vloeistof."
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterHighTritium__name",
+    "Zwaar water (hoge druk, tritiumrijk)"
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterHighTritium__desc",
+    "Zwaar water onder hoge druk uit de koelkringloop van een CANDU III-reactor. Langdurige blootstelling aan neutronen heeft het verrijkt met opgelost tritium. Een tritiumscheider moet het verwerken om het tritium en het zware water (superhoge druk) terug te winnen voordat ze opnieuw kunnen worden gebruikt."
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterSuperPressurized__name",
+    "Zwaar water (superhoge druk)"
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterSuperPressurized__desc",
+    "Een nog dichtere vorm van zwaar water onder superhoge druk, die een tritiumscheider samen met zuiver tritium terugwint uit het tritiumrijke koelmiddel van een CANDU III-reactor. Door de extra druk kan een warmtewisselaar gewoon water omzetten in stoom onder superhoge druk."
+  ],
+  [
+    "CommunityProducts.CP_Deuterium__name",
+    "Deuterium"
+  ],
+  [
+    "CommunityProducts.CP_Deuterium__desc",
+    "Deuterium is de zware isotoop van waterstof en komt als gas voor in de vorm van D₂-moleculen. Het is een licht, stabiel en niet-radioactief gas dat vanwege zijn unieke isotopeneigenschappen in nucleaire en wetenschappelijke toepassingen wordt gebruikt."
+  ],
+  [
+    "CommunityProducts.CP_Helium__name",
+    "Helium"
+  ],
+  [
+    "CommunityProducts.CP_Helium__desc",
+    "Helium is een extreem licht, inert en niet-reactief edelgas. Het is stabiel en onbrandbaar en wordt vanwege zijn lage dichtheid en volledige chemische inertie gebruikt in cryogene, wetenschappelijke en industriële toepassingen."
+  ],
+  [
+    "CommunityProducts.CP_HeliumHigh__name",
+    "Helium (hoge druk)"
+  ],
+  [
+    "CommunityProducts.CP_HeliumHigh__desc",
+    "Helium dat tot hoge druk is samengeperst en tot hoge temperatuur is verhit, met behoud van zijn volledige chemische inertie. In deze toestand is het een uiterst stabiel warmtemedium, ideaal voor geavanceerde koelsystemen, warmteoverdracht en industriële processen die een licht, schoon gas nodig hebben dat bestand is tegen extreme temperaturen."
+  ],
+  [
+    "CommunityProducts.CP_Tritium__name",
+    "Tritium"
+  ],
+  [
+    "CommunityProducts.CP_Tritium__desc",
+    "Tritium is een radioactieve isotoop van waterstof met één proton en twee neutronen. Het is een licht, instabiel gas dat zwakke bètastraling uitzendt en wordt gebruikt in nucleaire en wetenschappelijke toepassingen en voor zelflichtende lichtbronnen."
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__name",
+    "Fusiebrandstof"
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__desc",
+    "Fusiebrandstof is een geavanceerde brandstof voor fusiereactoren, bestaande uit een geoptimaliseerd mengsel van deuterium en tritium. Ze heeft een hoge energiedichtheid, maakt zeer efficiënte fusiereacties mogelijk en is de basis voor energiesystemen van de volgende generatie."
+  ],
+  [
+    "CommunityProducts.CP_PlasmaDirty__name",
+    "Vervuild plasma"
+  ],
+  [
+    "CommunityProducts.CP_PlasmaDirty__desc",
+    "Een geïoniseerd fluïdum uit een fusiereactor met gasvormige onzuiverheden zoals deuterium, helium en tritium. Het mengsel gedraagt zich instabiel en licht onregelmatig op door lichte kernen die niet volledig zijn gefuseerd. Het wordt gebruikt als bijproduct van het proces of voor onderzoek naar isotopenrecombinatie."
+  ],
+  [
+    "CommunityProducts.CP_RefinedPlasma__name",
+    "Geraffineerd plasma"
+  ],
+  [
+    "CommunityProducts.CP_RefinedPlasma__desc",
+    "Hogedrukplasma dat ontstaat door ruw plasma te zuiveren. Het bevat nog resten van onzuiverheden en helium en is daardoor stabieler, maar niet zuiver genoeg. Er is nog een raffinagestap nodig voordat het in niet-nucleaire industriële processen kan worden gebruikt."
+  ],
+  [
+    "CommunityProducts.CP_Plasma__name",
+    "Plasma"
+  ],
+  [
+    "CommunityProducts.CP_Plasma__desc",
+    "Volledig gezuiverd plasma uit de laatste raffinagefase. Het bevat geen onzuiverheden en heeft een stabiele samenstelling, waardoor het geschikt is voor geavanceerde industriële processen."
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__name",
+    "CANDU-staaf"
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__desc",
+    "Een CANDU-splijtstofstaaf van samengeperst uraniumhoudend materiaal in een stevig stalen omhulsel, klaar voor gebruik in zwaarwaterreactoren."
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__name",
+    "DUPIC-staaf"
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__desc",
+    "Een splijtstofstaaf die met het OREOX-proces direct uit verbruikte splijtstof van lichtwaterreactoren wordt gemaakt: herhaalde cycli van oxidatie en reductie verpulveren de verbruikte splijtstof mechanisch en sinteren haar opnieuw tot tabletten, zonder plutonium chemisch af te scheiden. Nog splijtbaar genoeg voor een met zwaar water gemodereerde CANDU-reactor, maar minder verfijnd dan CANDU- of MOX-staven. Alleen bruikbaar in CANDU II- en CANDU III-reactoren."
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__name",
+    "Verbruikte DUPIC-splijtstof"
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__desc",
+    "Verbruikte splijtstof van een DUPIC-staaf uit een CANDU II- of III-reactor. Omdat ze al in een lichtwaterreactor was bestraald voordat ze een DUPIC-staaf werd, is haar isotopensamenstelling te sterk gedegradeerd om door het eenvoudige mechanische OREOX-proces nogmaals te worden gerecycled: er kunnen geen nieuwe DUPIC-staven van worden gemaakt. Ze kan nog wel worden opgewerkt tot mantelsplijtstof voor de kweekmantel van een snelle kweekreactor, net als gewone verbruikte splijtstof of verbruikte MOX."
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__name",
+    "Industriële isotopen"
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__desc",
+    "Een geraffineerd mengsel van metalen uit de platinagroep (ruthenium, rodium, palladium) en ingekapselde radioactieve bronnen (cesium-137, strontium-90), afgescheiden uit splijtingsproducten. Stabiel en veilig op te slaan en te vervoeren, anders dan kortlevende medische isotopen zoals technetium-99m. Wordt gebruikt voor geavanceerde medische benodigdheden."
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__name",
+    "Verarmde splijtingsproducten"
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__desc",
+    "Het restmengsel dat overblijft nadat industriële isotopen uit splijtingsproducten zijn afgescheiden. Zonder cesium-137 en strontium-90, de isotopen die de activiteit op menselijke tijdschaal bepalen, kan het iets eerder veilig worden afgevoerd dan onbehandelde splijtingsproducten, maar het moet in een opslag voor radioactief afval blijven tot het vervallen is."
+  ],
+  [
+    "CommunityProducts.CP_PlasmaModule__name",
+    "Plasmamodule"
+  ],
+  [
+    "CommunityProducts.CP_PlasmaModule__desc",
+    "Een verzegelde glazen patroon met geraffineerd plasma voor geavanceerde medische apparatuur zoals plasmascalpels en sterilisatiesystemen, die zulke verzegelde modules gebruiken in plaats van direct ruw plasma."
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__name",
+    "Medische benodigdheden IV"
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__desc",
+    "Het meest geavanceerde niveau van medische benodigdheden: industriële isotopen voor nucleaire geneeskunde (diagnostiek, radiotherapie) gecombineerd met plasmamodules voor geavanceerde medische apparatuur zoals plasmascalpels en sterilisatiesystemen."
   ]
 ]

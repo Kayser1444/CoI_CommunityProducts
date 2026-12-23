@@ -91,3 +91,23 @@ here relies on the Captain of Industry Modding Policy.
 - `docs/other/coi-hub/natural-gas-icon-128.png` is the Hub catalog icon: the
   same art upscaled to `116×116` with premultiplied-alpha Lanczos resampling and
   centered on a transparent `128×128` canvas. It is not part of the game bundle.
+
+## Nuclear and fusion product assets
+
+The 19 product icons (`CP_<Product>.png`, 64 × 64) and the seven cargo albedo
+maps (`CP_<Product>-albedo.png`, 1024 × 1024 source, imported at 512) were
+copied from Fusion Horizon by Ulisse Wolf (`Assets/FusionHorizon/ProductIcons`
+and `Assets/FusionHorizon/RawMeshSource`), which is under the same COI-Open 1.0
+license. Credit to Ulisse Wolf is kept under its condition 4.
+
+No cargo mesh is copied. Fusion Horizon's product prefabs used meshes taken
+from the game's files, so the unit products reference the game's own assets
+instead: the vanilla Barrel (CANDU Rod, DUPIC Rod, DUPIC Spent Fuel, Depleted
+Fission Products), Puck (Industrial Isotopes) and Box (Medical Supplies IV)
+mesh families, and the custom meshes of vanilla Asteroid booster parts
+(Plasma Module).
+
+`NuclearCargo/CP_Flat-normals.png` and `NuclearCargo/CP_Matte-smoothmetal.png`
+(64 × 64) are flat maps generated for this repository. They reproduce Fusion
+Horizon's materials, which had no normal or smoothness map (Standard shader,
+metallic 0, smoothness 0.5).
