@@ -70,5 +70,157 @@
   [
     "CommunityProducts.CP_NaturalGas__desc",
     "Föld alatti lelőhelyekről kitermelt, kezeletlen nyers földgáz."
+  ],
+  [
+    "CommunityProducts.CP_HeavyWater__name",
+    "Nehézvíz"
+  ],
+  [
+    "CommunityProducts.CP_HeavyWater__desc",
+    "A nehézvíz deutériummal dúsított víz, amelyet fejlett atomreaktorokban neutronmoderátorként használnak; stabil és hatékony maghasadást tesz lehetővé."
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterHigh__name",
+    "Nehézvíz (nagynyomású)"
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterHigh__desc",
+    "A CANDU-reaktor primer körében nagy nyomáson tartott nehézvíz, amely egyszerre moderátor és hűtőközeg. A zóna hőjét felvéve sűrű, forró, energiával teli folyadékként hagyja el a reaktort."
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterHighTritium__name",
+    "Nehézvíz (nagynyomású, tríciumban gazdag)"
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterHighTritium__desc",
+    "A CANDU III reaktor hűtőköréből származó nagynyomású nehézvíz. A tartós neutronsugárzás oldott tríciummal dúsította, ezért tríciumleválasztóban kell feldolgozni, hogy a trícium és a nehézvíz (szupernagy nyomású) újra felhasználható legyen."
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterSuperPressurized__name",
+    "Nehézvíz (szupernagy nyomású)"
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterSuperPressurized__desc",
+    "A nehézvíz még sűrűbb, szupernagy nyomású formája, amelyet a tríciumleválasztó tiszta tríciummal együtt nyer vissza a CANDU III reaktor tríciumban gazdag hűtőközegéből. A többletnyomás révén a hőcserélő a közönséges vizet szupernagy nyomású gőzzé tudja alakítani."
+  ],
+  [
+    "CommunityProducts.CP_Deuterium__name",
+    "Deutérium"
+  ],
+  [
+    "CommunityProducts.CP_Deuterium__desc",
+    "A deutérium a hidrogén nehéz izotópja, amely gáz halmazállapotban D₂-molekulákból áll. Könnyű, stabil, nem radioaktív gáz, amelyet egyedi izotópos tulajdonságai miatt nukleáris és tudományos célokra használnak."
+  ],
+  [
+    "CommunityProducts.CP_Helium__name",
+    "Hélium"
+  ],
+  [
+    "CommunityProducts.CP_Helium__desc",
+    "A hélium rendkívül könnyű, semleges, nem reakcióképes nemesgáz. Stabil, nem gyúlékony, és kis sűrűsége, valamint teljes kémiai semlegessége miatt kriogén, tudományos és ipari célokra használják."
+  ],
+  [
+    "CommunityProducts.CP_HeliumHigh__name",
+    "Hélium (nagynyomású)"
+  ],
+  [
+    "CommunityProducts.CP_HeliumHigh__desc",
+    "Nagy nyomásra sűrített és magas hőmérsékletre hevített hélium, amely teljesen megőrzi kémiai semlegességét. Ilyen körülmények között rendkívül stabil hőhordozó, ideális fejlett hűtőrendszerekhez, hőátadáshoz és olyan ipari folyamatokhoz, amelyekhez könnyű, tiszta, szélsőséges hőmérsékletet álló gáz kell."
+  ],
+  [
+    "CommunityProducts.CP_Tritium__name",
+    "Trícium"
+  ],
+  [
+    "CommunityProducts.CP_Tritium__desc",
+    "A trícium a hidrogén radioaktív izotópja, egy protonból és két neutronból áll. Könnyű, instabil gáz, amely gyenge béta-sugárzást bocsát ki. Nukleáris és tudományos célokra, valamint önvilágító fényforrások gyártásához használják."
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__name",
+    "Fúziós üzemanyag"
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__desc",
+    "A fúziós üzemanyag fúziós reaktorok fejlett üzemanyaga, deutérium és trícium optimalizált keveréke. Nagy az energiasűrűsége, igen hatékony fúziós reakciókat tesz lehetővé, és az új generációs energiarendszerek alapja."
+  ],
+  [
+    "CommunityProducts.CP_PlasmaDirty__name",
+    "Szennyezett plazma"
+  ],
+  [
+    "CommunityProducts.CP_PlasmaDirty__desc",
+    "Fúziós reaktorból kinyert ionizált közeg, amely gáznemű szennyeződéseket, például deutériumot, héliumot és tríciumot tartalmaz. A keverék instabilan viselkedik, és egyenetlenül világít a nem teljesen egyesült könnyű atommagok miatt. A folyamat mellékterméke, illetve az izotóp-rekombináció vizsgálatára szolgál."
+  ],
+  [
+    "CommunityProducts.CP_RefinedPlasma__name",
+    "Finomított plazma"
+  ],
+  [
+    "CommunityProducts.CP_RefinedPlasma__desc",
+    "A nyers plazma tisztításával kapott nagynyomású plazma. Még maradék szennyeződést és héliumot tartalmaz, ezért stabilabb, de nem elég tiszta. További finomítás szükséges, mielőtt nem nukleáris ipari folyamatokban használható lenne."
+  ],
+  [
+    "CommunityProducts.CP_Plasma__name",
+    "Plazma"
+  ],
+  [
+    "CommunityProducts.CP_Plasma__desc",
+    "A finomítás utolsó szakaszából származó, teljesen tisztított plazma. Szennyeződésektől mentes, összetétele stabil, ezért fejlett ipari folyamatokhoz alkalmas."
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__name",
+    "CANDU-rúd"
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__desc",
+    "Tömörített urántartalmú anyagból készült, erős acélburkolatú CANDU-fűtőelemrúd, amely készen áll a nehézvizes reaktorokban való használatra."
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__name",
+    "DUPIC-rúd"
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__desc",
+    "Könnyűvizes reaktorok kiégett fűtőelemeiből közvetlenül, OREOX-eljárással gyártott fűtőelemrúd: ismételt oxidációs és redukciós ciklusok mechanikusan porítják a kiégett üzemanyagot, majd új pasztillákká szinterelik, a plutónium kémiai leválasztása nélkül. Nehézvízzel moderált CANDU-reaktorhoz még elég hasadóképes, bár kevésbé finomított, mint a CANDU- vagy MOX-rudak. Csak CANDU II és CANDU III reaktorban használható."
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__name",
+    "Kiégett DUPIC-fűtőelem"
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__desc",
+    "CANDU II vagy III reaktorban elégetett DUPIC-rúdból származó kiégett fűtőelem. Mivel már DUPIC-rúddá alakítása előtt is besugározták egy könnyűvizes reaktorban, izotóp-összetétele túlságosan leromlott ahhoz, hogy az egyszerű mechanikus OREOX-eljárás másodszor is újrahasznosítsa: további DUPIC-rúd nem készíthető belőle. Köpeny-üzemanyaggá azonban feldolgozható a gyors tenyészreaktor tenyésztőköpenye számára, akárcsak a szokásos kiégett fűtőelem vagy a kiégett MOX."
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__name",
+    "Ipari izotópok"
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__desc",
+    "Hasadási termékekből leválasztott, finomított keverék platinacsoportbeli fémekből (ruténium, ródium, palládium) és zárt sugárforrásokból (cézium-137, stroncium-90). Stabil, biztonságosan tárolható és szállítható, szemben a rövid élettartamú orvosi izotópokkal, mint a technécium-99m. Fejlett orvosi ellátmány gyártásához használják."
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__name",
+    "Szegényített hasadási termékek"
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__desc",
+    "Az ipari izotópok leválasztása után a hasadási termékekből megmaradó keverék. A cézium-137 és a stroncium-90, vagyis az emberi időléptékben az aktivitást meghatározó izotópok nélkül valamivel hamarabb ártalmatlanítható biztonságosan, mint a kezeletlen hasadási termékek, de lebomlásáig radioaktívhulladék-tárolóban kell tartani."
+  ],
+  [
+    "CommunityProducts.CP_PlasmaModule__name",
+    "Plazmamodul"
+  ],
+  [
+    "CommunityProducts.CP_PlasmaModule__desc",
+    "Finomított plazmát tartalmazó zárt üvegpatron, amely fejlett orvosi berendezéseket, például plazmaszikéket és sterilizáló rendszereket táplál. Ezek nem közvetlenül nyers plazmát, hanem ilyen zárt modulokat használnak."
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__name",
+    "Orvosi ellátmány IV"
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__desc",
+    "Az orvosi ellátmány legfejlettebb szintje: a nukleáris medicina (diagnosztika, sugárterápia) ipari izotópjait ötvözi a fejlett orvosi berendezések, például plazmaszikék és sterilizáló rendszerek plazmamoduljaival."
   ]
 ]

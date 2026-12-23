@@ -70,5 +70,157 @@
   [
     "CommunityProducts.CP_NaturalGas__desc",
     "Gas naturale grezzo e non trattato, così come estratto dai giacimenti sotterranei."
+  ],
+  [
+    "CommunityProducts.CP_HeavyWater__name",
+    "Acqua Pesante"
+  ],
+  [
+    "CommunityProducts.CP_HeavyWater__desc",
+    "L'acqua pesante è una forma di acqua arricchita in deuterio utilizzata come moderatore di neutroni nei reattori nucleari avanzati, consentendo processi di fissione stabili ed efficienti."
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterHigh__name",
+    "Acqua Pesante ad alta pressione"
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterHigh__desc",
+    "L'acqua pesante ad alta pressione è una forma di acqua deuterata mantenuta ad alta pressione nel circuito primario di un reattore CANDU, dove funge sia da moderatore che da refrigerante, uscendo dal reattore come fluido denso, caldo ed energizzato dopo aver assorbito il calore dal nocciolo."
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterHighTritium__name",
+    "Acqua Pesante ad alta pressione, ricca di Trizio"
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterHighTritium__desc",
+    "Una forma di acqua pesante ad alta pressione prelevata dal circuito di raffreddamento di un reattore CANDU III. L'esposizione prolungata ai neutroni la arricchisce di trizio disciolto, per cui deve essere trattata da un Separatore di Trizio per recuperare sia il trizio sia l'Acqua Pesante Super Pressurizzata."
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterSuperPressurized__name",
+    "Acqua Pesante Super Pressurizzata"
+  ],
+  [
+    "CommunityProducts.CP_HeavyWaterSuperPressurized__desc",
+    "Una forma di acqua pesante ancora più densa e super pressurizzata, recuperata da un Separatore di Trizio insieme al trizio puro durante la separazione del refrigerante ricco di trizio prelevato da un reattore CANDU III. La sua pressione extra permette a uno scambiatore di calore di portare l'acqua ordinaria fino a vapore super pressurizzato."
+  ],
+  [
+    "CommunityProducts.CP_Deuterium__name",
+    "Deuterio"
+  ],
+  [
+    "CommunityProducts.CP_Deuterium__desc",
+    "Il deuterio è l'isotopo pesante dell'idrogeno, che esiste in forma gassosa sotto forma di molecole di D₂. Si tratta di un gas leggero, stabile e non radioattivo, utilizzato in applicazioni nucleari e scientifiche grazie alle sue proprietà isotopiche uniche."
+  ],
+  [
+    "CommunityProducts.CP_Helium__name",
+    "Elio"
+  ],
+  [
+    "CommunityProducts.CP_Helium__desc",
+    "L'elio è un gas nobile estremamente leggero, inerte e non reattivo. È stabile, non infiammabile e viene impiegato in applicazioni criogeniche, scientifiche e industriali grazie alla sua bassa densità e alla totale assenza di reattività chimica."
+  ],
+  [
+    "CommunityProducts.CP_HeliumHigh__name",
+    "Elio ad alta pressione"
+  ],
+  [
+    "CommunityProducts.CP_HeliumHigh__desc",
+    "L'elio (ad alta concentrazione) ad alta pressione è un gas nobile compresso portato a temperature elevate, pur conservando la sua totale inerzia chimica. In queste condizioni, diventa un fluido termico estremamente stabile, ideale per sistemi di raffreddamento avanzati, trasferimento di calore e processi industriali che richiedono un gas leggero, pulito e resistente a temperature estreme."
+  ],
+  [
+    "CommunityProducts.CP_Tritium__name",
+    "Trizio"
+  ],
+  [
+    "CommunityProducts.CP_Tritium__desc",
+    "Il trizio è un isotopo radioattivo dell'idrogeno, costituito da un protone e due neutroni. È un gas leggero e instabile che emette una debole radiazione beta e viene utilizzato in applicazioni nucleari e scientifiche, nonché nella produzione di sorgenti luminose autosufficienti."
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__name",
+    "Combustibile per il reattore a fusione"
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__desc",
+    "Il combustibile per il reattore a fusione è un combustibile avanzato destinato ai reattori a fusione, costituito da una miscela ottimizzata di deuterio e trizio. Offre un'elevata densità energetica e consente reazioni di fusione altamente efficienti, rappresentando la base per i sistemi energetici di prossima generazione."
+  ],
+  [
+    "CommunityProducts.CP_PlasmaDirty__name",
+    "Plasma Sporco"
+  ],
+  [
+    "CommunityProducts.CP_PlasmaDirty__desc",
+    "Un fluido ionizzato estratto da un reattore a fusione, contenente impurità gassose quali deuterio, elio e trizio. La miscela presenta un comportamento instabile e una luminosità irregolare a causa della presenza di nuclei leggeri che non hanno completato la fusione. Viene utilizzata come sottoprodotto del processo o per studi sulla ricombinazione isotopica."
+  ],
+  [
+    "CommunityProducts.CP_RefinedPlasma__name",
+    "Plasma Raffinato"
+  ],
+  [
+    "CommunityProducts.CP_RefinedPlasma__desc",
+    "Plasma ad alta pressione ottenuto dalla purificazione del plasma grezzo. Contiene ancora impurità residue ed elio, il che lo rende più stabile ma non sufficientemente puro. Richiede un'ulteriore fase di raffinazione prima di poter essere utilizzato in processi industriali non nucleari."
+  ],
+  [
+    "CommunityProducts.CP_Plasma__name",
+    "Plasma"
+  ],
+  [
+    "CommunityProducts.CP_Plasma__desc",
+    "Plasma completamente purificato ottenuto dalla fase finale della raffinazione del plasma trattato. È privo di impurità e presenta una composizione stabile, il che lo rende adatto all'impiego in processi industriali avanzati."
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__name",
+    "Barra di CANDU"
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__desc",
+    "Una barra di combustibile CANDU costituita da materiale uranifero compattato racchiuso in un robusto rivestimento in acciaio, pronta per l'uso nei reattori ad acqua pesante."
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__name",
+    "Barra DUPIC"
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__desc",
+    "Una barra di combustibile fabbricata direttamente dal combustibile esausto di un reattore ad acqua leggera tramite il processo OREOX — cicli ripetuti di ossidazione/riduzione che sbriciolano meccanicamente e risinterizzano il combustibile esausto in nuove pastiglie, senza mai separare chimicamente il plutonio. Ancora sufficientemente fissile per un reattore CANDU moderato ad acqua pesante, anche se meno raffinata delle barre CANDU o MOX dedicate. Utilizzabile solo nei reattori CANDU II e CANDU III."
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__name",
+    "Combustibile Esausto DUPIC"
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__desc",
+    "Combustibile esausto scaricato da una Barra DUPIC bruciata in un reattore CANDU II o III. Essendo già stato irraggiato una volta in un reattore ad acqua leggera prima di essere rifabbricato in Barra DUPIC, la sua composizione isotopica è troppo degradata perché il semplice processo meccanico OREOX possa riciclarlo una seconda volta — non può più essere riprocessato in altre Barre DUPIC. Può però ancora essere riprocessato in Blanket Fuel per il mantello fertile di un Reattore Autofertilizzante, come il normale Combustibile Esausto Nucleare o lo Spent Mox."
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__name",
+    "Isotopi Industriali"
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__desc",
+    "Una miscela raffinata di metalli nobili di fissione (rutenio, rodio, palladio) e sorgenti radioattive sigillate (cesio-137, stronzio-90), separati dai Prodotti di Fissione. Stabile e sicura da stoccare e trasportare così com'è, a differenza degli isotopi medici a vita brevissima come il tecnezio-99m. Usata nella fabbricazione di forniture mediche avanzate."
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__name",
+    "Prodotti di Fissione Impoveriti"
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__desc",
+    "La miscela residua che resta dopo la separazione degli Isotopi Industriali dai Prodotti di Fissione. Avendo perso la frazione di cesio-137/stronzio-90 — gli isotopi che dominano l'attività su scala temporale umana — diventa sicura da smaltire un po' prima dei Prodotti di Fissione non trattati, ma deve comunque essere tenuta in un deposito radioattivo fino al decadimento."
+  ],
+  [
+    "CommunityProducts.CP_PlasmaModule__name",
+    "Modulo al Plasma"
+  ],
+  [
+    "CommunityProducts.CP_PlasmaModule__desc",
+    "Una cartuccia sigillata in vetro contenente plasma raffinato, costruita per alimentare apparecchiature mediche avanzate come bisturi al plasma e sistemi di sterilizzazione — i dispositivi di medicina al plasma usano moduli sigillati come questo invece del plasma grezzo diretto."
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__name",
+    "Forniture Mediche IV"
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__desc",
+    "Il tier più avanzato di forniture mediche, che combina Isotopi Industriali per la medicina nucleare (diagnostica, radioterapia) con Moduli al Plasma per apparecchiature mediche avanzate al plasma come bisturi al plasma e sistemi di sterilizzazione."
   ]
 ]
