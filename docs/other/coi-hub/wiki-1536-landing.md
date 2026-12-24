@@ -1,0 +1,1 @@
+Browse Products to see what compatible mods can produce and use. Unused products stay hidden in storage selectors by default. Run `cp_status` in the console to see why a product is visible or hidden.
