@@ -110,3 +110,18 @@ mesh families.
 (64 × 64) are flat maps generated for this repository. They reproduce Fusion
 Horizon's materials, which had no normal or smoothness map (Standard shader,
 metallic 0, smoothness 0.5).
+
+### Imported vanilla cargo geometry
+
+Measured from the installed game bundle `shared_5bb6` by summing submesh
+index counts and dividing by three. The close-up load uses three LOD0 units.
+The separate vanilla stack mesh is listed independently.
+
+| Vanilla family | LOD0 | LOD1 | LOD2 | Three units | Stack mesh |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Barrel | 60 | 22 | 10 | 180 | 16 |
+| Puck | 60 | 22 | 10 | 180 | 10 |
+| Box | 12 | — | — | 36 | 10 |
+
+The vanilla Box family registers only LOD0. Barrel is 1 m high per unit
+with triangular packing. Puck and Box are 0.33 m high per unit.

@@ -10,7 +10,7 @@
     "X-Mag-X"
   ],
   "min_game_version": "0.8.8",
-  "max_verified_game_version": "0.8.8d",
+  "max_verified_game_version": "0.8.9",
   "primary_dlls": ["CommunityProducts.dll"],
   "can_add_to_saved_game": true,
   "can_remove_from_saved_game": false
