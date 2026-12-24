@@ -65,10 +65,106 @@
   ],
   [
     "CommunityProducts.CP_NaturalGas__name",
-    "Gaz ziemny"
+    "Surowy gaz ziemny"
   ],
   [
     "CommunityProducts.CP_NaturalGas__desc",
     "Surowy, nieoczyszczony gaz ziemny wydobyty z podziemnych złóż."
+  ],
+  [
+    "CommunityProducts.CP_HeavyWater__name",
+    "Ciężka woda"
+  ],
+  [
+    "CommunityProducts.CP_HeavyWater__desc",
+    "Ciężka woda to woda wzbogacona w deuter, używana jako moderator neutronów w zaawansowanych reaktorach jądrowych. Umożliwia stabilne i wydajne rozszczepienie."
+  ],
+  [
+    "CommunityProducts.CP_Deuterium__name",
+    "Deuter"
+  ],
+  [
+    "CommunityProducts.CP_Deuterium__desc",
+    "Deuter to ciężki izotop wodoru, który w postaci gazowej występuje jako cząsteczki D₂. Jest lekkim, stabilnym i nieradioaktywnym gazem, używanym w zastosowaniach jądrowych i naukowych ze względu na wyjątkowe właściwości izotopowe."
+  ],
+  [
+    "CommunityProducts.CP_Helium__name",
+    "Hel"
+  ],
+  [
+    "CommunityProducts.CP_Helium__desc",
+    "Hel to niezwykle lekki, obojętny i niereaktywny gaz szlachetny. Jest stabilny i niepalny, a dzięki małej gęstości i całkowitej bierności chemicznej stosuje się go w kriogenice, nauce i przemyśle."
+  ],
+  [
+    "CommunityProducts.CP_Tritium__name",
+    "Tryt"
+  ],
+  [
+    "CommunityProducts.CP_Tritium__desc",
+    "Tryt to radioaktywny izotop wodoru złożony z jednego protonu i dwóch neutronów. Jest lekkim, nietrwałym gazem emitującym słabe promieniowanie beta, używanym w zastosowaniach jądrowych i naukowych oraz do produkcji samoświecących źródeł światła."
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__name",
+    "Paliwo termojądrowe"
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__desc",
+    "Paliwo termojądrowe to zaawansowane paliwo do reaktorów termojądrowych, złożone ze zoptymalizowanej mieszanki deuteru i trytu. Ma dużą gęstość energii, umożliwia bardzo wydajne reakcje fuzji i stanowi podstawę systemów energetycznych nowej generacji."
+  ],
+  [
+    "CommunityProducts.CP_Plasma__name",
+    "Plazma"
+  ],
+  [
+    "CommunityProducts.CP_Plasma__desc",
+    "W pełni oczyszczona plazma z ostatniego etapu rafinacji. Nie zawiera zanieczyszczeń i ma stabilny skład, dzięki czemu nadaje się do zaawansowanych procesów przemysłowych."
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__name",
+    "Pręt CANDU"
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__desc",
+    "Pręt paliwowy CANDU ze sprasowanego materiału uranowego w wytrzymałej stalowej koszulce, gotowy do użycia w reaktorach ciężkowodnych."
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__name",
+    "Pręt DUPIC"
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__desc",
+    "Pręt paliwowy wytwarzany bezpośrednio z wypalonego paliwa reaktorów lekkowodnych w procesie OREOX: powtarzane cykle utleniania i redukcji mechanicznie rozdrabniają wypalone paliwo i spiekają je ponownie w nowe pastylki, bez chemicznego oddzielania plutonu. Wciąż wystarczająco rozszczepialny dla moderowanego ciężką wodą reaktora CANDU, choć mniej oczyszczony niż pręty CANDU lub MOX. Można go używać tylko w reaktorach CANDU II i CANDU III."
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__name",
+    "Wypalone paliwo DUPIC"
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__desc",
+    "Wypalone paliwo z pręta DUPIC spalonego w reaktorze CANDU II lub III. Ponieważ było już napromieniowane w reaktorze lekkowodnym, zanim stało się prętem DUPIC, jego skład izotopowy jest zbyt zdegradowany, aby prosty mechaniczny proces OREOX przetworzył je po raz drugi: nie da się z niego zrobić kolejnych prętów DUPIC. Nadal można je przerobić na paliwo płaszczowe dla płaszcza powielającego reaktora prędkiego powielającego, tak jak zwykłe wypalone paliwo lub wypalony MOX."
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__name",
+    "Izotopy przemysłowe"
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__desc",
+    "Oczyszczona mieszanka metali z grupy platynowców (ruten, rod, pallad) i zamkniętych źródeł promieniotwórczych (cez-137, stront-90), wydzielona z produktów rozszczepienia. Stabilna oraz bezpieczna w przechowywaniu i transporcie, w odróżnieniu od krótkożyciowych izotopów medycznych, takich jak technet-99m. Używana do produkcji zaawansowanych środków medycznych."
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__name",
+    "Zubożone produkty rozszczepienia"
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__desc",
+    "Mieszanka pozostała po wydzieleniu izotopów przemysłowych z produktów rozszczepienia. Bez cezu-137 i strontu-90, izotopów decydujących o aktywności w ludzkiej skali czasu, można ją bezpiecznie usunąć nieco wcześniej niż nieprzetworzone produkty rozszczepienia, ale do czasu rozpadu musi pozostać w składowisku odpadów radioaktywnych."
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__name",
+    "Środki medyczne IV"
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__desc",
+    "Najbardziej zaawansowany poziom środków medycznych: łączy izotopy przemysłowe dla medycyny nuklearnej (diagnostyka, radioterapia) z modułami plazmowymi dla zaawansowanego sprzętu medycznego, takiego jak skalpele plazmowe i systemy sterylizacji."
   ]
 ]

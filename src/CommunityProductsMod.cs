@@ -152,6 +152,7 @@ public sealed class CommunityProductsMod : DataOnlyMod
         RegisterRice(db);
         RegisterLithium(db);
         RegisterNaturalGas(db);
+        NuclearAndFusionProducts.Register(db);
     }
 
     private static void RegisterRice(ProtosDb db)

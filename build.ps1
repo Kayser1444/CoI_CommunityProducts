@@ -36,7 +36,31 @@ $keys = @(
     "$($manifest.id).CP_RefinedLithium__desc",
     "$($manifest.id).CP_RefinedLithium__name",
     "$($manifest.id).CP_NaturalGas__desc",
-    "$($manifest.id).CP_NaturalGas__name"
+    "$($manifest.id).CP_NaturalGas__name",
+    "$($manifest.id).CP_HeavyWater__desc",
+    "$($manifest.id).CP_HeavyWater__name",
+    "$($manifest.id).CP_Deuterium__desc",
+    "$($manifest.id).CP_Deuterium__name",
+    "$($manifest.id).CP_Helium__desc",
+    "$($manifest.id).CP_Helium__name",
+    "$($manifest.id).CP_Tritium__desc",
+    "$($manifest.id).CP_Tritium__name",
+    "$($manifest.id).CP_FusionCoreFuel__desc",
+    "$($manifest.id).CP_FusionCoreFuel__name",
+    "$($manifest.id).CP_Plasma__desc",
+    "$($manifest.id).CP_Plasma__name",
+    "$($manifest.id).CP_CanduRod__desc",
+    "$($manifest.id).CP_CanduRod__name",
+    "$($manifest.id).CP_DupicRod__desc",
+    "$($manifest.id).CP_DupicRod__name",
+    "$($manifest.id).CP_DupicSpentFuel__desc",
+    "$($manifest.id).CP_DupicSpentFuel__name",
+    "$($manifest.id).CP_IndustrialIsotopes__desc",
+    "$($manifest.id).CP_IndustrialIsotopes__name",
+    "$($manifest.id).CP_DepletedFissionProducts__desc",
+    "$($manifest.id).CP_DepletedFissionProducts__name",
+    "$($manifest.id).CP_MedicalSupplies4__desc",
+    "$($manifest.id).CP_MedicalSupplies4__name"
 ) | Sort-Object
 foreach ($file in $translations) {
     $rows = ConvertFrom-Json -InputObject ([IO.File]::ReadAllText($file.FullName)) -NoEnumerate
