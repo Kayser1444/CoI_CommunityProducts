@@ -80,30 +80,6 @@
     "Tungt vatten är vatten anrikat på deuterium som används som neutronmoderator i avancerade kärnreaktorer och möjliggör stabil och effektiv fission."
   ],
   [
-    "CommunityProducts.CP_HeavyWaterHigh__name",
-    "Tungt vatten (högtryck)"
-  ],
-  [
-    "CommunityProducts.CP_HeavyWaterHigh__desc",
-    "Tungt vatten som hålls under högt tryck i primärkretsen i en CANDU-reaktor, där det är både moderator och kylmedel. När det har tagit upp värme från härden lämnar det reaktorn som en tät, het och energirik vätska."
-  ],
-  [
-    "CommunityProducts.CP_HeavyWaterHighTritium__name",
-    "Tungt vatten (högtryck, tritiumrikt)"
-  ],
-  [
-    "CommunityProducts.CP_HeavyWaterHighTritium__desc",
-    "Tungt vatten under högt tryck från en CANDU III-reaktors kylkrets. Långvarig neutronexponering har anrikat det med löst tritium, så det måste behandlas i en tritiumseparator för att tritiumet och det tunga vattnet (superhögtryck) ska kunna återanvändas."
-  ],
-  [
-    "CommunityProducts.CP_HeavyWaterSuperPressurized__name",
-    "Tungt vatten (superhögtryck)"
-  ],
-  [
-    "CommunityProducts.CP_HeavyWaterSuperPressurized__desc",
-    "En ännu tätare form av tungt vatten under superhögt tryck, som en tritiumseparator återvinner tillsammans med rent tritium ur det tritiumrika kylmedlet från en CANDU III-reaktor. Det extra trycket gör att en värmeväxlare kan omvandla vanligt vatten ända till superhögtrycksånga."
-  ],
-  [
     "CommunityProducts.CP_Deuterium__name",
     "Deuterium"
   ],
@@ -120,107 +96,11 @@
     "Helium är en extremt lätt, inert och icke-reaktiv ädelgas. Den är stabil och obrännbar och används i kryogena, vetenskapliga och industriella tillämpningar tack vare sin låga densitet och fullständiga kemiska tröghet."
   ],
   [
-    "CommunityProducts.CP_HeliumHigh__name",
-    "Helium (högtryck)"
-  ],
-  [
-    "CommunityProducts.CP_HeliumHigh__desc",
-    "Helium som har komprimerats till högt tryck och värmts till hög temperatur med bibehållen kemisk tröghet. I detta tillstånd är det ett extremt stabilt värmemedium, idealiskt för avancerade kylsystem, värmeöverföring och industriprocesser som kräver en lätt, ren gas som tål extrema temperaturer."
-  ],
-  [
     "CommunityProducts.CP_Tritium__name",
     "Tritium"
   ],
   [
     "CommunityProducts.CP_Tritium__desc",
     "Tritium är en radioaktiv väteisotop med en proton och två neutroner. Det är en lätt, instabil gas som avger svag betastrålning och används i nukleära och vetenskapliga tillämpningar samt för tillverkning av självlysande ljuskällor."
-  ],
-  [
-    "CommunityProducts.CP_FusionCoreFuel__name",
-    "Fusionsbränsle"
-  ],
-  [
-    "CommunityProducts.CP_FusionCoreFuel__desc",
-    "Fusionsbränsle är ett avancerat bränsle för fusionsreaktorer, bestående av en optimerad blandning av deuterium och tritium. Det har hög energitäthet, möjliggör mycket effektiva fusionsreaktioner och är grunden för nästa generations energisystem."
-  ],
-  [
-    "CommunityProducts.CP_PlasmaDirty__name",
-    "Förorenad plasma"
-  ],
-  [
-    "CommunityProducts.CP_PlasmaDirty__desc",
-    "Ett joniserat medium från en fusionsreaktor med gasformiga föroreningar som deuterium, helium och tritium. Blandningen beter sig instabilt och lyser oregelbundet på grund av lätta kärnor som inte har fusionerat helt. Den används som biprodukt eller för studier av isotoprekombination."
-  ],
-  [
-    "CommunityProducts.CP_RefinedPlasma__name",
-    "Raffinerad plasma"
-  ],
-  [
-    "CommunityProducts.CP_RefinedPlasma__desc",
-    "Högtrycksplasma som fås genom att rena rå plasma. Den innehåller fortfarande rester av föroreningar och helium och är därför stabilare men inte tillräckligt ren. Den kräver ytterligare ett raffineringssteg innan den kan användas i icke-nukleära industriprocesser."
-  ],
-  [
-    "CommunityProducts.CP_Plasma__name",
-    "Plasma"
-  ],
-  [
-    "CommunityProducts.CP_Plasma__desc",
-    "Helt renad plasma från det sista raffineringssteget. Den är fri från föroreningar och har stabil sammansättning, vilket gör den lämplig för avancerade industriprocesser."
-  ],
-  [
-    "CommunityProducts.CP_CanduRod__name",
-    "CANDU-stav"
-  ],
-  [
-    "CommunityProducts.CP_CanduRod__desc",
-    "En CANDU-bränslestav av kompakterat uranhaltigt material i en robust stålkapsling, redo att användas i tungvattenreaktorer."
-  ],
-  [
-    "CommunityProducts.CP_DupicRod__name",
-    "DUPIC-stav"
-  ],
-  [
-    "CommunityProducts.CP_DupicRod__desc",
-    "En bränslestav som tillverkas direkt av använt bränsle från lättvattenreaktorer med OREOX-processen: upprepade cykler av oxidation och reduktion pulvriserar det använda bränslet mekaniskt och sintrar om det till nya kutsar, utan att plutonium separeras kemiskt. Fortfarande tillräckligt klyvbar för en CANDU-reaktor modererad med tungt vatten, men mindre raffinerad än CANDU- eller MOX-stavar. Kan bara användas i CANDU II- och CANDU III-reaktorer."
-  ],
-  [
-    "CommunityProducts.CP_DupicSpentFuel__name",
-    "Använt DUPIC-bränsle"
-  ],
-  [
-    "CommunityProducts.CP_DupicSpentFuel__desc",
-    "Använt bränsle från en DUPIC-stav som har brunnit i en CANDU II- eller III-reaktor. Eftersom det redan hade bestrålats i en lättvattenreaktor innan det blev en DUPIC-stav är isotopsammansättningen för nedbruten för att den enkla mekaniska OREOX-processen ska kunna återvinna det en gång till: det går inte att göra fler DUPIC-stavar av det. Det kan fortfarande upparbetas till mantelbränsle för bridmanteln i en snabb bridreaktor, precis som vanligt använt bränsle eller använt MOX."
-  ],
-  [
-    "CommunityProducts.CP_IndustrialIsotopes__name",
-    "Industriella isotoper"
-  ],
-  [
-    "CommunityProducts.CP_IndustrialIsotopes__desc",
-    "En raffinerad blandning av platinametaller från fission (rutenium, rodium, palladium) och slutna strålkällor (cesium-137, strontium-90), avskild från fissionsprodukter. Stabil och säker att lagra och transportera, till skillnad från kortlivade medicinska isotoper som teknetium-99m. Används för att tillverka avancerade medicinska förnödenheter."
-  ],
-  [
-    "CommunityProducts.CP_DepletedFissionProducts__name",
-    "Utarmade fissionsprodukter"
-  ],
-  [
-    "CommunityProducts.CP_DepletedFissionProducts__desc",
-    "Restblandningen som blir kvar när industriella isotoper har avskilts från fissionsprodukter. Utan cesium-137 och strontium-90, isotoperna som dominerar aktiviteten i ett mänskligt tidsperspektiv, kan den slutförvaras säkert något tidigare än obehandlade fissionsprodukter, men den måste ligga i ett lager för radioaktivt avfall tills den har sönderfallit."
-  ],
-  [
-    "CommunityProducts.CP_PlasmaModule__name",
-    "Plasmamodul"
-  ],
-  [
-    "CommunityProducts.CP_PlasmaModule__desc",
-    "En förseglad glaspatron med raffinerad plasma, byggd för att driva avancerad medicinsk utrustning som plasmaskalpeller och steriliseringssystem, som använder sådana förseglade moduler i stället för rå plasma direkt."
-  ],
-  [
-    "CommunityProducts.CP_MedicalSupplies4__name",
-    "Medicinska förnödenheter IV"
-  ],
-  [
-    "CommunityProducts.CP_MedicalSupplies4__desc",
-    "Den mest avancerade nivån av medicinska förnödenheter: industriella isotoper för nukleärmedicin (diagnostik, strålbehandling) kombinerade med plasmamoduler för avancerad medicinsk utrustning som plasmaskalpeller och steriliseringssystem."
   ]
 ]

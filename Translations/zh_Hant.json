@@ -80,30 +80,6 @@
     "重水是富含氘的水，在先進核反應爐中用作中子緩速劑，可實現穩定高效的分裂。"
   ],
   [
-    "CommunityProducts.CP_HeavyWaterHigh__name",
-    "重水（高壓）"
-  ],
-  [
-    "CommunityProducts.CP_HeavyWaterHigh__desc",
-    "在CANDU反應爐一回路中保持高壓的重水，既是緩速劑又是冷卻劑。吸收爐心熱量後，以致密、高溫、高能的流體形式離開反應爐。"
-  ],
-  [
-    "CommunityProducts.CP_HeavyWaterHighTritium__name",
-    "重水（高壓，富氚）"
-  ],
-  [
-    "CommunityProducts.CP_HeavyWaterHighTritium__desc",
-    "來自CANDU III反應爐冷卻迴路的高壓重水。長期受中子照射使其富含溶解的氚，因此必須經氚分離器處理，回收氚和重水（超高壓）後才能重複使用。"
-  ],
-  [
-    "CommunityProducts.CP_HeavyWaterSuperPressurized__name",
-    "重水（超高壓）"
-  ],
-  [
-    "CommunityProducts.CP_HeavyWaterSuperPressurized__desc",
-    "密度更高的超高壓重水，由氚分離器在分離CANDU III反應爐的富氚冷卻劑時與純氚一同回收。更高的壓力使熱交換器能夠把普通水直接變為超高壓蒸汽。"
-  ],
-  [
     "CommunityProducts.CP_Deuterium__name",
     "氘"
   ],
@@ -120,107 +96,11 @@
     "氦是一種極輕、惰性、不發生反應的稀有氣體。它穩定、不可燃，密度低且完全沒有化學活性，因此用於低溫、科學和工業領域。"
   ],
   [
-    "CommunityProducts.CP_HeliumHigh__name",
-    "氦（高壓）"
-  ],
-  [
-    "CommunityProducts.CP_HeliumHigh__desc",
-    "經高壓壓縮並加熱到高溫的氦，完全保持其化學惰性。在這種狀態下，它是一種極其穩定的導熱流體，非常適合先進冷卻系統、傳熱，以及需要輕質、潔淨、耐極端溫度氣體的工業流程。"
-  ],
-  [
     "CommunityProducts.CP_Tritium__name",
     "氚"
   ],
   [
     "CommunityProducts.CP_Tritium__desc",
     "氚是氫的放射性同位素，由一個質子和兩個中子組成。它是一種輕質、不穩定的氣體，會放出微弱的β射線，用於核能和科學領域，也用於製造自發光光源。"
-  ],
-  [
-    "CommunityProducts.CP_FusionCoreFuel__name",
-    "融合燃料"
-  ],
-  [
-    "CommunityProducts.CP_FusionCoreFuel__desc",
-    "融合燃料是用於融合反應爐的先進燃料，由最佳化配比的氘和氚混合而成。它能量密度高，可實現非常高效的融合反應，是新一代能源系統的基礎。"
-  ],
-  [
-    "CommunityProducts.CP_PlasmaDirty__name",
-    "汙染電漿"
-  ],
-  [
-    "CommunityProducts.CP_PlasmaDirty__desc",
-    "從融合反應爐中提取的電離流體，含有氘、氦、氚等氣態雜質。由於存在未完全融合的輕核，混合物行為不穩定，發光也不規則。它是該流程的副產品，也用於同位素複合研究。"
-  ],
-  [
-    "CommunityProducts.CP_RefinedPlasma__name",
-    "精煉電漿"
-  ],
-  [
-    "CommunityProducts.CP_RefinedPlasma__desc",
-    "由粗電漿淨化得到的高壓電漿。仍含有殘餘雜質和氦，因此更穩定，但純度不足。需要再經過一次精煉才能用於非核工業流程。"
-  ],
-  [
-    "CommunityProducts.CP_Plasma__name",
-    "電漿"
-  ],
-  [
-    "CommunityProducts.CP_Plasma__desc",
-    "精煉最後階段得到的完全純化的電漿。不含雜質，成分穩定，適用於先進工業流程。"
-  ],
-  [
-    "CommunityProducts.CP_CanduRod__name",
-    "CANDU燃料棒"
-  ],
-  [
-    "CommunityProducts.CP_CanduRod__desc",
-    "由壓實的含鈾材料裝入堅固鋼製包殼製成的CANDU燃料棒，可直接用於重水反應爐。"
-  ],
-  [
-    "CommunityProducts.CP_DupicRod__name",
-    "DUPIC燃料棒"
-  ],
-  [
-    "CommunityProducts.CP_DupicRod__desc",
-    "透過OREOX工藝直接用輕水爐用過燃料製造的燃料棒：反覆進行氧化和還原，將用過燃料機械粉碎並重新燒結成新芯塊，全程不以化學方式分離鈽。其分裂能力仍足以用於以重水緩速的CANDU反應爐，但精煉程度不如專用的CANDU燃料棒或MOX燃料棒。只能用於CANDU II和CANDU III反應爐。"
-  ],
-  [
-    "CommunityProducts.CP_DupicSpentFuel__name",
-    "DUPIC用過燃料"
-  ],
-  [
-    "CommunityProducts.CP_DupicSpentFuel__desc",
-    "在CANDU II或III反應爐中燃燒過的DUPIC燃料棒產生的用過燃料。由於在製成DUPIC燃料棒之前已在輕水爐中受過輻照，其同位素成分劣化過度，簡單的機械OREOX工藝無法再次回收，也就不能再製成DUPIC燃料棒。但它仍可像普通用過燃料或MOX用過燃料一樣，加工成快中子滋生反應爐滋生包層所用的包層燃料。"
-  ],
-  [
-    "CommunityProducts.CP_IndustrialIsotopes__name",
-    "工業同位素"
-  ],
-  [
-    "CommunityProducts.CP_IndustrialIsotopes__desc",
-    "從分裂產物中分離出的鉑族金屬（釕、銠、鈀）與密封放射源（銫-137、鍶-90）的精煉混合物。與鎝-99m等短壽命醫用同位素不同，它性質穩定，可直接安全儲存和運輸。用於製造先進醫療用品。"
-  ],
-  [
-    "CommunityProducts.CP_DepletedFissionProducts__name",
-    "貧化分裂產物"
-  ],
-  [
-    "CommunityProducts.CP_DepletedFissionProducts__desc",
-    "從分裂產物中分離出工業同位素後剩下的混合物。由於去除了在人類時間尺度上決定放射性的銫-137和鍶-90，它可以比未處理的分裂產物略早安全處置，但在衰變之前仍須存放在放射性廢棄物儲存設施中。"
-  ],
-  [
-    "CommunityProducts.CP_PlasmaModule__name",
-    "電漿模組"
-  ],
-  [
-    "CommunityProducts.CP_PlasmaModule__desc",
-    "裝有精煉電漿的密封玻璃盒，為電漿手術刀和滅菌系統等先進醫療裝置供能。這類裝置使用的正是這種密封模組，而不是直接使用粗電漿。"
-  ],
-  [
-    "CommunityProducts.CP_MedicalSupplies4__name",
-    "醫療用品 IV"
-  ],
-  [
-    "CommunityProducts.CP_MedicalSupplies4__desc",
-    "最先進的一級醫療用品，將用於核子醫學（診斷、放射治療）的工業同位素與用於電漿手術刀、滅菌系統等先進醫療裝置的電漿模組相結合。"
   ]
 ]

@@ -80,30 +80,6 @@
     "Těžká voda je voda obohacená deuteriem, která se používá jako moderátor neutronů v pokročilých jaderných reaktorech a umožňuje stabilní a účinné štěpení."
   ],
   [
-    "CommunityProducts.CP_HeavyWaterHigh__name",
-    "Těžká voda (vysokotlaká)"
-  ],
-  [
-    "CommunityProducts.CP_HeavyWaterHigh__desc",
-    "Těžká voda udržovaná pod vysokým tlakem v primárním okruhu reaktoru CANDU, kde slouží jako moderátor i chladivo. Po pohlcení tepla z aktivní zóny opouští reaktor jako hustá, horká a energií nabitá kapalina."
-  ],
-  [
-    "CommunityProducts.CP_HeavyWaterHighTritium__name",
-    "Těžká voda (vysokotlaká, bohatá na tritium)"
-  ],
-  [
-    "CommunityProducts.CP_HeavyWaterHighTritium__desc",
-    "Vysokotlaká těžká voda z chladicího okruhu reaktoru CANDU III. Dlouhodobé působení neutronů ji obohatilo rozpuštěným tritiem, a proto ji musí zpracovat separátor tritia, aby bylo možné tritium a těžkou vodu (superpřetlakovou) znovu použít."
-  ],
-  [
-    "CommunityProducts.CP_HeavyWaterSuperPressurized__name",
-    "Těžká voda (superpřetlaková)"
-  ],
-  [
-    "CommunityProducts.CP_HeavyWaterSuperPressurized__desc",
-    "Ještě hustší, superpřetlaková forma těžké vody, kterou separátor tritia získává spolu s čistým tritiem při dělení chladiva bohatého na tritium z reaktoru CANDU III. Vyšší tlak umožňuje výměníku tepla přeměnit běžnou vodu až na superpřetlakovou páru."
-  ],
-  [
     "CommunityProducts.CP_Deuterium__name",
     "Deuterium"
   ],
@@ -120,107 +96,11 @@
     "Helium je mimořádně lehký, inertní a nereaktivní vzácný plyn. Je stabilní a nehořlavé a díky nízké hustotě a naprosté chemické netečnosti se používá v kryogenice, vědě a průmyslu."
   ],
   [
-    "CommunityProducts.CP_HeliumHigh__name",
-    "Helium (vysokotlaké)"
-  ],
-  [
-    "CommunityProducts.CP_HeliumHigh__desc",
-    "Helium stlačené na vysoký tlak a zahřáté na vysokou teplotu, které si zachovává úplnou chemickou netečnost. Za těchto podmínek je to mimořádně stabilní teplonosná látka, ideální pro pokročilé chladicí systémy, přenos tepla a průmyslové procesy vyžadující lehký, čistý plyn odolný extrémním teplotám."
-  ],
-  [
     "CommunityProducts.CP_Tritium__name",
     "Tritium"
   ],
   [
     "CommunityProducts.CP_Tritium__desc",
     "Tritium je radioaktivní izotop vodíku složený z jednoho protonu a dvou neutronů. Je to lehký, nestabilní plyn vyzařující slabé záření beta, který se používá v jaderných a vědeckých aplikacích a také k výrobě samostatně svítících zdrojů světla."
-  ],
-  [
-    "CommunityProducts.CP_FusionCoreFuel__name",
-    "Fúzní palivo"
-  ],
-  [
-    "CommunityProducts.CP_FusionCoreFuel__desc",
-    "Fúzní palivo je pokročilé palivo pro fúzní reaktory, tvořené optimalizovanou směsí deuteria a tritia. Má vysokou hustotu energie, umožňuje vysoce účinné fúzní reakce a je základem energetických systémů nové generace."
-  ],
-  [
-    "CommunityProducts.CP_PlasmaDirty__name",
-    "Znečištěné plazma"
-  ],
-  [
-    "CommunityProducts.CP_PlasmaDirty__desc",
-    "Ionizovaná tekutina odebraná z fúzního reaktoru, která obsahuje plynné nečistoty, například deuterium, helium a tritium. Směs se chová nestabilně a svítí nepravidelně kvůli lehkým jádrům, která se zcela nesloučila. Využívá se jako vedlejší produkt procesu nebo ke studiu izotopové rekombinace."
-  ],
-  [
-    "CommunityProducts.CP_RefinedPlasma__name",
-    "Rafinované plazma"
-  ],
-  [
-    "CommunityProducts.CP_RefinedPlasma__desc",
-    "Vysokotlaké plazma získané čištěním surového plazmatu. Stále obsahuje zbytkové nečistoty a helium, takže je stabilnější, ale ne dostatečně čisté. Před použitím v nejaderných průmyslových procesech vyžaduje další rafinaci."
-  ],
-  [
-    "CommunityProducts.CP_Plasma__name",
-    "Plazma"
-  ],
-  [
-    "CommunityProducts.CP_Plasma__desc",
-    "Plně vyčištěné plazma z poslední fáze rafinace upraveného plazmatu. Neobsahuje nečistoty a má stabilní složení, takže se hodí pro pokročilé průmyslové procesy."
-  ],
-  [
-    "CommunityProducts.CP_CanduRod__name",
-    "Tyč CANDU"
-  ],
-  [
-    "CommunityProducts.CP_CanduRod__desc",
-    "Palivová tyč CANDU ze slisovaného uranového materiálu v pevném ocelovém plášti, připravená k použití v těžkovodních reaktorech."
-  ],
-  [
-    "CommunityProducts.CP_DupicRod__name",
-    "Tyč DUPIC"
-  ],
-  [
-    "CommunityProducts.CP_DupicRod__desc",
-    "Palivová tyč vyrobená přímo z vyhořelého paliva lehkovodních reaktorů procesem OREOX: opakované cykly oxidace a redukce mechanicky rozmělní vyhořelé palivo a znovu ho slinují do nových pelet, aniž by se chemicky oddělovalo plutonium. Je stále dostatečně štěpná pro reaktor CANDU moderovaný těžkou vodou, i když méně čistá než tyče CANDU nebo MOX. Lze ji použít jen v reaktorech CANDU II a CANDU III."
-  ],
-  [
-    "CommunityProducts.CP_DupicSpentFuel__name",
-    "Vyhořelé palivo DUPIC"
-  ],
-  [
-    "CommunityProducts.CP_DupicSpentFuel__desc",
-    "Vyhořelé palivo z tyče DUPIC spálené v reaktoru CANDU II nebo III. Protože bylo ozářeno už v lehkovodním reaktoru, než z něj vznikla tyč DUPIC, je jeho izotopové složení příliš degradované, aby ho jednoduchý mechanický proces OREOX dokázal recyklovat podruhé: další tyče DUPIC už z něj vyrobit nelze. Stále ho lze přepracovat na plášťové palivo pro plodivý plášť rychlého množivého reaktoru, stejně jako běžné vyhořelé palivo nebo vyhořelé MOX."
-  ],
-  [
-    "CommunityProducts.CP_IndustrialIsotopes__name",
-    "Průmyslové izotopy"
-  ],
-  [
-    "CommunityProducts.CP_IndustrialIsotopes__desc",
-    "Rafinovaná směs štěpných kovů platinové skupiny (ruthenium, rhodium, palladium) a uzavřených radioaktivních zdrojů (cesium-137, stroncium-90), oddělená ze štěpných produktů. Je stabilní a lze ji bezpečně skladovat a převážet tak, jak je, na rozdíl od krátkodobých lékařských izotopů, jako je technecium-99m. Používá se k výrobě pokročilých zdravotnických potřeb."
-  ],
-  [
-    "CommunityProducts.CP_DepletedFissionProducts__name",
-    "Ochuzené štěpné produkty"
-  ],
-  [
-    "CommunityProducts.CP_DepletedFissionProducts__desc",
-    "Zbytková směs po oddělení průmyslových izotopů ze štěpných produktů. Bez podílu cesia-137 a stroncia-90, izotopů, které v lidském časovém měřítku určují aktivitu, ji lze bezpečně zlikvidovat o něco dříve než neupravené štěpné produkty, do rozpadu však musí zůstat ve skladu radioaktivního odpadu."
-  ],
-  [
-    "CommunityProducts.CP_PlasmaModule__name",
-    "Plazmový modul"
-  ],
-  [
-    "CommunityProducts.CP_PlasmaModule__desc",
-    "Utěsněná skleněná kazeta s rafinovaným plazmatem, určená k napájení pokročilých lékařských přístrojů, jako jsou plazmové skalpely a sterilizační systémy. Ty používají právě takové utěsněné moduly, nikoli přímo surové plazma."
-  ],
-  [
-    "CommunityProducts.CP_MedicalSupplies4__name",
-    "Zdravotnické potřeby IV"
-  ],
-  [
-    "CommunityProducts.CP_MedicalSupplies4__desc",
-    "Nejpokročilejší stupeň zdravotnických potřeb, který spojuje průmyslové izotopy pro nukleární medicínu (diagnostika, radioterapie) s plazmovými moduly pro pokročilé lékařské přístroje, jako jsou plazmové skalpely a sterilizační systémy."
   ]
 ]

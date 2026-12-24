@@ -80,30 +80,6 @@
     "Raske vesi on deuteeriumiga rikastatud vesi, mida kasutatakse täiustatud tuumareaktorites neutronite aeglustina ning mis võimaldab stabiilset ja tõhusat tuumalõhustumist."
   ],
   [
-    "CommunityProducts.CP_HeavyWaterHigh__name",
-    "Raske vesi (kõrgsurve)"
-  ],
-  [
-    "CommunityProducts.CP_HeavyWaterHigh__desc",
-    "Kõrge rõhu all hoitav raske vesi CANDU reaktori primaarringes, kus see on nii aeglusti kui ka jahutusvedelik. Südamiku soojuse neelanud, väljub see reaktorist tiheda, kuuma ja energiarikka vedelikuna."
-  ],
-  [
-    "CommunityProducts.CP_HeavyWaterHighTritium__name",
-    "Raske vesi (kõrgsurve, triitiumirikas)"
-  ],
-  [
-    "CommunityProducts.CP_HeavyWaterHighTritium__desc",
-    "CANDU III reaktori jahutusringest pärit kõrgsurve all raske vesi. Pikaajaline neutronkiirgus on seda rikastanud lahustunud triitiumiga, seega tuleb seda töödelda triitiumieraldis, et triitiumi ja rasket vett (ülikõrgsurve) saaks uuesti kasutada."
-  ],
-  [
-    "CommunityProducts.CP_HeavyWaterSuperPressurized__name",
-    "Raske vesi (ülikõrgsurve)"
-  ],
-  [
-    "CommunityProducts.CP_HeavyWaterSuperPressurized__desc",
-    "Raske vee veelgi tihedam, ülikõrge rõhu all olev vorm, mille triitiumieraldi saab koos puhta triitiumiga CANDU III reaktori triitiumirikkast jahutusainest. Lisarõhk võimaldab soojusvahetil muuta tavalise vee ülikõrgsurveauruks."
-  ],
-  [
     "CommunityProducts.CP_Deuterium__name",
     "Deuteerium"
   ],
@@ -120,107 +96,11 @@
     "Heelium on äärmiselt kerge, inertne ja reageerimatu väärisgaas. See on stabiilne ja mittesüttiv ning seda kasutatakse väikese tiheduse ja täieliku keemilise inertsuse tõttu krüogeenikas, teaduses ja tööstuses."
   ],
   [
-    "CommunityProducts.CP_HeliumHigh__name",
-    "Heelium (kõrgsurve)"
-  ],
-  [
-    "CommunityProducts.CP_HeliumHigh__desc",
-    "Kõrge rõhuni kokku surutud ja kõrge temperatuurini kuumutatud heelium, mis säilitab täieliku keemilise inertsuse. Sellistes tingimustes on see äärmiselt stabiilne soojuskandja, mis sobib ideaalselt täiustatud jahutussüsteemidesse, soojusülekandeks ja tööstusprotsessidesse, kus on vaja kerget, puhast ja äärmuslikku temperatuuri taluvat gaasi."
-  ],
-  [
     "CommunityProducts.CP_Tritium__name",
     "Triitium"
   ],
   [
     "CommunityProducts.CP_Tritium__desc",
     "Triitium on vesiniku radioaktiivne isotoop, mis koosneb ühest prootonist ja kahest neutronist. See on kerge, ebastabiilne gaas, mis kiirgab nõrka beetakiirgust ning mida kasutatakse tuuma- ja teadusrakendustes ning isehelenduvate valgusallikate valmistamiseks."
-  ],
-  [
-    "CommunityProducts.CP_FusionCoreFuel__name",
-    "Termotuumakütus"
-  ],
-  [
-    "CommunityProducts.CP_FusionCoreFuel__desc",
-    "Termotuumakütus on termotuumareaktorite täiustatud kütus, deuteeriumi ja triitiumi optimeeritud segu. Sellel on suur energiatihedus, see võimaldab väga tõhusaid termotuumareaktsioone ja on järgmise põlvkonna energiasüsteemide alus."
-  ],
-  [
-    "CommunityProducts.CP_PlasmaDirty__name",
-    "Saastunud plasma"
-  ],
-  [
-    "CommunityProducts.CP_PlasmaDirty__desc",
-    "Termotuumareaktorist eraldatud ioniseeritud aine, mis sisaldab gaasilisi lisandeid, nagu deuteerium, heelium ja triitium. Segu käitub ebastabiilselt ja helendab ebaühtlaselt, sest kerged tuumad pole täielikult ühinenud. Seda kasutatakse protsessi kõrvalsaadusena või isotoopide rekombinatsiooni uurimiseks."
-  ],
-  [
-    "CommunityProducts.CP_RefinedPlasma__name",
-    "Rafineeritud plasma"
-  ],
-  [
-    "CommunityProducts.CP_RefinedPlasma__desc",
-    "Toorplasma puhastamisel saadud kõrgsurveplasma. See sisaldab veel jääklisandeid ja heeliumi, mistõttu on see stabiilsem, kuid mitte piisavalt puhas. Enne kasutamist mittetuumalistes tööstusprotsessides vajab see veel üht rafineerimist."
-  ],
-  [
-    "CommunityProducts.CP_Plasma__name",
-    "Plasma"
-  ],
-  [
-    "CommunityProducts.CP_Plasma__desc",
-    "Rafineerimise viimases etapis saadud täielikult puhastatud plasma. Selles pole lisandeid ja selle koostis on stabiilne, mistõttu sobib see täiustatud tööstusprotsessidesse."
-  ],
-  [
-    "CommunityProducts.CP_CanduRod__name",
-    "CANDU varras"
-  ],
-  [
-    "CommunityProducts.CP_CanduRod__desc",
-    "CANDU kütusevarras kokkupressitud uraanimaterjalist tugevas teraskestas, valmis kasutamiseks raskeveereaktorites."
-  ],
-  [
-    "CommunityProducts.CP_DupicRod__name",
-    "DUPIC varras"
-  ],
-  [
-    "CommunityProducts.CP_DupicRod__desc",
-    "Kergveereaktorite kasutatud kütusest otse OREOX-protsessiga valmistatud kütusevarras: korduvad oksüdeerimis- ja redutseerimistsüklid peenestavad kasutatud kütuse mehaaniliselt ja paagutavad selle uuteks tablettideks, plutooniumi keemiliselt eraldamata. Raske veega aeglustatud CANDU reaktori jaoks on see endiselt piisavalt lõhustuv, kuigi vähem puhas kui CANDU või MOX vardad. Kasutatav ainult CANDU II ja CANDU III reaktorites."
-  ],
-  [
-    "CommunityProducts.CP_DupicSpentFuel__name",
-    "Kasutatud DUPIC kütus"
-  ],
-  [
-    "CommunityProducts.CP_DupicSpentFuel__desc",
-    "CANDU II või III reaktoris põlenud DUPIC varda kasutatud kütus. Kuna seda kiiritati kergveereaktoris juba enne DUPIC vardaks saamist, on selle isotoopkoostis liiga lagunenud, et lihtne mehaaniline OREOX-protsess saaks seda teist korda taaskasutada: uusi DUPIC vardaid sellest enam teha ei saa. Seda saab siiski ümber töödelda kattekihikütuseks kiire paljundusreaktori paljunduskihi jaoks, nagu tavalist kasutatud kütust või kasutatud MOX-kütust."
-  ],
-  [
-    "CommunityProducts.CP_IndustrialIsotopes__name",
-    "Tööstuslikud isotoobid"
-  ],
-  [
-    "CommunityProducts.CP_IndustrialIsotopes__desc",
-    "Lõhustumisproduktidest eraldatud puhastatud segu plaatinarühma metallidest (ruteenium, roodium, pallaadium) ja kinnistest kiirgusallikatest (tseesium-137, strontsium-90). See on stabiilne ning seda on ohutu hoida ja vedada sellisena, nagu see on, erinevalt lühiealistest meditsiinilistest isotoopidest, nagu tehneetsium-99m. Kasutatakse täiustatud meditsiinitarvete tootmisel."
-  ],
-  [
-    "CommunityProducts.CP_DepletedFissionProducts__name",
-    "Vaesestatud lõhustumisproduktid"
-  ],
-  [
-    "CommunityProducts.CP_DepletedFissionProducts__desc",
-    "Segu, mis jääb järele pärast tööstuslike isotoopide eraldamist lõhustumisproduktidest. Ilma tseesium-137 ja strontsium-90 osata, mis inimese ajaskaalal aktiivsust määravad, saab selle ohutult ladestada veidi varem kui töötlemata lõhustumisproduktid, kuid kuni lagunemiseni tuleb seda hoida radioaktiivsete jäätmete hoidlas."
-  ],
-  [
-    "CommunityProducts.CP_PlasmaModule__name",
-    "Plasmamoodul"
-  ],
-  [
-    "CommunityProducts.CP_PlasmaModule__desc",
-    "Suletud klaaskassett rafineeritud plasmaga täiustatud meditsiiniseadmete, näiteks plasmaskalpellide ja steriliseerimissüsteemide toiteks, mis kasutavad toorplasma asemel just selliseid suletud mooduleid."
-  ],
-  [
-    "CommunityProducts.CP_MedicalSupplies4__name",
-    "Meditsiinitarbed IV"
-  ],
-  [
-    "CommunityProducts.CP_MedicalSupplies4__desc",
-    "Meditsiinitarvete kõige arenenum tase, mis ühendab tuumameditsiini (diagnostika, kiiritusravi) tööstuslikud isotoobid täiustatud meditsiiniseadmete, näiteks plasmaskalpellide ja steriliseerimissüsteemide plasmamoodulitega."
   ]
 ]
