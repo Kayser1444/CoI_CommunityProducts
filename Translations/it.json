@@ -102,5 +102,69 @@
   [
     "CommunityProducts.CP_Tritium__desc",
     "Il trizio è un isotopo radioattivo dell'idrogeno, costituito da un protone e due neutroni. È un gas leggero e instabile che emette una debole radiazione beta e viene utilizzato in applicazioni nucleari e scientifiche, nonché nella produzione di sorgenti luminose autosufficienti."
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__name",
+    "Combustibile per il reattore a fusione"
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__desc",
+    "Il combustibile per il reattore a fusione è un combustibile avanzato destinato ai reattori a fusione, costituito da una miscela ottimizzata di deuterio e trizio. Offre un'elevata densità energetica e consente reazioni di fusione altamente efficienti, rappresentando la base per i sistemi energetici di prossima generazione."
+  ],
+  [
+    "CommunityProducts.CP_Plasma__name",
+    "Plasma"
+  ],
+  [
+    "CommunityProducts.CP_Plasma__desc",
+    "Plasma completamente purificato ottenuto dalla fase finale della raffinazione del plasma trattato. È privo di impurità e presenta una composizione stabile, il che lo rende adatto all'impiego in processi industriali avanzati."
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__name",
+    "Barra di CANDU"
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__desc",
+    "Una barra di combustibile CANDU costituita da materiale uranifero compattato racchiuso in un robusto rivestimento in acciaio, pronta per l'uso nei reattori ad acqua pesante."
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__name",
+    "Barra DUPIC"
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__desc",
+    "Una barra di combustibile fabbricata direttamente dal combustibile esausto di un reattore ad acqua leggera tramite il processo OREOX — cicli ripetuti di ossidazione/riduzione che sbriciolano meccanicamente e risinterizzano il combustibile esausto in nuove pastiglie, senza mai separare chimicamente il plutonio. Ancora sufficientemente fissile per un reattore CANDU moderato ad acqua pesante, anche se meno raffinata delle barre CANDU o MOX dedicate. Utilizzabile solo nei reattori CANDU II e CANDU III."
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__name",
+    "Combustibile Esausto DUPIC"
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__desc",
+    "Combustibile esausto scaricato da una Barra DUPIC bruciata in un reattore CANDU II o III. Essendo già stato irraggiato una volta in un reattore ad acqua leggera prima di essere rifabbricato in Barra DUPIC, la sua composizione isotopica è troppo degradata perché il semplice processo meccanico OREOX possa riciclarlo una seconda volta — non può più essere riprocessato in altre Barre DUPIC. Può però ancora essere riprocessato in Blanket Fuel per il mantello fertile di un Reattore Autofertilizzante, come il normale Combustibile Esausto Nucleare o lo Spent Mox."
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__name",
+    "Isotopi Industriali"
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__desc",
+    "Una miscela raffinata di metalli nobili di fissione (rutenio, rodio, palladio) e sorgenti radioattive sigillate (cesio-137, stronzio-90), separati dai Prodotti di Fissione. Stabile e sicura da stoccare e trasportare così com'è, a differenza degli isotopi medici a vita brevissima come il tecnezio-99m. Usata nella fabbricazione di forniture mediche avanzate."
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__name",
+    "Prodotti di Fissione Impoveriti"
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__desc",
+    "La miscela residua che resta dopo la separazione degli Isotopi Industriali dai Prodotti di Fissione. Avendo perso la frazione di cesio-137/stronzio-90 — gli isotopi che dominano l'attività su scala temporale umana — diventa sicura da smaltire un po' prima dei Prodotti di Fissione non trattati, ma deve comunque essere tenuta in un deposito radioattivo fino al decadimento."
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__name",
+    "Forniture Mediche IV"
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__desc",
+    "Il tier più avanzato di forniture mediche, che combina Isotopi Industriali per la medicina nucleare (diagnostica, radioterapia) con Moduli al Plasma per apparecchiature mediche avanzate al plasma come bisturi al plasma e sistemi di sterilizzazione."
   ]
 ]

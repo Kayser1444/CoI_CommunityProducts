@@ -102,5 +102,69 @@
   [
     "CommunityProducts.CP_Tritium__desc",
     "Trityum, bir proton ve iki nötrondan oluşan radyoaktif bir hidrojen izotopudur. Zayıf beta ışıması yapan hafif ve kararsız bir gazdır; nükleer ve bilimsel uygulamalarda ve kendiliğinden ışıyan ışık kaynaklarının üretiminde kullanılır."
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__name",
+    "Füzyon yakıtı"
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__desc",
+    "Füzyon yakıtı, füzyon reaktörleri için en uygun oranda döteryum ve trityum karışımından oluşan gelişmiş bir yakıttır. Yüksek enerji yoğunluğuna sahiptir, çok verimli füzyon tepkimeleri sağlar ve yeni nesil enerji sistemlerinin temelidir."
+  ],
+  [
+    "CommunityProducts.CP_Plasma__name",
+    "Plazma"
+  ],
+  [
+    "CommunityProducts.CP_Plasma__desc",
+    "Rafine etmenin son aşamasından elde edilen tümüyle saf plazma. Safsızlık içermez ve kararlı bir bileşime sahiptir; gelişmiş endüstriyel işlemlere uygundur."
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__name",
+    "CANDU çubuğu"
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__desc",
+    "Sağlam bir çelik kılıf içinde sıkıştırılmış uranyumlu malzemeden oluşan, ağır su reaktörlerinde kullanıma hazır bir CANDU yakıt çubuğu."
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__name",
+    "DUPIC çubuğu"
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__desc",
+    "Hafif su reaktörlerinin kullanılmış yakıtından OREOX işlemiyle doğrudan üretilen yakıt çubuğu: yinelenen yükseltgenme ve indirgenme döngüleri kullanılmış yakıtı mekanik olarak toz hâline getirir ve plütonyumu kimyasal olarak ayırmadan yeni peletlere sinterler. Ağır suyla yavaşlatılan bir CANDU reaktörü için hâlâ yeterince bölünebilirdir, ancak CANDU veya MOX çubuklarından daha az rafinedir. Yalnızca CANDU II ve CANDU III reaktörlerinde kullanılabilir."
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__name",
+    "Kullanılmış DUPIC yakıtı"
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__desc",
+    "CANDU II veya III reaktöründe yakılmış bir DUPIC çubuğunun kullanılmış yakıtı. DUPIC çubuğuna dönüştürülmeden önce bir hafif su reaktöründe zaten ışınlandığı için izotop bileşimi, basit mekanik OREOX işleminin onu ikinci kez geri dönüştüremeyeceği kadar bozulmuştur: artık yeni DUPIC çubukları yapılamaz. Yine de normal kullanılmış yakıt veya kullanılmış MOX gibi, hızlı üretken reaktörün üretim örtüsü için örtü yakıtına dönüştürülebilir."
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__name",
+    "Endüstriyel izotoplar"
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__desc",
+    "Fisyon ürünlerinden ayrılan platin grubu metallerin (rutenyum, rodyum, paladyum) ve kapalı radyoaktif kaynakların (sezyum-137, stronsiyum-90) rafine karışımı. Teknesyum-99m gibi kısa ömürlü tıbbi izotopların aksine kararlıdır, olduğu gibi güvenle depolanıp taşınabilir. Gelişmiş tıbbi malzeme üretiminde kullanılır."
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__name",
+    "Tüketilmiş fisyon ürünleri"
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__desc",
+    "Endüstriyel izotoplar fisyon ürünlerinden ayrıldıktan sonra kalan karışım. İnsan ömrü ölçeğinde etkinliği belirleyen sezyum-137 ve stronsiyum-90 kısmını yitirdiği için işlenmemiş fisyon ürünlerinden biraz daha erken güvenle bertaraf edilebilir, ama bozunana kadar radyoaktif atık deposunda tutulmalıdır."
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__name",
+    "Tıbbi malzemeler IV"
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__desc",
+    "Tıbbi malzemelerin en gelişmiş seviyesi: nükleer tıp (tanı, radyoterapi) için endüstriyel izotopları, plazma neşterleri ve sterilizasyon sistemleri gibi gelişmiş tıbbi cihazlara yönelik plazma modülleriyle birleştirir."
   ]
 ]

@@ -102,5 +102,69 @@
   [
     "CommunityProducts.CP_Tritium__desc",
     "Tritium is een radioactieve isotoop van waterstof met één proton en twee neutronen. Het is een licht, instabiel gas dat zwakke bètastraling uitzendt en wordt gebruikt in nucleaire en wetenschappelijke toepassingen en voor zelflichtende lichtbronnen."
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__name",
+    "Fusiebrandstof"
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__desc",
+    "Fusiebrandstof is een geavanceerde brandstof voor fusiereactoren, bestaande uit een geoptimaliseerd mengsel van deuterium en tritium. Ze heeft een hoge energiedichtheid, maakt zeer efficiënte fusiereacties mogelijk en is de basis voor energiesystemen van de volgende generatie."
+  ],
+  [
+    "CommunityProducts.CP_Plasma__name",
+    "Plasma"
+  ],
+  [
+    "CommunityProducts.CP_Plasma__desc",
+    "Volledig gezuiverd plasma uit de laatste raffinagefase. Het bevat geen onzuiverheden en heeft een stabiele samenstelling, waardoor het geschikt is voor geavanceerde industriële processen."
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__name",
+    "CANDU-staaf"
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__desc",
+    "Een CANDU-splijtstofstaaf van samengeperst uraniumhoudend materiaal in een stevig stalen omhulsel, klaar voor gebruik in zwaarwaterreactoren."
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__name",
+    "DUPIC-staaf"
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__desc",
+    "Een splijtstofstaaf die met het OREOX-proces direct uit verbruikte splijtstof van lichtwaterreactoren wordt gemaakt: herhaalde cycli van oxidatie en reductie verpulveren de verbruikte splijtstof mechanisch en sinteren haar opnieuw tot tabletten, zonder plutonium chemisch af te scheiden. Nog splijtbaar genoeg voor een met zwaar water gemodereerde CANDU-reactor, maar minder verfijnd dan CANDU- of MOX-staven. Alleen bruikbaar in CANDU II- en CANDU III-reactoren."
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__name",
+    "Verbruikte DUPIC-splijtstof"
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__desc",
+    "Verbruikte splijtstof van een DUPIC-staaf uit een CANDU II- of III-reactor. Omdat ze al in een lichtwaterreactor was bestraald voordat ze een DUPIC-staaf werd, is haar isotopensamenstelling te sterk gedegradeerd om door het eenvoudige mechanische OREOX-proces nogmaals te worden gerecycled: er kunnen geen nieuwe DUPIC-staven van worden gemaakt. Ze kan nog wel worden opgewerkt tot mantelsplijtstof voor de kweekmantel van een snelle kweekreactor, net als gewone verbruikte splijtstof of verbruikte MOX."
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__name",
+    "Industriële isotopen"
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__desc",
+    "Een geraffineerd mengsel van metalen uit de platinagroep (ruthenium, rodium, palladium) en ingekapselde radioactieve bronnen (cesium-137, strontium-90), afgescheiden uit splijtingsproducten. Stabiel en veilig op te slaan en te vervoeren, anders dan kortlevende medische isotopen zoals technetium-99m. Wordt gebruikt voor geavanceerde medische benodigdheden."
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__name",
+    "Verarmde splijtingsproducten"
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__desc",
+    "Het restmengsel dat overblijft nadat industriële isotopen uit splijtingsproducten zijn afgescheiden. Zonder cesium-137 en strontium-90, de isotopen die de activiteit op menselijke tijdschaal bepalen, kan het iets eerder veilig worden afgevoerd dan onbehandelde splijtingsproducten, maar het moet in een opslag voor radioactief afval blijven tot het vervallen is."
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__name",
+    "Medische benodigdheden IV"
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__desc",
+    "Het meest geavanceerde niveau van medische benodigdheden: industriële isotopen voor nucleaire geneeskunde (diagnostiek, radiotherapie) gecombineerd met plasmamodules voor geavanceerde medische apparatuur zoals plasmascalpels en sterilisatiesystemen."
   ]
 ]

@@ -102,5 +102,69 @@
   [
     "CommunityProducts.CP_Tritium__desc",
     "氚是氢的放射性同位素，由一个质子和两个中子组成。它是一种轻质、不稳定的气体，会放出微弱的β射线，用于核能和科学领域，也用于制造自发光光源。"
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__name",
+    "聚变燃料"
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__desc",
+    "聚变燃料是用于聚变反应堆的先进燃料，由优化配比的氘和氚混合而成。它能量密度高，可实现非常高效的聚变反应，是新一代能源系统的基础。"
+  ],
+  [
+    "CommunityProducts.CP_Plasma__name",
+    "等离子体"
+  ],
+  [
+    "CommunityProducts.CP_Plasma__desc",
+    "精炼最后阶段得到的完全纯化的等离子体。不含杂质，成分稳定，适用于先进工业流程。"
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__name",
+    "CANDU燃料棒"
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__desc",
+    "由压实的含铀材料装入坚固钢制包壳制成的CANDU燃料棒，可直接用于重水反应堆。"
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__name",
+    "DUPIC燃料棒"
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__desc",
+    "通过OREOX工艺直接用轻水堆乏燃料制造的燃料棒：反复进行氧化和还原，将乏燃料机械粉碎并重新烧结成新芯块，全程不以化学方式分离钚。其裂变能力仍足以用于以重水慢化的CANDU反应堆，但精炼程度不如专用的CANDU燃料棒或MOX燃料棒。只能用于CANDU II和CANDU III反应堆。"
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__name",
+    "DUPIC乏燃料"
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__desc",
+    "在CANDU II或III反应堆中燃烧过的DUPIC燃料棒产生的乏燃料。由于在制成DUPIC燃料棒之前已在轻水堆中受过辐照，其同位素成分劣化过度，简单的机械OREOX工艺无法再次回收，也就不能再制成DUPIC燃料棒。但它仍可像普通乏燃料或MOX乏燃料一样，加工成快中子增殖反应堆增殖包层所用的包层燃料。"
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__name",
+    "工业同位素"
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__desc",
+    "从裂变产物中分离出的铂族金属（钌、铑、钯）与密封放射源（铯-137、锶-90）的精炼混合物。与锝-99m等短寿命医用同位素不同，它性质稳定，可直接安全储存和运输。用于制造先进医疗用品。"
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__name",
+    "贫化裂变产物"
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__desc",
+    "从裂变产物中分离出工业同位素后剩下的混合物。由于去除了在人类时间尺度上决定放射性的铯-137和锶-90，它可以比未处理的裂变产物略早安全处置，但在衰变之前仍须存放在放射性废物储存设施中。"
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__name",
+    "医疗用品 IV"
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__desc",
+    "最先进的一级医疗用品，将用于核医学（诊断、放射治疗）的工业同位素与用于等离子手术刀、灭菌系统等先进医疗设备的等离子体模块相结合。"
   ]
 ]

@@ -102,5 +102,69 @@
   [
     "CommunityProducts.CP_Tritium__desc",
     "Tritium är en radioaktiv väteisotop med en proton och två neutroner. Det är en lätt, instabil gas som avger svag betastrålning och används i nukleära och vetenskapliga tillämpningar samt för tillverkning av självlysande ljuskällor."
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__name",
+    "Fusionsbränsle"
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__desc",
+    "Fusionsbränsle är ett avancerat bränsle för fusionsreaktorer, bestående av en optimerad blandning av deuterium och tritium. Det har hög energitäthet, möjliggör mycket effektiva fusionsreaktioner och är grunden för nästa generations energisystem."
+  ],
+  [
+    "CommunityProducts.CP_Plasma__name",
+    "Plasma"
+  ],
+  [
+    "CommunityProducts.CP_Plasma__desc",
+    "Helt renad plasma från det sista raffineringssteget. Den är fri från föroreningar och har stabil sammansättning, vilket gör den lämplig för avancerade industriprocesser."
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__name",
+    "CANDU-stav"
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__desc",
+    "En CANDU-bränslestav av kompakterat uranhaltigt material i en robust stålkapsling, redo att användas i tungvattenreaktorer."
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__name",
+    "DUPIC-stav"
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__desc",
+    "En bränslestav som tillverkas direkt av använt bränsle från lättvattenreaktorer med OREOX-processen: upprepade cykler av oxidation och reduktion pulvriserar det använda bränslet mekaniskt och sintrar om det till nya kutsar, utan att plutonium separeras kemiskt. Fortfarande tillräckligt klyvbar för en CANDU-reaktor modererad med tungt vatten, men mindre raffinerad än CANDU- eller MOX-stavar. Kan bara användas i CANDU II- och CANDU III-reaktorer."
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__name",
+    "Använt DUPIC-bränsle"
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__desc",
+    "Använt bränsle från en DUPIC-stav som har brunnit i en CANDU II- eller III-reaktor. Eftersom det redan hade bestrålats i en lättvattenreaktor innan det blev en DUPIC-stav är isotopsammansättningen för nedbruten för att den enkla mekaniska OREOX-processen ska kunna återvinna det en gång till: det går inte att göra fler DUPIC-stavar av det. Det kan fortfarande upparbetas till mantelbränsle för bridmanteln i en snabb bridreaktor, precis som vanligt använt bränsle eller använt MOX."
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__name",
+    "Industriella isotoper"
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__desc",
+    "En raffinerad blandning av platinametaller från fission (rutenium, rodium, palladium) och slutna strålkällor (cesium-137, strontium-90), avskild från fissionsprodukter. Stabil och säker att lagra och transportera, till skillnad från kortlivade medicinska isotoper som teknetium-99m. Används för att tillverka avancerade medicinska förnödenheter."
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__name",
+    "Utarmade fissionsprodukter"
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__desc",
+    "Restblandningen som blir kvar när industriella isotoper har avskilts från fissionsprodukter. Utan cesium-137 och strontium-90, isotoperna som dominerar aktiviteten i ett mänskligt tidsperspektiv, kan den slutförvaras säkert något tidigare än obehandlade fissionsprodukter, men den måste ligga i ett lager för radioaktivt avfall tills den har sönderfallit."
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__name",
+    "Medicinska förnödenheter IV"
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__desc",
+    "Den mest avancerade nivån av medicinska förnödenheter: industriella isotoper för nukleärmedicin (diagnostik, strålbehandling) kombinerade med plasmamoduler för avancerad medicinsk utrustning som plasmaskalpeller och steriliseringssystem."
   ]
 ]

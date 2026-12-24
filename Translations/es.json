@@ -102,5 +102,69 @@
   [
     "CommunityProducts.CP_Tritium__desc",
     "El tritio es un isótopo radiactivo del hidrógeno, formado por un protón y dos neutrones. Es un gas ligero e inestable que emite radiación beta débil, utilizado en aplicaciones nucleares y científicas, así como en la producción de fuentes de luz autosuficientes."
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__name",
+    "Combustible del Núcleo de Fusión"
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__desc",
+    "El Combustible del Núcleo de Fusión es un combustible avanzado para reactores de fusión, formado por una mezcla optimizada de deuterio y tritio. Ofrece una alta densidad energética y permite reacciones de fusión muy eficientes, sirviendo de base para los sistemas energéticos de nueva generación."
+  ],
+  [
+    "CommunityProducts.CP_Plasma__name",
+    "Plasma"
+  ],
+  [
+    "CommunityProducts.CP_Plasma__desc",
+    "Plasma completamente purificado, obtenido en la etapa final del refinado del plasma tratado. Libre de impurezas y de composición estable, es apto para su uso en procesos industriales avanzados."
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__name",
+    "Barra CANDU"
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__desc",
+    "Una barra de combustible CANDU formada por material uranífero compactado, encerrado en un robusto revestimiento de acero, lista para su uso en reactores de agua pesada."
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__name",
+    "Barra DUPIC"
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__desc",
+    "Una barra de combustible fabricada directamente a partir de combustible gastado de reactor de agua ligera mediante el proceso OREOX — ciclos repetidos de oxidación/reducción que pulverizan mecánicamente el combustible gastado y lo resinterizan en nuevas pastillas, sin separar químicamente el plutonio en ningún momento. Todavía suficientemente fisible para un reactor CANDU moderado por agua pesada, aunque menos refinada que las barras CANDU o MOX dedicadas. Utilizable solo en reactores CANDU II y CANDU III."
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__name",
+    "Combustible Gastado DUPIC"
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__desc",
+    "Combustible gastado descargado de una Barra DUPIC quemada en un reactor CANDU II o III. Habiendo sido ya irradiado una vez en un reactor de agua ligera antes de ser refabricado en Barra DUPIC, su composición isotópica está demasiado degradada para que el simple proceso mecánico OREOX pueda reciclarlo una segunda vez — ya no puede reprocesarse en más Barras DUPIC. Todavía puede reprocesarse en Combustible de Manta para la manta fértil de un Reactor Reproductor Rápido, igual que el Combustible Gastado normal o el MOX gastado."
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__name",
+    "Isótopos Industriales"
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__desc",
+    "Una mezcla refinada de metales nobles de fisión (rutenio, rodio, paladio) y fuentes radiactivas selladas (cesio-137, estroncio-90), separados de los Productos de Fisión. Estable y segura de almacenar y transportar tal cual, a diferencia de los isótopos médicos de vida corta como el tecnecio-99m. Utilizada en la fabricación de suministros médicos avanzados."
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__name",
+    "Productos de Fisión Empobrecidos"
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__desc",
+    "La mezcla residual que queda tras separar los Isótopos Industriales de los Productos de Fisión. Al haber perdido su fracción de cesio-137/estroncio-90 — los isótopos que dominan la actividad a escala humana — resulta seguro eliminarla algo antes que los Productos de Fisión sin tratar, pero debe seguir conservándose en un depósito de residuos radiactivos hasta su desintegración."
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__name",
+    "Suministros Médicos IV"
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__desc",
+    "El nivel más avanzado de suministros médicos, que combina Isótopos Industriales para medicina nuclear (diagnóstico, radioterapia) con Módulos de Plasma para equipos médicos avanzados basados en plasma, como bisturís de plasma y sistemas de esterilización."
   ]
 ]

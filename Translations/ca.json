@@ -102,5 +102,69 @@
   [
     "CommunityProducts.CP_Tritium__desc",
     "El triti és un isòtop radioactiu de l'hidrogen, format per un protó i dos neutrons. És un gas lleuger i inestable que emet una radiació beta feble i s'utilitza en aplicacions nuclears i científiques, i també per fabricar fonts de llum autònomes."
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__name",
+    "Combustible de fusió"
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__desc",
+    "El combustible de fusió és un combustible avançat per a reactors de fusió, format per una barreja optimitzada de deuteri i triti. Té una alta densitat energètica, permet reaccions de fusió molt eficients i és la base dels sistemes energètics de nova generació."
+  ],
+  [
+    "CommunityProducts.CP_Plasma__name",
+    "Plasma"
+  ],
+  [
+    "CommunityProducts.CP_Plasma__desc",
+    "Plasma totalment purificat, obtingut en l'etapa final del refinament del plasma tractat. No té impureses i té una composició estable, adequada per a processos industrials avançats."
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__name",
+    "Barra CANDU"
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__desc",
+    "Barra de combustible CANDU feta de material d'urani compactat dins d'una resistent beina d'acer, llesta per als reactors d'aigua pesant."
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__name",
+    "Barra DUPIC"
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__desc",
+    "Barra de combustible fabricada directament amb combustible gastat de reactors d'aigua lleugera mitjançant el procés OREOX: cicles repetits d'oxidació i reducció que polvoritzen i tornen a sinteritzar mecànicament el combustible gastat en pastilles noves, sense separar químicament el plutoni. Encara és prou físsil per a un reactor CANDU moderat per aigua pesant, tot i que menys refinada que les barres CANDU o MOX. Només es pot utilitzar en els reactors CANDU II i CANDU III."
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__name",
+    "Combustible gastat DUPIC"
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__desc",
+    "Combustible gastat d'una barra DUPIC cremada en un reactor CANDU II o III. Com que ja s'havia irradiat en un reactor d'aigua lleugera abans de convertir-se en barra DUPIC, la seva composició isotòpica està massa degradada perquè el procés mecànic OREOX la recicli una segona vegada: ja no se'n poden fer més barres DUPIC. Encara es pot reprocessar en combustible de manta per a la manta fèrtil d'un reactor reproductor ràpid, igual que el combustible gastat o el MOX gastat."
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__name",
+    "Isòtops industrials"
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__desc",
+    "Barreja refinada de metalls del grup del platí procedents de la fissió (ruteni, rodi, pal·ladi) i fonts radioactives segellades (cesi-137, estronci-90), separada dels productes de fissió. És estable i segura d'emmagatzemar i transportar tal com és, a diferència dels isòtops mèdics de vida curta com el tecneci-99m. S'utilitza per fabricar subministraments mèdics avançats."
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__name",
+    "Productes de fissió empobrits"
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__desc",
+    "Barreja residual que queda després de separar els isòtops industrials dels productes de fissió. Sense la fracció de cesi-137 i estronci-90, els isòtops que dominen l'activitat a escala humana, es pot eliminar amb seguretat una mica abans que els productes de fissió no tractats, però s'ha de conservar en un magatzem de residus radioactius fins que decaigui."
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__name",
+    "Subministraments mèdics IV"
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__desc",
+    "El nivell més avançat de subministraments mèdics: combina isòtops industrials per a la medicina nuclear (diagnòstic, radioteràpia) amb mòduls de plasma per a equips mèdics avançats com bisturís de plasma i sistemes d'esterilització."
   ]
 ]

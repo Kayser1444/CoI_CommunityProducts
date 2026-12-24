@@ -4,7 +4,7 @@ Community Products is a dependency for Captain of Industry mods. The catalog def
 
 ## Use products in a mod
 
-Declare "CommunityProducts >= 0.2.1" for Heavy Water, Deuterium, Tritium and Helium, "CommunityProducts >= 0.2.0" for automatic filtering, "CommunityProducts >= 0.1.6" for Natural gas, "CommunityProducts >= 0.1.2" for the two sardine products or "CommunityProducts >= 0.1.0" for Fish alone under mod_dependencies in the consuming mod's manifest. Construct a ProductProto.ID from the shared product ID and use it in recipes or look up the product in the prototype database. The manifest dependency supplies the load order and a separate assembly reference is unnecessary.
+Declare "CommunityProducts >= 0.2.1" for the nuclear and fusion products, "CommunityProducts >= 0.2.0" for automatic filtering, "CommunityProducts >= 0.1.6" for Natural gas, "CommunityProducts >= 0.1.2" for the two sardine products or "CommunityProducts >= 0.1.0" for Fish alone under mod_dependencies in the consuming mod's manifest. Construct a ProductProto.ID from the shared product ID and use it in recipes or look up the product in the prototype database. The manifest dependency supplies the load order and a separate assembly reference is unnecessary.
 
 ### Product visibility
 
@@ -42,6 +42,14 @@ Current shared products:
 - `CommunityProducts.CP_Deuterium` (v0.2.1) — Deuterium (fluid; intended producers: nuclear and fusion mods such as Fusion Horizon; consumers: fusion fuel and isotope chemistry).
 - `CommunityProducts.CP_Helium` (v0.2.1) — Helium (fluid; intended producers: nuclear and fusion mods such as Fusion Horizon; consumers: fusion cooling loops, cryogenics and venting).
 - `CommunityProducts.CP_Tritium` (v0.2.1) — Tritium (fluid; intended producers: nuclear and fusion mods such as Fusion Horizon; consumers: fusion fuel).
+- `CommunityProducts.CP_FusionCoreFuel` (v0.2.1) — Fusion Core Fuel (fluid, deuterium-tritium fuel mix; intended producers: nuclear and fusion mods such as Fusion Horizon; consumers: fusion reactors).
+- `CommunityProducts.CP_Plasma` (v0.2.1) — Plasma (fluid; intended producers: nuclear and fusion mods such as Fusion Horizon; consumers: plasma modules, incinerators and advanced manufacturing).
+- `CommunityProducts.CP_CanduRod` (v0.2.1) — CANDU Rod (unit cargo, natural-uranium fuel rod; intended producers: nuclear and fusion mods such as Fusion Horizon; consumers: heavy-water reactors).
+- `CommunityProducts.CP_DupicRod` (v0.2.1) — DUPIC Rod (unit cargo, fuel rod refabricated from spent fuel; intended producers: nuclear and fusion mods such as Fusion Horizon; consumers: heavy-water reactors).
+- `CommunityProducts.CP_DupicSpentFuel` (v0.2.1) — DUPIC Spent Fuel (unit cargo, radioactive; intended producers: nuclear and fusion mods such as Fusion Horizon; consumers: fast breeder blanket fuel and waste storage).
+- `CommunityProducts.CP_IndustrialIsotopes` (v0.2.1) — Industrial Isotopes (unit cargo, radioactive; intended producers: nuclear and fusion mods such as Fusion Horizon; consumers: medical, research and manufacturing recipes).
+- `CommunityProducts.CP_DepletedFissionProducts` (v0.2.1) — Depleted Fission Products (unit cargo, radioactive; intended producers: nuclear and fusion mods such as Fusion Horizon; consumers: waste storage).
+- `CommunityProducts.CP_MedicalSupplies4` (v0.2.1) — Medical Supplies IV (unit cargo; intended producers: nuclear and fusion mods such as Fusion Horizon; consumers: healthcare and settlement mods; each consuming mod sets its own healthcare values).
 
 ## Cargo graphics guidelines
 

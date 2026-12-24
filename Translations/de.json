@@ -102,5 +102,69 @@
   [
     "CommunityProducts.CP_Tritium__desc",
     "Tritium ist ein radioaktives Wasserstoffisotop, bestehend aus einem Proton und zwei Neutronen. Es ist ein leichtes, instabiles Gas, das schwache Betastrahlung aussendet und in nuklearen und wissenschaftlichen Anwendungen sowie bei der Herstellung selbstleuchtender Lichtquellen eingesetzt wird."
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__name",
+    "Fusionskern-Brennstoff"
+  ],
+  [
+    "CommunityProducts.CP_FusionCoreFuel__desc",
+    "Fusionskern-Brennstoff ist ein fortschrittlicher Brennstoff für Fusionsreaktoren, bestehend aus einer optimierten Mischung aus Deuterium und Tritium. Er bietet eine hohe Energiedichte und ermöglicht hocheffiziente Fusionsreaktionen und dient als Grundlage für Energiesysteme der nächsten Generation."
+  ],
+  [
+    "CommunityProducts.CP_Plasma__name",
+    "Plasma"
+  ],
+  [
+    "CommunityProducts.CP_Plasma__desc",
+    "Vollständig gereinigtes Plasma, gewonnen aus der letzten Raffinationsstufe von behandeltem Plasma. Es ist frei von Verunreinigungen und weist eine stabile Zusammensetzung auf, wodurch es sich für fortschrittliche industrielle Prozesse eignet."
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__name",
+    "CANDU-Brennstab"
+  ],
+  [
+    "CommunityProducts.CP_CanduRod__desc",
+    "Ein CANDU-Brennstab aus verdichtetem uranhaltigem Material, umschlossen von einer robusten Stahlhülle, einsatzbereit für Schwerwasserreaktoren."
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__name",
+    "DUPIC-Brennstab"
+  ],
+  [
+    "CommunityProducts.CP_DupicRod__desc",
+    "Ein Brennstab, der direkt aus abgebranntem Leichtwasserreaktor-Brennstoff mittels des OREOX-Verfahrens hergestellt wird — wiederholte Oxidations-/Reduktionszyklen, die den abgebrannten Brennstoff mechanisch zu Pulver zermahlen und zu neuen Pellets sintern, ohne jemals Plutonium chemisch abzutrennen. Immer noch spaltbar genug für einen schwerwassermoderierten CANDU-Reaktor, wenn auch weniger raffiniert als dedizierte CANDU- oder MOX-Brennstäbe. Nur in CANDU-II- und CANDU-III-Reaktoren einsetzbar."
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__name",
+    "DUPIC-Abbrandstoff"
+  ],
+  [
+    "CommunityProducts.CP_DupicSpentFuel__desc",
+    "Abgebrannter Brennstoff, der aus einem in einem CANDU-II- oder III-Reaktor verbrannten DUPIC-Brennstab entladen wird. Da er bereits einmal in einem Leichtwasserreaktor bestrahlt wurde, bevor er zu einem DUPIC-Brennstab weiterverarbeitet wurde, ist seine isotopische Zusammensetzung zu stark degradiert, als dass ihn das einfache mechanische OREOX-Verfahren ein zweites Mal recyceln könnte — er kann nicht mehr zu weiteren DUPIC-Brennstäben aufbereitet werden. Er kann jedoch noch zu Brutmantel-Brennstoff für den Brutmantel eines Schnellen Brutreaktors aufbereitet werden, genau wie gewöhnlicher Abbrandstoff oder abgebranntes MOX."
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__name",
+    "Industrieisotope"
+  ],
+  [
+    "CommunityProducts.CP_IndustrialIsotopes__desc",
+    "Eine raffinierte Mischung aus Platingruppenmetallen der Spaltung (Ruthenium, Rhodium, Palladium) und versiegelten radioaktiven Quellen (Cäsium-137, Strontium-90), abgetrennt aus Spaltprodukten. Stabil und sicher, so wie sie sind, zu lagern und zu transportieren, im Gegensatz zu kurzlebigen medizinischen Isotopen wie Technetium-99m. Wird bei der Herstellung fortschrittlicher medizinischer Ausrüstung verwendet."
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__name",
+    "Abgereicherte Spaltprodukte"
+  ],
+  [
+    "CommunityProducts.CP_DepletedFissionProducts__desc",
+    "Die Restmischung, die übrig bleibt, nachdem Industrieisotope aus Spaltprodukten abgetrennt wurden. Da sie ihren Cäsium-137/Strontium-90-Anteil verloren hat — die Isotope, die die Aktivität auf menschlicher Zeitskala dominieren — wird sie etwas früher entsorgungssicher als unbehandelte Spaltprodukte, muss aber bis zu ihrem Zerfall weiterhin in einem Lager für radioaktiven Abfall aufbewahrt werden."
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__name",
+    "Medizinische Ausrüstung IV"
+  ],
+  [
+    "CommunityProducts.CP_MedicalSupplies4__desc",
+    "Die fortschrittlichste Stufe medizinischer Ausrüstung, die Industrieisotope für die Nuklearmedizin (Diagnostik, Strahlentherapie) mit Plasmamodulen für fortschrittliche plasmabasierte medizinische Geräte wie Plasmaskalpelle und Sterilisationssysteme kombiniert."
   ]
 ]

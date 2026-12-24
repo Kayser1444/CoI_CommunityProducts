@@ -16,6 +16,7 @@ internal static class FishBundleBuilder
     private const string SardineFilletsAssets = "Assets/CommunityProducts/SardineFillets/";
     private const string CannedSardinesAssets = "Assets/CommunityProducts/CannedSardines/";
     private const string CommunityProductsAssets = "Assets/CommunityProducts/";
+    private const string NuclearCargoAssets = "Assets/CommunityProducts/NuclearCargo/";
 
     [MenuItem("Community Products/Build Fish Asset Bundle")]
     private static void Build()
@@ -65,10 +66,26 @@ internal static class FishBundleBuilder
                 CannedSardinesAssets + "CP_CannedSardines-albedo.png",
                 CannedSardinesAssets + "CP_CannedSardines-normals.png",
                 CannedSardinesAssets + "CP_CannedSardines-smoothmetal.png",
+                NuclearCargoAssets + "CP_Flat-normals.png",
+                NuclearCargoAssets + "CP_Matte-smoothmetal.png",
                 CommunityProductsAssets + "HeavyWater/CP_HeavyWater.png",
                 CommunityProductsAssets + "Deuterium/CP_Deuterium.png",
                 CommunityProductsAssets + "Helium/CP_Helium.png",
                 CommunityProductsAssets + "Tritium/CP_Tritium.png",
+                CommunityProductsAssets + "FusionCoreFuel/CP_FusionCoreFuel.png",
+                CommunityProductsAssets + "Plasma/CP_Plasma.png",
+                CommunityProductsAssets + "CanduRod/CP_CanduRod.png",
+                CommunityProductsAssets + "CanduRod/CP_CanduRod-albedo.png",
+                CommunityProductsAssets + "DupicRod/CP_DupicRod.png",
+                CommunityProductsAssets + "DupicRod/CP_DupicRod-albedo.png",
+                CommunityProductsAssets + "DupicSpentFuel/CP_DupicSpentFuel.png",
+                CommunityProductsAssets + "DupicSpentFuel/CP_DupicSpentFuel-albedo.png",
+                CommunityProductsAssets + "IndustrialIsotopes/CP_IndustrialIsotopes.png",
+                CommunityProductsAssets + "IndustrialIsotopes/CP_IndustrialIsotopes-albedo.png",
+                CommunityProductsAssets + "DepletedFissionProducts/CP_DepletedFissionProducts.png",
+                CommunityProductsAssets + "DepletedFissionProducts/CP_DepletedFissionProducts-albedo.png",
+                CommunityProductsAssets + "MedicalSupplies4/CP_MedicalSupplies4.png",
+                CommunityProductsAssets + "MedicalSupplies4/CP_MedicalSupplies4-albedo.png",
             },
         };
 
